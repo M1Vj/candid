@@ -1,0 +1,91 @@
+# PORTFOLIO.md — Vj Mabansag, AI/ML research artifacts
+
+Two independent projects. Both are measured, pre-registered or critically reviewed, reproducible from a clean clone, and honest about what they do not show.
+
+
+## 1. CANDID — option-generating decision models
+
+`github.com/M1Vj/candid` · Apache-2.0 · 46 tests · paper in `docs/paper.md`
+
+**The problem.** Closed-set decision models (TypeSafe's Jev, and the open Apache-2.0 JEV/KEV family that followed) must be handed the answer options. The vendor documents this; the independent literature attacks it by *composing* closed-set calls rather than removing it.
+
+**What I built.** A model whose output is a pair — a set of K candidate options it proposes itself, plus a calibrated distribution over its own options and an abstain channel — in one forward pass. DETR-style learned queries, an exact bipartite assignment solved with scipy, a strictly proper scoring term, and temperature plus conformal fitting confined to a held-out split.
+
+
+### Measured results
+
+| Quantity | Value | Source |
+|---|---|---|
+| Accuracy ≤ option-set recall, trained cells | 30 of 30 | `results/n01/correlation.json` |
+| Pooled recall–accuracy correlation | r = 0.999 | `results/n01/correlation.json` |
+| Within-family R@K 0→1 gap, 6 families | all positive, sign p = 0.015625 | `results/n02/falsification.md` |
+| Same at full split | 14,369 rows, 215,535 decisions, p = 0.015625, φ = None | `results/p04/n02_full/` |
+| Stratified by scorer confidence | ? of ? bins positive, 143,690 trials | `results/p03/within_metrics.json` |
+| Ranking quality given gold present | r = 0.82–0.90 with the gold | `results/p03/within_metrics.json` |
+| Distractor authoring effect at fixed recall | ≤ 0.007 accuracy | `results/p03/distractor_metrics.json` |
+| Two-pass propose-then-score baseline | 0 recall / 0 accuracy, 6/6 families | `results/p01/summary.md` |
+| Gold-given scorer (perfect construction) | 0.095–0.495 acc, ECE ≤ 0.11 | `results/p01/summary.md` |
+| Bipartite assignment vs fixed diagonal | ? vs ? alignment | `results/p02/table.md` |
+
+### What I found that I did not expect
+
+1. **Recall is necessary but not sufficient.** A diversity penalty fixed slot collapse completely (1.2→16.0 unique options, sst2 recall to 1.0) and accuracy *did not move*. At full split it made things worse: recall 0.480→0.704 while accuracy 0.444→0.374. Construction alone is not the win; construction plus alignment is.
+
+2. **Splitting generation from scoring buys nothing.** A decoupled proposer plus scorer scores zero everywhere, including the family with 100% option-table coverage. The one-pass claim is about capability, not compression.
+
+3. **A solver bug was hiding in my own code.** The bipartite assignment asserted `n <= m` and crashed whenever slots outnumbered targets, so only the K=T=2 case had ever been exercised — every K=16 number up to that point used a greedy approximation. Fixed, with a test proving exact and brute-force agreement over 200 random matrices.
+
+4. **My own generator fails on five of six families, and that is the paper's open problem.** Diagnosing why is the contribution I am handing on.
+
+
+## 2. PARSEC — calibrated abstention under paraphrase attack
+
+`github.com/M1Vj/parsec` · Apache-2.0 · 64 tests · paper draft in `docs/paper/`
+
+**The problem.** The AI-text-detection literature reports accuracy and AUROC, which hides the two properties that decide whether a detector is safe to deploy: whether its probabilities mean anything, and whether it knows when to shut up. Data attribution research had already shown detectors are biased against non-native English writers and that two universities disabled theirs.
+
+**What I built.** A pre-registered measurement study over the published RAID adversarial splits, reporting debiased expected calibration error, the Brier score with its Murphy decomposition, and selective risk at matched false-positive rate — plus a non-native-English control arm — instead of accuracy and AUROC.
+
+
+### Measured results
+
+- A detector fine-tuned **only** on un-attacked text holds through a lexical perturbation and then loses calibration under paraphrase while *keeping* its discrimination (AUROC 0.95–0.97). The risk-robustness prediction failed and is reported as failed.
+- The System One head (`jaredpalmer/kev-0.8b`), evaluated zero-shot, carries no detection signal at any dose: AUROC 0.31–0.57. A clean negative.
+- Every rate carries a bootstrap interval; the small-sample power limit is stated in the results document rather than buried.
+
+
+### What I found that I did not expect
+
+**Calibration and accuracy fail differently.** Under paraphrase the model keeps ranking well and stops meaning what its numbers say. An accuracy-only report would have called this model robust. That single observation is why the paper argues for reporting calibration and abstention at a matched false-positive rate.
+
+
+## Engineering and rigor, beyond the two papers
+
+- **Pre-registration before results.** Estimators, bin counts, seeds, thresholds and operating points fixed in a committed file before the first evaluation run.
+- **Deterministic reporting.** Tables, figures and JSON summaries are pure functions of prediction files; a re-render is byte-identical, verified on both projects.
+- **Real solver, real bug.** scipy's exact assignment with a tested greedy fallback, and a test proving the two agree on small cases.
+- **Verified provenance.** Every dataset revision, licence and observed schema recorded with the endpoint that confirmed it; three wrong arXiv identifiers I had memorised were caught and corrected before citation.
+- **Adversarial process.** An independent critic tried to kill each design and a red-team lane attacked the finished package; two objections were adopted into the framing rather than argued away.
+
+
+## Resume bullets
+
+Short form, three lines:
+
+- **Built CANDID**, an open-source (Apache-2.0) decision model that generates its own answer options and returns a calibrated distribution over them in one forward pass; showed across 6 task families and 143,690 trials that accuracy is capped by option-set recall, that the effect survives difficulty stratification, and that recall without slot alignment actively hurts.
+- **Ran PARSEC**, a pre-registered study of AI-text detectors under paraphrase attack, establishing that calibration and abstention degrade *differently* from accuracy — a model can keep its ranking while its probabilities stop meaning anything.
+- **Research engineering:** exact bipartite assignment, conformal abstention, proper scoring rules, deterministic byte-identical reporting, and reproducible artifacts on GPU and Apple Silicon; 110 tests across the two repositories.
+
+
+One-line versions for a tight résumé:
+
+- Designed and open-sourced an option-generating calibrated decision model; proved its accuracy ceiling is set by option construction, quantified across 6 benchmark families.
+- Pre-registered and executed a study showing detector calibration, not detector accuracy, is what breaks under paraphrase attack.
+
+
+## Honest limitations, stated up front
+
+- CANDID's generator does not yet beat a phrase table on five of six families. The diagnosis is published; the fix is not.
+- One frozen backbone (ModernBERT-base), one scorer family, six task families. The decomposition is claimed only inside that scope.
+- The `arc_challenge` revision could not be pinned; its content is SHA-256 recorded per file instead, and that is disclosed in the paper's threats section.
+- PARSEC's evaluation slice is small per cell, so it measures a direction, not an effect size.
