@@ -1,0 +1,687 @@
+{
+  "regime": "eval",
+  "families": [
+    "sst2",
+    "arc_challenge",
+    "hellaswag"
+  ],
+  "backbone": "answerdotai/ModernBERT-base",
+  "backbone_frozen": true,
+  "n_options": 16,
+  "revisions": {
+    "sst2": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+    "arc_challenge": "UNPINNED_FALLBACK",
+    "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76"
+  },
+  "train_counts": {
+    "sst2": 1500,
+    "arc_challenge": 1058,
+    "hellaswag": 1500
+  },
+  "cal_counts": {
+    "sst2": 100,
+    "arc_challenge": 60,
+    "hellaswag": 100
+  },
+  "eval_counts": {
+    "sst2": 200,
+    "arc_challenge": 200,
+    "hellaswag": 200
+  },
+  "loss_per_epoch": [
+    6.789282066615548,
+    6.256964987657201,
+    6.195034796797384
+  ],
+  "temperature": {
+    "one_pass": 2.4339073868190755,
+    "two_pass": 19.999999999355385,
+    "gold_given": {
+      "sst2": 19.99999999991817,
+      "arc_challenge": 0.5881801181332486,
+      "hellaswag": 0.1454181733750752
+    }
+  },
+  "qhat": {
+    "one_pass": 0.8574772492361793,
+    "two_pass": 0.9375099651683534,
+    "gold_given": {
+      "sst2": 0.5005324182882259,
+      "arc_challenge": 0.7670646040942488,
+      "hellaswag": 0.7748626815191084
+    }
+  },
+  "phrase_table_size": 6000,
+  "leak_audit": {
+    "sst2": {
+      "n_eval": 200,
+      "gold_in_table": 200,
+      "fraction": 1.0
+    },
+    "arc_challenge": {
+      "n_eval": 200,
+      "gold_in_table": 24,
+      "fraction": 0.12
+    },
+    "hellaswag": {
+      "n_eval": 200,
+      "gold_in_table": 0,
+      "fraction": 0.0
+    }
+  },
+  "per_family": {
+    "sst2": {
+      "n": 200,
+      "leak_gold_in_table_frac": 1.0,
+      "arms": {
+        "one_pass": {
+          "at_k": {
+            "1": {
+              "recall": 0.59,
+              "accuracy": 0.59,
+              "cond_acc_given_recall": 1.0,
+              "oracle_ceiling": 0.59,
+              "n_hits": 118,
+              "n": 200,
+              "ece": 0.41000000000000003,
+              "brier": 0.41,
+              "abstention_rate": 0.0
+            },
+            "2": {
+              "recall": 0.665,
+              "accuracy": 0.59,
+              "cond_acc_given_recall": 0.8872180451127819,
+              "oracle_ceiling": 0.665,
+              "n_hits": 133,
+              "n": 200,
+              "ece": 0.4039164896898596,
+              "brier": 0.40648376402699965,
+              "abstention_rate": 0.01
+            },
+            "4": {
+              "recall": 0.665,
+              "accuracy": 0.59,
+              "cond_acc_given_recall": 0.8872180451127819,
+              "oracle_ceiling": 0.665,
+              "n_hits": 133,
+              "n": 200,
+              "ece": 0.40390344350409196,
+              "brier": 0.40645777059441157,
+              "abstention_rate": 0.01
+            },
+            "8": {
+              "recall": 0.665,
+              "accuracy": 0.59,
+              "cond_acc_given_recall": 0.8872180451127819,
+              "oracle_ceiling": 0.665,
+              "n_hits": 133,
+              "n": 200,
+              "ece": 0.40390344350409196,
+              "brier": 0.40645777059441157,
+              "abstention_rate": 0.01
+            },
+            "16": {
+              "recall": 0.665,
+              "accuracy": 0.59,
+              "cond_acc_given_recall": 0.8872180451127819,
+              "oracle_ceiling": 0.665,
+              "n_hits": 133,
+              "n": 200,
+              "ece": 0.40390344350409196,
+              "brier": 0.40645777059441157,
+              "abstention_rate": 0.01
+            }
+          },
+          "mean_unique_options": 1.18,
+          "temperature": 2.4339073868190755,
+          "qhat": 0.8574772492361793
+        },
+        "two_pass": {
+          "at_k": {
+            "1": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 1.0,
+              "brier": 1.0,
+              "abstention_rate": 0.0
+            },
+            "2": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.5000253745093116,
+              "brier": 0.2500253755956516,
+              "abstention_rate": 1.0
+            },
+            "4": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.25002980447391804,
+              "brier": 0.06251490345585872,
+              "abstention_rate": 1.0
+            },
+            "8": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.1250252107422527,
+              "brier": 0.01563130346750417,
+              "abstention_rate": 1.0
+            },
+            "16": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.06251838102427427,
+              "brier": 0.003908548017026613,
+              "abstention_rate": 1.0
+            }
+          },
+          "mean_unique_options": 16.0,
+          "temperature": 19.999999999355385,
+          "qhat": 0.9375099651683534
+        },
+        "gold_given": {
+          "at_k": {
+            "1": {
+              "recall": 0.495,
+              "accuracy": 0.495,
+              "cond_acc_given_recall": 1.0,
+              "oracle_ceiling": 0.495,
+              "n_hits": 99,
+              "n": 200,
+              "ece": 0.505,
+              "brier": 0.505,
+              "abstention_rate": 0.0
+            },
+            "2": {
+              "recall": 1.0,
+              "accuracy": 0.495,
+              "cond_acc_given_recall": 0.495,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.005540849191079333,
+              "brier": 0.25000067731206116,
+              "abstention_rate": 0.4
+            },
+            "4": {
+              "recall": 1.0,
+              "accuracy": 0.495,
+              "cond_acc_given_recall": 0.495,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.005540849191079333,
+              "brier": 0.25000067731206116,
+              "abstention_rate": 0.4
+            },
+            "8": {
+              "recall": 1.0,
+              "accuracy": 0.495,
+              "cond_acc_given_recall": 0.495,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.005540849191079333,
+              "brier": 0.25000067731206116,
+              "abstention_rate": 0.4
+            },
+            "16": {
+              "recall": 1.0,
+              "accuracy": 0.495,
+              "cond_acc_given_recall": 0.495,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.005540849191079333,
+              "brier": 0.25000067731206116,
+              "abstention_rate": 0.4
+            }
+          },
+          "mean_unique_options": 2.0,
+          "temperature": 19.99999999991817,
+          "qhat": 0.5005324182882259
+        }
+      },
+      "v1_closed_set_check": {
+        "native_K": 2,
+        "cover_k": 2,
+        "acc": 0.495,
+        "expected": 0.495,
+        "match": true
+      },
+      "v2_onepass_recall16": {
+        "recall16": 0.665,
+        "committed": 0.665
+      }
+    },
+    "arc_challenge": {
+      "n": 200,
+      "leak_gold_in_table_frac": 0.12,
+      "arms": {
+        "one_pass": {
+          "at_k": {
+            "1": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 1.0,
+              "brier": 1.0,
+              "abstention_rate": 0.0
+            },
+            "2": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.9834665539084126,
+              "brier": 0.9726315098115381,
+              "abstention_rate": 0.025
+            },
+            "4": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.9421657725124838,
+              "brier": 0.9092284849159212,
+              "abstention_rate": 0.105
+            },
+            "8": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.9375162768572555,
+              "brier": 0.9022290624836502,
+              "abstention_rate": 0.115
+            },
+            "16": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.9375162768572555,
+              "brier": 0.9022290624836502,
+              "abstention_rate": 0.115
+            }
+          },
+          "mean_unique_options": 2.2,
+          "temperature": 2.4339073868190755,
+          "qhat": 0.8574772492361793
+        },
+        "two_pass": {
+          "at_k": {
+            "1": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 1.0,
+              "brier": 1.0,
+              "abstention_rate": 0.0
+            },
+            "2": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.5000355732324939,
+              "brier": 0.250035575871718,
+              "abstention_rate": 1.0
+            },
+            "4": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.2500411248015539,
+              "brier": 0.06252056509023328,
+              "abstention_rate": 1.0
+            },
+            "8": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.1250344221878855,
+              "brier": 0.015633607135864532,
+              "abstention_rate": 1.0
+            },
+            "16": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.06252528389799818,
+              "brier": 0.003909411267719257,
+              "abstention_rate": 1.0
+            }
+          },
+          "mean_unique_options": 16.0,
+          "temperature": 19.999999999355385,
+          "qhat": 0.9375099651683534
+        },
+        "gold_given": {
+          "at_k": {
+            "1": {
+              "recall": 0.265,
+              "accuracy": 0.265,
+              "cond_acc_given_recall": 1.0,
+              "oracle_ceiling": 0.265,
+              "n_hits": 53,
+              "n": 200,
+              "ece": 0.735,
+              "brier": 0.735,
+              "abstention_rate": 0.0
+            },
+            "2": {
+              "recall": 0.54,
+              "accuracy": 0.255,
+              "cond_acc_given_recall": 0.4722222222222222,
+              "oracle_ceiling": 0.54,
+              "n_hits": 108,
+              "n": 200,
+              "ece": 0.25698074917175917,
+              "brier": 0.25694473196702694,
+              "abstention_rate": 1.0
+            },
+            "4": {
+              "recall": 1.0,
+              "accuracy": 0.27,
+              "cond_acc_given_recall": 0.27,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.017626088161328612,
+              "brier": 0.19805678802743998,
+              "abstention_rate": 1.0
+            },
+            "8": {
+              "recall": 1.0,
+              "accuracy": 0.27,
+              "cond_acc_given_recall": 0.27,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.017626088161328612,
+              "brier": 0.19805678802743998,
+              "abstention_rate": 1.0
+            },
+            "16": {
+              "recall": 1.0,
+              "accuracy": 0.27,
+              "cond_acc_given_recall": 0.27,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.017626088161328612,
+              "brier": 0.19805678802743998,
+              "abstention_rate": 1.0
+            }
+          },
+          "mean_unique_options": 3.995,
+          "temperature": 0.5881801181332486,
+          "qhat": 0.7670646040942488
+        }
+      },
+      "v1_closed_set_check": {
+        "native_K": 4,
+        "cover_k": 4,
+        "acc": 0.27,
+        "expected": 0.27,
+        "match": true
+      },
+      "v2_onepass_recall16": {
+        "recall16": 0.0,
+        "committed": 0.0
+      }
+    },
+    "hellaswag": {
+      "n": 200,
+      "leak_gold_in_table_frac": 0.0,
+      "arms": {
+        "one_pass": {
+          "at_k": {
+            "1": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 1.0,
+              "brier": 1.0,
+              "abstention_rate": 0.0
+            },
+            "2": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.9728233633761826,
+              "brier": 0.9547977379314477,
+              "abstention_rate": 0.04
+            },
+            "4": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.9137378859801598,
+              "brier": 0.8640373070320498,
+              "abstention_rate": 0.15
+            },
+            "8": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.8968691439716542,
+              "brier": 0.840267114676291,
+              "abstention_rate": 0.18
+            },
+            "16": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.8968691439716542,
+              "brier": 0.840267114676291,
+              "abstention_rate": 0.18
+            }
+          },
+          "mean_unique_options": 2.675,
+          "temperature": 2.4339073868190755,
+          "qhat": 0.8574772492361793
+        },
+        "two_pass": {
+          "at_k": {
+            "1": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 1.0,
+              "brier": 1.0,
+              "abstention_rate": 0.0
+            },
+            "2": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.500032699968391,
+              "brier": 0.25003270210276746,
+              "abstention_rate": 1.0
+            },
+            "4": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.2500351997970794,
+              "brier": 0.06251760179887031,
+              "abstention_rate": 1.0
+            },
+            "8": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.12502852118728386,
+              "brier": 0.015632131362744345,
+              "abstention_rate": 1.0
+            },
+            "16": {
+              "recall": 0.0,
+              "accuracy": 0.0,
+              "cond_acc_given_recall": null,
+              "oracle_ceiling": 0.0,
+              "n_hits": 0,
+              "n": 200,
+              "ece": 0.06252066220729127,
+              "brier": 0.003908833286372274,
+              "abstention_rate": 1.0
+            }
+          },
+          "mean_unique_options": 16.0,
+          "temperature": 19.999999999355385,
+          "qhat": 0.9375099651683534
+        },
+        "gold_given": {
+          "at_k": {
+            "1": {
+              "recall": 0.265,
+              "accuracy": 0.265,
+              "cond_acc_given_recall": 1.0,
+              "oracle_ceiling": 0.265,
+              "n_hits": 53,
+              "n": 200,
+              "ece": 0.735,
+              "brier": 0.735,
+              "abstention_rate": 0.0
+            },
+            "2": {
+              "recall": 0.505,
+              "accuracy": 0.25,
+              "cond_acc_given_recall": 0.49504950495049505,
+              "oracle_ceiling": 0.505,
+              "n_hits": 101,
+              "n": 200,
+              "ece": 0.2863183604200648,
+              "brier": 0.26988477918175013,
+              "abstention_rate": 1.0
+            },
+            "4": {
+              "recall": 1.0,
+              "accuracy": 0.255,
+              "cond_acc_given_recall": 0.255,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.024971267756551493,
+              "brier": 0.19005139365764742,
+              "abstention_rate": 1.0
+            },
+            "8": {
+              "recall": 1.0,
+              "accuracy": 0.255,
+              "cond_acc_given_recall": 0.255,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.024971267756551493,
+              "brier": 0.19005139365764742,
+              "abstention_rate": 1.0
+            },
+            "16": {
+              "recall": 1.0,
+              "accuracy": 0.255,
+              "cond_acc_given_recall": 0.255,
+              "oracle_ceiling": 1.0,
+              "n_hits": 200,
+              "n": 200,
+              "ece": 0.024971267756551493,
+              "brier": 0.19005139365764742,
+              "abstention_rate": 1.0
+            }
+          },
+          "mean_unique_options": 4.0,
+          "temperature": 0.1454181733750752,
+          "qhat": 0.7748626815191084
+        }
+      },
+      "v1_closed_set_check": {
+        "native_K": 4,
+        "cover_k": 4,
+        "acc": 0.255,
+        "expected": 0.255,
+        "match": true
+      },
+      "v2_onepass_recall16": {
+        "recall16": 0.0,
+        "committed": 0.0
+      }
+    }
+  },
+  "wall_seconds": 490.25052309036255,
+  "seed": 0,
+  "epochs": 3,
+  "scorer_note": "two-pass/gold-given scorer = frozen-encoder cosine + temperature + split-conformal (N01 closed-set scorer); learned head MLP scores slot vectors only and cannot score foreign sets without retraining."
+}

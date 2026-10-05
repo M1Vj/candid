@@ -1,0 +1,4 @@
+regime,n,K_mode,R@K,acc_mean,acc_sd,acc_min,acc_max,mean_chance,wilson_lo,wilson_hi
+arithmetic,1319,5,1.000,0.201,0.009,0.186,0.208,0.202,0.180,0.223
+retrieved,1319,5,1.000,0.197,0.019,0.169,0.223,0.202,0.177,0.219
+randomstr,1319,5,1.000,0.204,0.017,0.178,0.220,0.202,0.183,0.227
