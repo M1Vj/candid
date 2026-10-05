@@ -14,3 +14,10 @@ results/p03/raw_full/
 results/p03/full/
 results/p0*/raw*/
 results/p0*/full/
+
+# HF hub cache and regenerated full-split row copies: rebuild with
+# experiments/p04 and experiments/p03 fetch scripts; provenance lives in fetch_manifest.json.
+results/**/_hf/
+results/p04/n02_full_rows/
+results/p03/full/
+results/p03/raw_full/
