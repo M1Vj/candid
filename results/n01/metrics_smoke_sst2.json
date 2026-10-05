@@ -1,0 +1,83 @@
+{
+  "regime": "eval",
+  "families": [
+    "sst2"
+  ],
+  "backbone": "answerdotai/ModernBERT-base",
+  "backbone_frozen": true,
+  "n_options": 16,
+  "revisions": {
+    "sst2": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb"
+  },
+  "train_counts": {
+    "sst2": 200
+  },
+  "cal_counts": {
+    "sst2": 50
+  },
+  "eval_counts": {
+    "sst2": 50
+  },
+  "loss_per_epoch": [
+    5.014626128332956
+  ],
+  "temperature": 2.210483489113366,
+  "qhat": 0.954466700553894,
+  "phrase_table_size": 2,
+  "leak_audit": {
+    "sst2": {
+      "n_eval": 50,
+      "gold_in_table": 50,
+      "fraction": 1.0
+    }
+  },
+  "per_family": {
+    "sst2": {
+      "n": 50,
+      "closed_set_baseline_acc": 0.52,
+      "abstention_rate": 1.0,
+      "mean_unique_options": 1.0,
+      "leak_gold_in_table_frac": 1.0,
+      "at_k": {
+        "1": {
+          "recall": 0.52,
+          "accuracy": 0.52,
+          "cond_acc_given_recall": 1.0,
+          "oracle_ceiling": 0.52,
+          "n_hits": 26
+        },
+        "2": {
+          "recall": 0.52,
+          "accuracy": 0.52,
+          "cond_acc_given_recall": 1.0,
+          "oracle_ceiling": 0.52,
+          "n_hits": 26
+        },
+        "4": {
+          "recall": 0.52,
+          "accuracy": 0.52,
+          "cond_acc_given_recall": 1.0,
+          "oracle_ceiling": 0.52,
+          "n_hits": 26
+        },
+        "8": {
+          "recall": 0.52,
+          "accuracy": 0.52,
+          "cond_acc_given_recall": 1.0,
+          "oracle_ceiling": 0.52,
+          "n_hits": 26
+        },
+        "16": {
+          "recall": 0.52,
+          "accuracy": 0.52,
+          "cond_acc_given_recall": 1.0,
+          "oracle_ceiling": 0.52,
+          "n_hits": 26
+        }
+      }
+    }
+  },
+  "wall_seconds": 50.12719655036926,
+  "seed": 0,
+  "epochs": 1
+}

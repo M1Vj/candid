@@ -1,0 +1,563 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "families": {
+    "sst2": {
+      "n": 8,
+      "K": 2,
+      "chance": 0.5,
+      "task_type": "evaluation"
+    },
+    "arc_challenge": {
+      "n": 8,
+      "K": 4,
+      "chance": 0.25,
+      "task_type": "evaluation"
+    },
+    "hellaswag": {
+      "n": 8,
+      "K": 4,
+      "chance": 0.25,
+      "task_type": "evaluation"
+    },
+    "gsm8k": {
+      "n": 8,
+      "K": 5,
+      "chance": 0.2,
+      "task_type": "simulation"
+    },
+    "cruxeval": {
+      "n": 8,
+      "K": 4,
+      "chance": 0.25,
+      "task_type": "simulation"
+    },
+    "humaneval": {
+      "n": 8,
+      "K": 4,
+      "chance": 0.25,
+      "task_type": "simulation"
+    }
+  },
+  "table": [
+    {
+      "family": "sst2",
+      "task_type": "evaluation",
+      "arm": "oracle",
+      "K": 1,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 1.0,
+      "acc_sd": 0.0,
+      "acc_min": 1.0,
+      "acc_max": 1.0,
+      "chance": 1.0,
+      "n": 8,
+      "wilson95": [
+        0.6755924351161198,
+        1.0
+      ]
+    },
+    {
+      "family": "sst2",
+      "task_type": "evaluation",
+      "arm": "realistic",
+      "K": 2,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 0.575,
+      "acc_sd": 0.11180339887498948,
+      "acc_min": 0.375,
+      "acc_max": 0.625,
+      "chance": 0.5,
+      "n": 8,
+      "wilson95": [
+        0.30574239460262737,
+        0.8631557141764026
+      ],
+      "chance_test": {
+        "H0": "uniform pick among K",
+        "assumptions": {
+          "n_rows": 8,
+          "k_constant_within_family": true,
+          "distinct_rows": true,
+          "ok": true,
+          "note": "n>=5, single K (one chance level), distinct rows; seeds averaged first so rows are not repeated."
+        },
+        "observed": 0.575,
+        "chance": 0.5,
+        "p_one_sided": 0.2118,
+        "n_rep": 20000,
+        "seed": 12345
+      }
+    },
+    {
+      "family": "sst2",
+      "task_type": "evaluation",
+      "arm": "random",
+      "K": 2,
+      "R@K": 0.0,
+      "hits_values": [
+        false
+      ],
+      "acc_mean": 0.0,
+      "acc_sd": 0.0,
+      "acc_min": 0.0,
+      "acc_max": 0.0,
+      "chance": 0.5,
+      "n": 8,
+      "wilson95": [
+        0.0,
+        0.32440756488388023
+      ]
+    },
+    {
+      "family": "arc_challenge",
+      "task_type": "evaluation",
+      "arm": "oracle",
+      "K": 1,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 1.0,
+      "acc_sd": 0.0,
+      "acc_min": 1.0,
+      "acc_max": 1.0,
+      "chance": 1.0,
+      "n": 8,
+      "wilson95": [
+        0.6755924351161198,
+        1.0
+      ]
+    },
+    {
+      "family": "arc_challenge",
+      "task_type": "evaluation",
+      "arm": "realistic",
+      "K": 4,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 0.275,
+      "acc_sd": 0.16298006013006622,
+      "acc_min": 0.125,
+      "acc_max": 0.5,
+      "chance": 0.25,
+      "n": 8,
+      "wilson95": [
+        0.071479212752109,
+        0.5907245696898311
+      ],
+      "chance_test": {
+        "H0": "uniform pick among K",
+        "assumptions": {
+          "n_rows": 8,
+          "k_constant_within_family": true,
+          "distinct_rows": true,
+          "ok": true,
+          "note": "n>=5, single K (one chance level), distinct rows; seeds averaged first so rows are not repeated."
+        },
+        "observed": 0.275,
+        "chance": 0.25,
+        "p_one_sided": 0.41905,
+        "n_rep": 20000,
+        "seed": 12345
+      }
+    },
+    {
+      "family": "arc_challenge",
+      "task_type": "evaluation",
+      "arm": "random",
+      "K": 4,
+      "R@K": 0.0,
+      "hits_values": [
+        false
+      ],
+      "acc_mean": 0.0,
+      "acc_sd": 0.0,
+      "acc_min": 0.0,
+      "acc_max": 0.0,
+      "chance": 0.25,
+      "n": 8,
+      "wilson95": [
+        0.0,
+        0.32440756488388023
+      ]
+    },
+    {
+      "family": "hellaswag",
+      "task_type": "evaluation",
+      "arm": "oracle",
+      "K": 1,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 1.0,
+      "acc_sd": 0.0,
+      "acc_min": 1.0,
+      "acc_max": 1.0,
+      "chance": 1.0,
+      "n": 8,
+      "wilson95": [
+        0.6755924351161198,
+        1.0
+      ]
+    },
+    {
+      "family": "hellaswag",
+      "task_type": "evaluation",
+      "arm": "realistic",
+      "K": 4,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 0.2,
+      "acc_sd": 0.06846531968814576,
+      "acc_min": 0.125,
+      "acc_max": 0.25,
+      "chance": 0.25,
+      "n": 8,
+      "wilson95": [
+        0.071479212752109,
+        0.5907245696898311
+      ],
+      "chance_test": {
+        "H0": "uniform pick among K",
+        "assumptions": {
+          "n_rows": 8,
+          "k_constant_within_family": true,
+          "distinct_rows": true,
+          "ok": true,
+          "note": "n>=5, single K (one chance level), distinct rows; seeds averaged first so rows are not repeated."
+        },
+        "observed": 0.19999999999999998,
+        "chance": 0.25,
+        "p_one_sided": 0.8172,
+        "n_rep": 20000,
+        "seed": 12345
+      }
+    },
+    {
+      "family": "hellaswag",
+      "task_type": "evaluation",
+      "arm": "random",
+      "K": 4,
+      "R@K": 0.0,
+      "hits_values": [
+        false
+      ],
+      "acc_mean": 0.0,
+      "acc_sd": 0.0,
+      "acc_min": 0.0,
+      "acc_max": 0.0,
+      "chance": 0.25,
+      "n": 8,
+      "wilson95": [
+        0.0,
+        0.32440756488388023
+      ]
+    },
+    {
+      "family": "gsm8k",
+      "task_type": "simulation",
+      "arm": "oracle",
+      "K": 1,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 1.0,
+      "acc_sd": 0.0,
+      "acc_min": 1.0,
+      "acc_max": 1.0,
+      "chance": 1.0,
+      "n": 8,
+      "wilson95": [
+        0.6755924351161198,
+        1.0
+      ]
+    },
+    {
+      "family": "gsm8k",
+      "task_type": "simulation",
+      "arm": "realistic",
+      "K": 5,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 0.15,
+      "acc_sd": 0.10458250331675945,
+      "acc_min": 0.0,
+      "acc_max": 0.25,
+      "chance": 0.2,
+      "n": 8,
+      "wilson95": [
+        0.02241749145005667,
+        0.4708881822128535
+      ],
+      "chance_test": {
+        "H0": "uniform pick among K",
+        "assumptions": {
+          "n_rows": 8,
+          "k_constant_within_family": true,
+          "distinct_rows": true,
+          "ok": true,
+          "note": "n>=5, single K (one chance level), distinct rows; seeds averaged first so rows are not repeated."
+        },
+        "observed": 0.15,
+        "chance": 0.2,
+        "p_one_sided": 0.8365,
+        "n_rep": 20000,
+        "seed": 12345
+      }
+    },
+    {
+      "family": "gsm8k",
+      "task_type": "simulation",
+      "arm": "random",
+      "K": 5,
+      "R@K": 0.0,
+      "hits_values": [
+        false
+      ],
+      "acc_mean": 0.0,
+      "acc_sd": 0.0,
+      "acc_min": 0.0,
+      "acc_max": 0.0,
+      "chance": 0.2,
+      "n": 8,
+      "wilson95": [
+        0.0,
+        0.32440756488388023
+      ]
+    },
+    {
+      "family": "cruxeval",
+      "task_type": "simulation",
+      "arm": "oracle",
+      "K": 1,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 1.0,
+      "acc_sd": 0.0,
+      "acc_min": 1.0,
+      "acc_max": 1.0,
+      "chance": 1.0,
+      "n": 8,
+      "wilson95": [
+        0.6755924351161198,
+        1.0
+      ]
+    },
+    {
+      "family": "cruxeval",
+      "task_type": "simulation",
+      "arm": "realistic",
+      "K": 4,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 0.325,
+      "acc_sd": 0.06846531968814576,
+      "acc_min": 0.25,
+      "acc_max": 0.375,
+      "chance": 0.25,
+      "n": 8,
+      "wilson95": [
+        0.13684428582359742,
+        0.6942576053973727
+      ],
+      "chance_test": {
+        "H0": "uniform pick among K",
+        "assumptions": {
+          "n_rows": 8,
+          "k_constant_within_family": true,
+          "distinct_rows": true,
+          "ok": true,
+          "note": "n>=5, single K (one chance level), distinct rows; seeds averaged first so rows are not repeated."
+        },
+        "observed": 0.325,
+        "chance": 0.25,
+        "p_one_sided": 0.1769,
+        "n_rep": 20000,
+        "seed": 12345
+      }
+    },
+    {
+      "family": "cruxeval",
+      "task_type": "simulation",
+      "arm": "random",
+      "K": 4,
+      "R@K": 0.0,
+      "hits_values": [
+        false
+      ],
+      "acc_mean": 0.0,
+      "acc_sd": 0.0,
+      "acc_min": 0.0,
+      "acc_max": 0.0,
+      "chance": 0.25,
+      "n": 8,
+      "wilson95": [
+        0.0,
+        0.32440756488388023
+      ]
+    },
+    {
+      "family": "humaneval",
+      "task_type": "simulation",
+      "arm": "oracle",
+      "K": 1,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 1.0,
+      "acc_sd": 0.0,
+      "acc_min": 1.0,
+      "acc_max": 1.0,
+      "chance": 1.0,
+      "n": 8,
+      "wilson95": [
+        0.6755924351161198,
+        1.0
+      ]
+    },
+    {
+      "family": "humaneval",
+      "task_type": "simulation",
+      "arm": "realistic",
+      "K": 4,
+      "R@K": 1.0,
+      "hits_values": [
+        true
+      ],
+      "acc_mean": 0.375,
+      "acc_sd": 0.125,
+      "acc_min": 0.25,
+      "acc_max": 0.5,
+      "chance": 0.25,
+      "n": 8,
+      "wilson95": [
+        0.13684428582359742,
+        0.6942576053973727
+      ],
+      "chance_test": {
+        "H0": "uniform pick among K",
+        "assumptions": {
+          "n_rows": 8,
+          "k_constant_within_family": true,
+          "distinct_rows": true,
+          "ok": true,
+          "note": "n>=5, single K (one chance level), distinct rows; seeds averaged first so rows are not repeated."
+        },
+        "observed": 0.375,
+        "chance": 0.25,
+        "p_one_sided": 0.0539,
+        "n_rep": 20000,
+        "seed": 12345
+      }
+    },
+    {
+      "family": "humaneval",
+      "task_type": "simulation",
+      "arm": "random",
+      "K": 4,
+      "R@K": 0.0,
+      "hits_values": [
+        false
+      ],
+      "acc_mean": 0.0,
+      "acc_sd": 0.0,
+      "acc_min": 0.0,
+      "acc_max": 0.0,
+      "chance": 0.25,
+      "n": 8,
+      "wilson95": [
+        0.0,
+        0.32440756488388023
+      ]
+    }
+  ],
+  "phi_realistic_vs_random": {
+    "phi": 0.4337266557190002,
+    "ci95": [
+      0.3581282872647293,
+      0.5036750820168376
+    ],
+    "n": 480,
+    "note": "descriptive only; Fisher-z normality assumption violated for binary data"
+  },
+  "within_family_gaps_B_minus_C": {
+    "sst2": 0.575,
+    "arc_challenge": 0.275,
+    "hellaswag": 0.2,
+    "gsm8k": 0.15000000000000002,
+    "cruxeval": 0.325,
+    "humaneval": 0.375
+  },
+  "sign_test_gaps": {
+    "assumptions": {
+      "n_families": 6,
+      "assumption": "family gaps independent (six distinct sources/splits); under H0 (R@K irrelevant within task) each gap sign is a fair coin",
+      "ok": true,
+      "note": "only 6 families: exact binomial p reported, labelled small-N."
+    },
+    "n_positive": 6,
+    "n_total": 6,
+    "p_one_sided": 0.015625
+  },
+  "stratum_realistic_acc": {
+    "evaluation": {
+      "families": [
+        "sst2",
+        "arc_challenge",
+        "hellaswag"
+      ],
+      "mean_acc": 0.35000000000000003
+    },
+    "simulation": {
+      "families": [
+        "gsm8k",
+        "cruxeval",
+        "humaneval"
+      ],
+      "mean_acc": 0.2833333333333333
+    }
+  },
+  "oracle_ceiling_families": [
+    "sst2",
+    "arc_challenge",
+    "hellaswag",
+    "gsm8k",
+    "cruxeval",
+    "humaneval"
+  ],
+  "random_at_or_below_chance_families": [
+    "sst2",
+    "arc_challenge",
+    "hellaswag",
+    "gsm8k",
+    "cruxeval",
+    "humaneval"
+  ],
+  "cpu_wall_seconds": 0.5737922191619873,
+  "cpu_note": "local Mac CPU only; no GPU budget spent; ModernBERT rate (8.428 texts/s) not needed: 720 tiny decisions."
+}
