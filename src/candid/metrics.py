@@ -1,0 +1,177 @@
+"""Preregistered estimator set for CANDID.
+
+All functions take plain numpy arrays; no sklearn/scipy dependency so the
+package stays CPU-installable offline.
+
+Conventions
+-----------
+probs: (N, C) predicted distribution, rows sum to 1.
+labels: (N,) integer gold class in [0, C).
+confidence: max prob; prediction: argmax prob.
+
+Estimators
+----------
+ece: equal-width binned expected calibration error.
+debiased_ece: noise-subtracted ECE. Per bin, subtract the expected absolute
+    deviation of the accuracy estimate under perfect calibration,
+    E|acc - conf| ~= sqrt(2*conf*(1-conf)/(pi*n_b)) (normal approximation
+    to the binomial), floored at zero, then take the weighted mean. This
+    matches the Roelofs et al. intuition that small bins inflate raw ECE.
+brier_score: mean squared error to one-hot labels.
+murphy_decomposition: per-class one-vs-rest binned decomposition into
+    (reliability, resolution, uncertainty) averaged over classes.
+selective_risk_at_fpr: error detector s = 1 - confidence; threshold chosen
+    on correct samples so P(abstain | correct) <= fpr_target; report risk
+    P(error | retained) and coverage P(retained).
+coverage: fraction not abstained.
+auroc / auprc: error-detection scores (positive = error, score = 1-conf).
+"""
+
+from __future__ import annotations
+
+import numpy as np
+
+
+def _as_arrays(probs, labels):
+    P = np.asarray(probs, dtype=np.float64)
+    y = np.asarray(labels, dtype=np.int64)
+    assert P.ndim == 2 and y.ndim == 1 and len(P) == len(y)
+    return P, y
+
+
+def ece(probs, labels, n_bins: int = 10) -> float:
+    P, y = _as_arrays(probs, labels)
+    conf = P.max(axis=1)
+    pred = P.argmax(axis=1)
+    correct = (pred == y).astype(np.float64)
+    edges = np.linspace(0.0, 1.0, n_bins + 1)
+    total = 0.0
+    for b in range(n_bins):
+        lo, hi = edges[b], edges[b + 1]
+        m = (conf > lo) & (conf <= hi) if b > 0 else (conf >= lo) & (conf <= hi)
+        n_b = int(m.sum())
+        if n_b == 0:
+            continue
+        total += (n_b / len(y)) * abs(float(correct[m].mean()) - float(conf[m].mean()))
+    return float(total)
+
+
+def debiased_ece(probs, labels, n_bins: int = 10) -> float:
+    P, y = _as_arrays(probs, labels)
+    conf = P.max(axis=1)
+    pred = P.argmax(axis=1)
+    correct = (pred == y).astype(np.float64)
+    edges = np.linspace(0.0, 1.0, n_bins + 1)
+    total = 0.0
+    for b in range(n_bins):
+        lo, hi = edges[b], edges[b + 1]
+        m = (conf > lo) & (conf <= hi) if b > 0 else (conf >= lo) & (conf <= hi)
+        n_b = int(m.sum())
+        if n_b == 0:
+            continue
+        c_b = float(conf[m].mean())
+        a_b = float(correct[m].mean())
+        # Expected |acc - conf| under perfect calibration (normal approx).
+        noise = float(np.sqrt(2.0 * c_b * (1.0 - c_b) / (np.pi * n_b)))
+        total += (n_b / len(y)) * max(0.0, abs(a_b - c_b) - noise)
+    return float(total)
+
+
+def brier_score(probs, labels) -> float:
+    P, y = _as_arrays(probs, labels)
+    Y = np.zeros_like(P)
+    Y[np.arange(len(y)), y] = 1.0
+    return float(np.mean(np.sum((P - Y) ** 2, axis=1)))
+
+
+def murphy_decomposition(probs, labels, n_bins: int = 10) -> dict:
+    """One-vs-rest binned Murphy decomposition, averaged over classes."""
+    P, y = _as_arrays(probs, labels)
+    N, C = P.shape
+    edges = np.linspace(0.0, 1.0, n_bins + 1)
+    rels, ress, uncs = [], [], []
+    for c in range(C):
+        pc = P[:, c]
+        yc = (y == c).astype(np.float64)
+        base = float(yc.mean())
+        uncs.append(base * (1.0 - base))
+        rel, res = 0.0, 0.0
+        for b in range(n_bins):
+            lo, hi = edges[b], edges[b + 1]
+            m = (pc > lo) & (pc <= hi) if b > 0 else (pc >= lo) & (pc <= hi)
+            n_b = int(m.sum())
+            if n_b == 0:
+                continue
+            w = n_b / N
+            rel += w * (float(yc[m].mean()) - float(pc[m].mean())) ** 2
+            res += w * (float(yc[m].mean()) - base) ** 2
+        rels.append(rel)
+        ress.append(res)
+    return {
+        "reliability": float(np.mean(rels)),
+        "resolution": float(np.mean(ress)),
+        "uncertainty": float(np.mean(uncs)),
+        "brier": brier_score(P, y),
+    }
+
+
+def selective_risk_at_fpr(confidences, correctness, fpr_target: float = 0.1) -> dict:
+    """Abstain on s = 1 - confidence with FPR capped on correct samples.
+
+    FPR here = P(abstain | correct). Threshold tau = the (1 - fpr_target)
+    quantile of s among correct samples (higher interpolation), abstain iff
+    s >= tau. Returns threshold, coverage, selective risk, and counts.
+    """
+    conf = np.asarray(confidences, dtype=np.float64)
+    corr = np.asarray(correctness, dtype=bool)
+    assert len(conf) == len(corr) and 0.0 < fpr_target < 1.0
+    s = 1.0 - conf
+    if corr.sum() == 0 or (~corr).sum() == 0:
+        return {"threshold": 1.0, "coverage": 1.0, "selective_risk": float((~corr).mean()),
+                "n_retained": int(len(conf)), "n_abstained": 0}
+    tau = float(np.quantile(s[corr], 1.0 - fpr_target, method="higher"))
+    abstain = s >= tau
+    retained = ~abstain
+    n_ret = int(retained.sum())
+    risk = float((~corr[retained]).mean()) if n_ret else 0.0
+    return {"threshold": tau, "coverage": float(n_ret / len(conf)),
+            "selective_risk": risk, "n_retained": n_ret,
+            "n_abstained": int(abstain.sum())}
+
+
+def coverage(abstained) -> float:
+    a = np.asarray(abstained, dtype=bool)
+    return float((~a).mean()) if len(a) else 1.0
+
+
+def auroc(scores, labels) -> float:
+    """P(score_pos > score_neg) + 0.5 P(tie); 0.5 if degenerate."""
+    s = np.asarray(scores, dtype=np.float64)
+    y = np.asarray(labels, dtype=np.int64)
+    pos, neg = s[y == 1], s[y == 0]
+    if len(pos) == 0 or len(neg) == 0:
+        return 0.5
+    gt = (pos[:, None] > neg[None, :]).mean()
+    eq = (pos[:, None] == neg[None, :]).mean()
+    return float(gt + 0.5 * eq)
+
+
+def auprc(scores, labels) -> float:
+    """Step-function average precision (positive = 1)."""
+    s = np.asarray(scores, dtype=np.float64)
+    y = np.asarray(labels, dtype=np.int64)
+    P = int((y == 1).sum())
+    if P == 0:
+        return 0.0
+    order = np.argsort(-s, kind="stable")
+    ys = y[order]
+    tp_cum = np.cumsum(ys == 1)
+    prec = tp_cum / np.arange(1, len(ys) + 1)
+    rec = tp_cum / P
+    # Integrate over distinct recall steps with precision envelope fix.
+    ap = 0.0
+    prev_r = 0.0
+    for p, r in zip(prec.tolist(), rec.tolist()):
+        ap += (r - prev_r) * p
+        prev_r = r
+    return float(ap)
