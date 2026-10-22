@@ -118,9 +118,22 @@ def murphy_decomposition(probs, labels, n_bins: int = 10) -> dict:
 def selective_risk_at_fpr(confidences, correctness, fpr_target: float = 0.1) -> dict:
     """Abstain on s = 1 - confidence with FPR capped on correct samples.
 
-    FPR here = P(abstain | correct). Threshold tau = the (1 - fpr_target)
-    quantile of s among correct samples (higher interpolation), abstain iff
-    s >= tau. Returns threshold, coverage, selective risk, and counts.
+    FPR here = P(abstain | correct). Start with the (1 - fpr_target)
+    quantile of s among correct samples (higher interpolation), abstaining
+    iff s >= tau. Keep an already-valid threshold; otherwise raise it to
+    the first representable value above a correct-score group that meets
+    the cap. Ties are never split.
+
+    For finite one-dimensional confidences in [0, 1] with both correctness
+    classes present, compare the binary64 empirical ratio (number of correct
+    samples abstained / number correct) to the supplied floating target
+    without reducing either scalar's precision. Thresholds may exceed 1 or
+    be subnormal; retain their full precision when reconstructing the mask.
+    Returns threshold, coverage, selective risk, and counts.
+
+    The legacy single-class/empty-input branch is unchanged: it reports no
+    abstentions and threshold 1.0, which is a sentinel, not necessarily an
+    executable cutoff (a zero confidence has score 1).
     """
     conf = np.asarray(confidences, dtype=np.float64)
     corr = np.asarray(correctness, dtype=bool)
@@ -130,6 +143,19 @@ def selective_risk_at_fpr(confidences, correctness, fpr_target: float = 0.1) -> 
         return {"threshold": 1.0, "coverage": 1.0, "selective_risk": float((~corr).mean()),
                 "n_retained": int(len(conf)), "n_abstained": 0}
     tau = float(np.quantile(s[corr], 1.0 - fpr_target, method="higher"))
+    correct_scores = s[corr]
+    n_correct = len(correct_scores)
+    if np.float64(int(np.count_nonzero(correct_scores >= tau)) / n_correct) > fpr_target:
+        values, group_sizes = np.unique(correct_scores, return_counts=True)
+        n_above = n_correct
+        for boundary, group_size in zip(values, group_sizes):
+            n_above -= int(group_size)
+            # Strong float64 rates avoid float16/32 target scalar promotion.
+            if np.float64(n_above / n_correct) <= fpr_target:
+                # The successor of zero is intentionally subnormal.
+                with np.errstate(under="ignore"):
+                    tau = float(np.nextafter(boundary, np.inf))
+                break
     abstain = s >= tau
     retained = ~abstain
     n_ret = int(retained.sum())
