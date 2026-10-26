@@ -157,7 +157,11 @@ def auroc(scores, labels) -> float:
 
 
 def auprc(scores, labels) -> float:
-    """Step-function average precision (positive = 1)."""
+    """Step-function average precision (positive = 1), grouping tied scores.
+
+    Sum recall increments times precision at each distinct score threshold;
+    this is not trapezoidal PR area or precision-envelope interpolation.
+    """
     s = np.asarray(scores, dtype=np.float64)
     y = np.asarray(labels, dtype=np.int64)
     P = int((y == 1).sum())
@@ -166,9 +170,12 @@ def auprc(scores, labels) -> float:
     order = np.argsort(-s, kind="stable")
     ys = y[order]
     tp_cum = np.cumsum(ys == 1)
-    prec = tp_cum / np.arange(1, len(ys) + 1)
-    rec = tp_cum / P
-    # Integrate over distinct recall steps with precision envelope fix.
+    sorted_scores = s[order]
+    # A threshold includes every row with that score, never part of a tie.
+    ends = np.r_[np.flatnonzero(sorted_scores[:-1] != sorted_scores[1:]), len(ys) - 1]
+    prec = tp_cum[ends] / (ends + 1)
+    rec = tp_cum[ends] / P
+    # Integrate the step-function precision-recall curve.
     ap = 0.0
     prev_r = 0.0
     for p, r in zip(prec.tolist(), rec.tolist()):
