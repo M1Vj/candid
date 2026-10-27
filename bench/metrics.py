@@ -14,25 +14,63 @@ computed answer count as a hit.
 
 from __future__ import annotations
 
+from decimal import Decimal, InvalidOperation, localcontext
 from typing import List, Sequence
 
 
 def normalize_answer(text: str) -> str:
     """Normalise an answer string for comparison.
 
-    - strip + collapse internal whitespace + lowercase;
-    - if the result parses as a float, return a canonical numeric form
-      (integers as ``"18"``, non-integers via ``repr``), so ``"18"``,
-      ``" 18 "`` and ``"18.0"`` all match.
+    Collapse whitespace and lowercase text. Float parsing gates the legacy
+    numeric grammar, but finite values are compared as exact decimals, not
+    rounded binary floats. Signed zero becomes "0"; explicit inf/nan aliases
+    retain their legacy forms. Decimal exponents outside the parser's range
+    fall back to the collapsed text.
+
+    Tuple-based formatting neither rounds nor changes the caller's decimal
+    context. Adjusted exponents from -6 through 20 use fixed notation (e.g.
+    "18", "2.5"); others use scientific notation. Output size is linear in
+    the input coefficient length, never in the exponent's magnitude.
     """
     collapsed = " ".join(str(text).split()).lower()
     try:
-        value = float(collapsed)
+        legacy_value = float(collapsed)
     except ValueError:
         return collapsed
-    if value.is_integer():
-        return str(int(value))
-    return repr(value)
+    try:
+        # A local trap makes out-of-range parsing predictable even when the
+        # caller disables InvalidOperation, without leaking flags to it.
+        with localcontext() as context:
+            context.traps[InvalidOperation] = True
+            value = Decimal(collapsed)
+    except InvalidOperation:
+        return collapsed
+    if not value.is_finite():
+        return repr(legacy_value)
+    sign, digits, exponent = value.as_tuple()
+    if not any(digits):
+        return "0"
+    end = len(digits)
+    while digits[end - 1] == 0:
+        end -= 1
+    exponent += len(digits) - end
+    coefficient = "".join(str(digit) for digit in digits[:end])
+    adjusted = exponent + end - 1
+    prefix = "-" if sign else ""
+    if -6 <= adjusted <= 20:
+        point = end + exponent
+        if point <= 0:
+            body = "0." + "0" * (-point) + coefficient
+        elif point >= end:
+            body = coefficient + "0" * (point - end)
+        else:
+            body = coefficient[:point] + "." + coefficient[point:]
+    else:
+        body = coefficient[0]
+        if end > 1:
+            body += "." + coefficient[1:]
+        body += f"e{adjusted:+d}"
+    return prefix + body
 
 
 def option_hit(gold_answer: str, predicted_options: Sequence[str]) -> bool:
