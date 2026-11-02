@@ -171,14 +171,26 @@ def coverage(abstained) -> float:
 
 
 def auroc(scores, labels) -> float:
-    """P(score_pos > score_neg) + 0.5 P(tie); 0.5 if degenerate."""
+    """P(score_pos > score_neg) + 0.5 P(tie); 0.5 if degenerate.
+
+    Uses linear auxiliary memory rather than a matrix of all score pairs.
+    """
     s = np.asarray(scores, dtype=np.float64)
     y = np.asarray(labels, dtype=np.int64)
     pos, neg = s[y == 1], s[y == 0]
     if len(pos) == 0 or len(neg) == 0:
         return 0.5
-    gt = (pos[:, None] > neg[None, :]).mean()
-    eq = (pos[:, None] == neg[None, :]).mean()
+    # Count strictly smaller and equal negative scores without allocating
+    # a positive-by-negative matrix. NaN pairs contribute zero, as in the
+    # pairwise comparisons, but still count toward the original denominator.
+    n_pairs = len(pos) * len(neg)
+    neg = np.sort(neg[~np.isnan(neg)])
+    pos = pos[~np.isnan(pos)]
+    left = np.searchsorted(neg, pos, side="left")
+    right = np.searchsorted(neg, pos, side="right")
+    # Python integers avoid overflowing fixed-width pair-count accumulators.
+    gt = sum(map(int, left)) / n_pairs
+    eq = sum(map(int, right - left)) / n_pairs
     return float(gt + 0.5 * eq)
 
 
