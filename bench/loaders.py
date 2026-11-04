@@ -74,6 +74,8 @@ def load_family(name: str, fixtures_dir: Path | str = FIXTURE_DIR) -> list:
     if not rows:
         raise ValueError(f"{path} contains no rows")
     for i, row in enumerate(rows):
+        if not isinstance(row, dict):
+            raise ValueError(f"{path} row {i} must be an object")
         missing = [key for key in REQUIRED_KEYS if key not in row]
         if missing:
             raise ValueError(f"{path} row {i} missing keys {missing}")
@@ -81,9 +83,17 @@ def load_family(name: str, fixtures_dir: Path | str = FIXTURE_DIR) -> list:
             raise ValueError(f"{path} row {i} family {row['family']!r} != {name!r}")
         if row["task_type"] != FAMILIES[name]["task_type"]:
             raise ValueError(f"{path} row {i} task_type mismatch")
+        for key in ("input", "gold_answer"):
+            if not isinstance(row[key], str) or not row[key].strip():
+                raise ValueError(f"{path} row {i} {key} must be a nonempty string")
         options = row["gold_option_set"]
         if not isinstance(options, list) or not options:
             raise ValueError(f"{path} row {i} has empty gold_option_set")
+        for j, option in enumerate(options):
+            if not isinstance(option, str) or not option.strip():
+                raise ValueError(
+                    f"{path} row {i} gold_option_set option {j} must be a nonempty string"
+                )
         gold = normalize_answer(row["gold_answer"])
         if all(normalize_answer(option) != gold for option in options):
             raise ValueError(f"{path} row {i} gold not covered by option set")
