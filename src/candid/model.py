@@ -15,6 +15,11 @@ calibration split. decide() never updates them; is_calibrated is False
 until the held-out fit has happened, so no calibrated claim can be made
 before then.
 
+The final distribution channel (index K) means none of the K candidates.
+It always requests abstention when selected: after conformal fitting, only
+a singleton containing a real candidate is accepted; before fitting, the
+model abstains on a none-channel winner or when every probability is < 0.5.
+
 Design choice: model emits phrase-table strings for comparability (R@K
 computable). Alternative rejected: free-text generation (breaks one-pass
 and comparability).
@@ -116,11 +121,15 @@ class CandidModel(nn.Module):
             calibrated = False
         if self.conformal.is_fitted:
             sets = self.conformal.prediction_sets(probs)
-            abstain = np.array([len(s) != 1 for s in sets], dtype=bool)
+            abstain = np.array(
+                [len(s) != 1 or self.n_options in s for s in sets], dtype=bool
+            )
         else:
             sets = None
-            # Pre-fit fallback: abstain iff max prob < 0.5 (documented).
-            abstain = probs.max(axis=1) < 0.5
+            # Keep the low-confidence fallback, and honor explicit abstention.
+            abstain = (probs.max(axis=1) < 0.5) | (
+                probs.argmax(axis=1) == self.n_options
+            )
         if decoder == "retrieval" and self.retrieval is not None:
             options = self.retrieval.decode(opt.detach().cpu())["strings"]
         elif decoder == "learned" and self.learned_decoder is not None:
