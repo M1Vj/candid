@@ -2,6 +2,8 @@
 
 Status: research artifact, 2026-10-05. Code + frozen result files. No Hugging Face upload has been performed; no production model is claimed.
 
+For the latest verified code state, open review branches and handoff limits, start with the [project journal](journal.md). The research results below retain their original provenance.
+
 ## The question (30 seconds)
 
 System One decision models return a calibrated distribution over options, but the caller must supply the option set in advance. CANDID asks: **is the published evaluation/simulation boundary (high scores on judgement tasks, collapse on tasks whose answer must be computed) an option-construction deficit, measurable as option-set recall `R@K` before the model runs?**
