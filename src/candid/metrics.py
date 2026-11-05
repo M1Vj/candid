@@ -31,6 +31,8 @@ auroc / auprc: error-detection scores (positive = error, score = 1-conf).
 
 from __future__ import annotations
 
+from operator import index
+
 import numpy as np
 
 
@@ -45,7 +47,8 @@ def _bin_edges(n_bins: int) -> np.ndarray:
     """Reject empty bin partitions instead of reporting zero calibration error."""
     if n_bins <= 0:
         raise ValueError("n_bins must be greater than zero")
-    return np.linspace(0.0, 1.0, n_bins + 1)
+    # Convert before addition so fixed-width NumPy integers cannot wrap.
+    return np.linspace(0.0, 1.0, index(n_bins) + 1)
 
 
 def ece(probs, labels, n_bins: int = 10) -> float:
