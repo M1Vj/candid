@@ -4,6 +4,18 @@ import torch
 from candid.losses import set_loss
 
 
+def require_cpu_log_softmax(dtype):
+    """Skip only a missing upstream CPU dtype kernel, before testing set_loss."""
+    try:
+        torch.log_softmax(torch.zeros(1, 2, dtype=dtype, device='cpu'), dim=1)
+    except RuntimeError as exc:
+        if dtype == torch.float16 and str(exc) == (
+            "\"log_softmax_lastdim_kernel_impl\" not implemented for 'Half'"
+        ):
+            pytest.skip('This Torch CPU runtime lacks float16 log_softmax')
+        raise
+
+
 def inputs(batch=2, targets=2, requires_grad=True, dtype=torch.float32):
     gen = torch.Generator().manual_seed(613)
     opt = torch.randn(batch, 3, 4, generator=gen, dtype=dtype, requires_grad=requires_grad)
@@ -90,6 +102,7 @@ def test_one_synthetic_gradient_step_reduces_same_fixed_objective():
 @pytest.mark.parametrize('dtype', [torch.float16, torch.bfloat16])
 @pytest.mark.parametrize('batch', [1000, 10000])
 def test_low_precision_accumulation_preserves_uniform_batch_mean(dtype, batch):
+    require_cpu_log_softmax(dtype)
     # Float16 total sums can overflow; bfloat16 totals stop incrementing early.
     opt = torch.tensor([[[1.,0.], [0.,1.]]], dtype=dtype).repeat(batch,1,1).requires_grad_()
     logits = torch.zeros(batch,3,dtype=dtype,requires_grad=True)
@@ -105,6 +118,7 @@ def test_low_precision_accumulation_preserves_uniform_batch_mean(dtype, batch):
 
 
 def test_finite_half_logits_do_not_poison_zero_initializer():
+    require_cpu_log_softmax(torch.float16)
     # Sum(logp)*0 would create inf*0 even though each log-probability is finite.
     opt = torch.ones(200,2,2,requires_grad=True)
     logits = torch.tensor([[0.,-1000.,0.]],dtype=torch.float16).repeat(200,1).requires_grad_()
