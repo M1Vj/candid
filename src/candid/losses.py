@@ -280,6 +280,12 @@ def set_loss(
     solver: "exact" (default), "greedy", or "fixed" (diagonal control).
     pred_strings / target_strings: (B, K) / (B, T) strings, required
       unless match_cost == "cosine".
+
+    Returns scalar tensors, including a differentiable ``loss`` for backward().
+    Assignment is discrete and detached; gradients flow through the selected
+    classification, embedding and Brier terms. For logging or JSON, explicitly
+    use ``value.detach().item()``. Existing batch normalization, abstain exclusion
+    and empty-target scoring semantics are unchanged.
     """
     B, K, D = option_reprs.shape
     T = target_indices.shape[1]
@@ -289,25 +295,31 @@ def set_loss(
     if solver not in ("exact", "greedy", "fixed"):
         raise ValueError(f"unknown solver {solver!r}")
     logp_opt = F.log_softmax(dist_logits[:, :K], dim=1)  # (B, K) over slots
-    cls_total, emb_total, brier_total = 0.0, 0.0, 0.0
     qn = F.normalize(option_reprs.float(), dim=-1)
     tn = F.normalize(target_embs.float(), dim=-1)
+    # Python-number accumulation previously avoided half-precision overflow.
+    # Keep that safety without detaching gradients or summing values for zero.
+    acc_dtype = torch.float64 if logp_opt.dtype == torch.float64 else torch.float32
+    cls_total = logp_opt[..., :0].sum(dtype=acc_dtype)
+    emb_total = qn[..., :0].sum()
+    brier_total = logp_opt[..., :0].sum(dtype=acc_dtype)
     for b in range(B):
         ps = pred_strings[b] if pred_strings is not None else None
         ts = target_strings[b] if target_strings is not None else None
-        cost = build_match_cost(
-            match_cost, logp_opt[b], qn[b], tn[b], ps, ts, idf
-        )
-        slot_for_target = assign_targets_to_slots(cost, solver=solver)
+        with torch.no_grad():
+            cost = build_match_cost(
+                match_cost, logp_opt[b], qn[b], tn[b], ps, ts, idf
+            )
+            slot_for_target = assign_targets_to_slots(cost, solver=solver)
         for j, i in enumerate(slot_for_target):
-            cls_total += -float(logp_opt[b, i])
-            cos = float((qn[b, i] * tn[b, j]).sum())
-            emb_total += 1.0 - cos
+            cls_total = cls_total - logp_opt[b, i]
+            cos = (qn[b, i] * tn[b, j]).sum()
+            emb_total = emb_total + 1.0 - cos
         # Brier proper term on the induced K-way distribution (abstain excluded).
-        p = F.softmax(dist_logits[b, :K], dim=0)
-        onehot = torch.zeros(K)
+        p = F.softmax(dist_logits[b, :K], dim=0).to(acc_dtype)
+        onehot = torch.zeros_like(p)
         onehot[slot_for_target[0] if T else 0] = 1.0
-        brier_total += float(((p - onehot) ** 2).sum())
+        brier_total = brier_total + ((p - onehot) ** 2).sum()
     n = max(B, 1)
     total = cls_total / n + emb_total / n + lambda_brier * brier_total / n
     return {"loss": total, "cls": cls_total / n, "emb": emb_total / n,
