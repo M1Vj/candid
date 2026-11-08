@@ -6,6 +6,11 @@ Threshold: qhat = ceil((n+1)(1-alpha))/n quantile of calibration scores
 C(x) = {c : p_c >= 1 - qhat}; the model abstains iff |C(x)| != 1
 (empty = uncertain, >1 = ambiguous).
 
+When the corrected rank exceeds n, use qhat = 1, the upper bound of
+1 - p_true for valid probabilities. This is equivalent to an infinite
+threshold for prediction-set membership, but keeps returned metadata finite.
+The complete class set then abstains unless it contains just one class.
+
 Design choice: singleton rule for abstention. Alternative rejected:
 abstain iff max-prob < tau (equivalent to empty-set check only, misses
 ambiguity between two strong options).
@@ -32,9 +37,14 @@ class SplitConformalAbstainer:
         p_true = cal_probs[np.arange(len(cal_labels)), cal_labels]
         scores = 1.0 - p_true
         n = len(scores)
-        level = float(np.ceil((n + 1) * (1.0 - self.alpha)) / n)
-        level = min(max(level, 0.0), 1.0)
-        self.qhat_ = float(np.quantile(scores, level, method="higher"))
+        rank = np.ceil((n + 1) * (1.0 - self.alpha))
+        if n > 0 and rank > n:
+            self.qhat_ = 1.0
+        else:
+            # Preserve the finite-rank estimator and empty-input rejection.
+            level = float(rank / n)
+            level = min(max(level, 0.0), 1.0)
+            self.qhat_ = float(np.quantile(scores, level, method="higher"))
         return self.qhat_
 
     def prediction_sets(self, probs: np.ndarray) -> list[set[int]]:
