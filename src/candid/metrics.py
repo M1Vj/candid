@@ -8,6 +8,8 @@ Conventions
 probs: (N, C) predicted distribution, rows sum to 1.
 labels: (N,) integer gold class in [0, C).
 confidence: max prob; prediction: argmax prob.
+n_bins: positive integer for binned estimators; nonpositive counts raise
+    ValueError rather than describing an empty partition as calibrated.
 
 Estimators
 ----------
@@ -29,6 +31,8 @@ auroc / auprc: error-detection scores (positive = error, score = 1-conf).
 
 from __future__ import annotations
 
+from operator import index
+
 import numpy as np
 
 
@@ -39,12 +43,20 @@ def _as_arrays(probs, labels):
     return P, y
 
 
+def _bin_edges(n_bins: int) -> np.ndarray:
+    """Reject empty bin partitions instead of reporting zero calibration error."""
+    if n_bins <= 0:
+        raise ValueError("n_bins must be greater than zero")
+    # Convert before addition so fixed-width NumPy integers cannot wrap.
+    return np.linspace(0.0, 1.0, index(n_bins) + 1)
+
+
 def ece(probs, labels, n_bins: int = 10) -> float:
     P, y = _as_arrays(probs, labels)
     conf = P.max(axis=1)
     pred = P.argmax(axis=1)
     correct = (pred == y).astype(np.float64)
-    edges = np.linspace(0.0, 1.0, n_bins + 1)
+    edges = _bin_edges(n_bins)
     total = 0.0
     for b in range(n_bins):
         lo, hi = edges[b], edges[b + 1]
@@ -61,7 +73,7 @@ def debiased_ece(probs, labels, n_bins: int = 10) -> float:
     conf = P.max(axis=1)
     pred = P.argmax(axis=1)
     correct = (pred == y).astype(np.float64)
-    edges = np.linspace(0.0, 1.0, n_bins + 1)
+    edges = _bin_edges(n_bins)
     total = 0.0
     for b in range(n_bins):
         lo, hi = edges[b], edges[b + 1]
@@ -88,7 +100,7 @@ def murphy_decomposition(probs, labels, n_bins: int = 10) -> dict:
     """One-vs-rest binned Murphy decomposition, averaged over classes."""
     P, y = _as_arrays(probs, labels)
     N, C = P.shape
-    edges = np.linspace(0.0, 1.0, n_bins + 1)
+    edges = _bin_edges(n_bins)
     rels, ress, uncs = [], [], []
     for c in range(C):
         pc = P[:, c]
