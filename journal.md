@@ -3,7 +3,21 @@
 A short restart point for code maintenance. Keep the research record in its existing
 source files; record material changes here without copying experiment logs.
 
-## Current checkpoint: 2026-11-05
+## Current checkpoint: 2026-11-28
+
+- Main at review: [`868b37b`](https://github.com/M1Vj/candid/commit/868b37bab0167ca36626f72276bd224b0d479945).
+  The conformal, AUROC, and fixture validation patches below have merged
+  ([#5](https://github.com/M1Vj/candid/pull/5),
+  [#6](https://github.com/M1Vj/candid/pull/6),
+  [#7](https://github.com/M1Vj/candid/pull/7)).
+  [#11](https://github.com/M1Vj/candid/pull/11) also merged to preserve
+  autograd through the set loss.
+- The [explicit abstention fix (#9)](https://github.com/M1Vj/candid/pull/9)
+  and [calibration bin fix (#10)](https://github.com/M1Vj/candid/pull/10)
+  were open at this checkpoint. Check their latest status and test receipts
+  before picking up related work.
+
+## November 5 checkpoint
 
 - Inspected main: [`42f1c2c0e44caefc2087e53f46942fc797a88d7b`](https://github.com/M1Vj/candid/commit/42f1c2c0e44caefc2087e53f46942fc797a88d7b).
   Recheck the current head and open PRs before continuing; this is a dated snapshot.
