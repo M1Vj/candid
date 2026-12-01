@@ -40,28 +40,28 @@ Two independent projects. Both are measured, pre-registered or critically review
 
 ## 2. PARSEC — calibrated abstention under paraphrase attack
 
-`github.com/M1Vj/parsec` · Apache-2.0 · 64 tests · paper draft in `docs/paper/`
+`github.com/M1Vj/parsec` · Apache-2.0 · paper draft in `docs/paper/`
 
 **The problem.** The AI-text-detection literature reports accuracy and AUROC, which hides the two properties that decide whether a detector is safe to deploy: whether its probabilities mean anything, and whether it knows when to shut up. Data attribution research had already shown detectors are biased against non-native English writers and that two universities disabled theirs.
 
-**What I built.** A pre-registered measurement study over the published RAID adversarial splits, reporting debiased expected calibration error, the Brier score with its Murphy decomposition, and selective risk at matched false-positive rate — plus a non-native-English control arm — instead of accuracy and AUROC.
+**What I built.** A [pre-registered measurement study](https://github.com/M1Vj/parsec/blob/8c8929a62a798471a3c02739edf272eb8a9fc11f/docs/RESULTS.md) on a slice of the RAID training split. It reports debiased expected calibration error (ECE), Brier score and its decomposition, and selective risk at matched false-positive rates alongside AUROC.
 
 
 ### Measured results
 
-- A detector fine-tuned **only** on un-attacked text holds through a lexical perturbation and then loses calibration under paraphrase while *keeping* its discrimination (AUROC 0.95–0.97). The risk-robustness prediction failed and is reported as failed.
-- The System One head (`jaredpalmer/kev-0.8b`), evaluated zero-shot, carries no detection signal at any dose: AUROC 0.31–0.57. A clean negative.
-- Every rate carries a bootstrap interval; the small-sample power limit is stated in the results document rather than buried.
+- Across three temperature-scaled ModernBERT seeds, AUROC was 1.000 on clean text and 0.998–1.000 under paraphrase, while debiased ECE rose in all three matched comparisons. Paired intervals for changes in selective risk and true-positive rate included zero; those changes were not established. See the [historical aggregate results](https://github.com/M1Vj/parsec/blob/8c8929a62a798471a3c02739edf272eb8a9fc11f/results/by_cell.json).
+- Across three prompt wordings on the pooled evaluation slice, zero-shot KEV (`jaredpalmer/kev-0.8b`) had AUROC 0.397–0.485 and a true-positive rate of zero at the target 1% false-positive rate.
+- The [study report](https://github.com/M1Vj/parsec/blob/8c8929a62a798471a3c02739edf272eb8a9fc11f/docs/RESULTS.md) documents the bootstrap intervals, small-sample limits, and deviations from preregistration.
 
 
 ### What I found that I did not expect
 
-**Calibration and accuracy fail differently.** Under paraphrase the model keeps ranking well and stops meaning what its numbers say. An accuracy-only report would have called this model robust. That single observation is why the paper argues for reporting calibration and abstention at a matched false-positive rate.
+**Calibration can worsen while ranking holds.** Under paraphrase, ModernBERT still ranked examples well, but its probability estimates were less well calibrated. AUROC alone would have missed that degradation. This is why the study reports calibration and selective risk alongside discrimination.
 
 
 ## Engineering and rigor, beyond the two papers
 
-- **Pre-registration before results.** Estimators, bin counts, seeds, thresholds and operating points fixed in a committed file before the first evaluation run.
+- **Pre-registration before results.** The study plan specified estimators, bin counts, seeds, thresholds and operating points before evaluation; the PARSEC report records deviations from that plan.
 - **Deterministic reporting.** Tables, figures and JSON summaries are pure functions of prediction files; a re-render is byte-identical, verified on both projects.
 - **Real solver, real bug.** scipy's exact assignment with a tested greedy fallback, and a test proving the two agree on small cases.
 - **Verified provenance.** Every dataset revision, licence and observed schema recorded with the endpoint that confirmed it; three wrong arXiv identifiers I had memorised were caught and corrected before citation.
@@ -73,14 +73,14 @@ Two independent projects. Both are measured, pre-registered or critically review
 Short form, three lines:
 
 - **Built CANDID**, an open-source (Apache-2.0) decision model that generates its own answer options and returns a calibrated distribution over them in one forward pass; showed across 6 task families and 143,690 trials that accuracy is capped by option-set recall, that the effect survives difficulty stratification, and that recall without slot alignment actively hurts.
-- **Ran PARSEC**, a pre-registered study of AI-text detectors under paraphrase attack, establishing that calibration and abstention degrade *differently* from accuracy — a model can keep its ranking while its probabilities stop meaning anything.
-- **Research engineering:** exact bipartite assignment, conformal abstention, proper scoring rules, deterministic byte-identical reporting, and reproducible artifacts on GPU and Apple Silicon; 110 tests across the two repositories.
+- **Ran PARSEC**, a pre-registered study of AI-text detectors under paraphrase attack, finding that a ModernBERT detector kept high AUROC while its calibration worsened across three seeds on the evaluated slice.
+- **Research engineering:** exact bipartite assignment, conformal abstention, proper scoring rules, deterministic byte-identical reporting, and reproducible artifacts on GPU and Apple Silicon.
 
 
 One-line versions for a tight résumé:
 
 - Designed and open-sourced an option-generating calibrated decision model; proved its accuracy ceiling is set by option construction, quantified across 6 benchmark families.
-- Pre-registered and executed a study showing detector calibration, not detector accuracy, is what breaks under paraphrase attack.
+- Pre-registered and ran a study in which paraphrase worsened ModernBERT’s calibration while AUROC stayed high on the evaluated slice.
 
 
 ## Honest limitations, stated up front
@@ -88,4 +88,4 @@ One-line versions for a tight résumé:
 - CANDID's generator does not yet beat a phrase table on five of six families. The diagnosis is published; the fix is not.
 - One frozen backbone (ModernBERT-base), one scorer family, six task families. The decomposition is claimed only inside that scope.
 - The `arc_challenge` revision could not be pinned; its content is SHA-256 recorded per file instead, and that is disclosed in the paper's threats section.
-- PARSEC's evaluation slice is small per cell, so it measures a direction, not an effect size.
+- PARSEC’s small evaluation slice covers abstracts from human writers and one generator family. The [planned non-native-English control was not collected](https://github.com/M1Vj/parsec/blob/8c8929a62a798471a3c02739edf272eb8a9fc11f/docs/cards/dataset-card.md#L58-L70); this study does not establish detector fairness for non-native English writers.
