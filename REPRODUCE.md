@@ -33,7 +33,16 @@ $NX colab --auth adc ls
 python3 -m pytest tests bench/tests -q
 ```
 
-Expected: `46 passed`. This suite was run before and after the release-surface change (both 46 passed). `docs/paper.md` §9 was corrected to match.
+The original research release recorded `46 passed` before and after its release-surface change (see `docs/paper.md` §9). That number describes the historical release, not the current suite.
+
+### Export the reviewed portfolio (offline)
+
+`python3 build_portfolio.py` writes a byte-for-byte copy of the checked-in
+`PORTFOLIO.md` to stdout. Use `--output portfolio-copy.md` to write a new
+file without overwriting an existing one. Do not redirect stdout to
+`PORTFOLIO.md`: the shell truncates the file before Python starts. The exporter
+does not rebuild research claims from aggregate results, fetch data, or change source files.
+Run `python3 -m unittest discover -s tests -p test_build_portfolio.py` for these CLI checks.
 
 ## 4. Headline table (the one command from README.md)
 
