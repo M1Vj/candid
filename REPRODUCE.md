@@ -70,7 +70,7 @@ All three are local-CPU (within ≈4 min wall, distractors ≈6 s, P02 ≈0.3 s)
 ## 7. Trained pilots [GPU — already run; listed for provenance, not for re-execution]
 
 ```bash
-# DO NOT re-run to verify the release. Each line is a Colab T4 job (see skill §3 for the run/download/stop pattern).
+# DO NOT re-run to verify the release. These are historical entry points, not commands for current verification.
 python3 experiments/n01/n01_job.py        # pilot training → results/n01/metrics_eval.json, metrics_sim.json, correlation.json
 python3 experiments/n03/n03_job.py        # control/diverse/openbank → results/n03/summary.md + metrics_*.json
 python3 experiments/p01/p01_job.py --regime eval|sim  # then: python3 experiments/p01/analyze.py results/p01/metrics_eval.json results/p01/metrics_sim.json results/p01
