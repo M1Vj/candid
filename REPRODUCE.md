@@ -28,6 +28,8 @@ The original research release recorded `46 passed` before and after its release-
 
 ### Export the reviewed portfolio (offline)
 
+This export and its targeted `unittest` checks use only Python’s standard library. The installation above is for the full suite and research tooling.
+
 `python3 build_portfolio.py` writes a byte-for-byte copy of the checked-in
 `PORTFOLIO.md` to stdout. Use `--output portfolio-copy.md` to write a new
 file without overwriting an existing one. Do not redirect stdout to
