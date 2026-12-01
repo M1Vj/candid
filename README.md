@@ -48,13 +48,12 @@ Does show: at matched K, supplying options that included the gold answer raised 
 
 Does NOT show: a trained model that generates high-recall option sets (unproven — the one-pass head fails on 5/6 families); above-chance per-family performance as a finding (per-family realistic-vs-chance tests are individually non-significant on fixtures; at full size the scorer sits at/below chance on sst2, arc, gsm8k — the surviving inference is the within-task R@K contrast, not beating chance); calibration over self-generated sets at scale (unmeasured); latency/training-cost claims (unmeasured — see `docs/paper.md` §8/§12 `[PENDING]` list).
 
-## Reproduce in one command
+## Verify or reproduce
 
-```bash
-PYTHONPATH=src python3 -m experiments.n02.run
-```
+- **Verify without rewriting results:** follow the [offline portfolio export and CLI checks](REPRODUCE.md#export-the-reviewed-portfolio-offline).
+- **Reproduce the historical headline table (CPU):** follow the [disposable-checkout instructions](REPRODUCE.md#4-historical-headline-table-run-cpu). The command needs no GPU or downloads, but it rewrites the tracked files in `results/n02/` (about 0.6 s in the original run).
 
-Run from the repo root of a separate, disposable checkout so the frozen results in your working copy stay unchanged. This CPU-only command needs no GPU or downloads and regenerates `results/n02/{metrics.json,table.csv,table.md,figure.svg,falsification.md}` (about 0.6 s in the original run). Full command list, environment pins, proxy-bypass and Colab flags: `REPRODUCE.md`. Run the current suite with `python3 -m pytest tests bench/tests -q`. The original research release recorded 46 passes (October 5, 2026; [reproduction notes](REPRODUCE.md)); that is not a count for the current tree.
+Run the current suite with `python3 -m pytest tests bench/tests -q`. The original research release recorded 46 passes (October 5, 2026; [reproduction notes](REPRODUCE.md)); that is not a count for the current tree.
 
 ## Repository map
 
