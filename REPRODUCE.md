@@ -1,6 +1,6 @@
 # REPRODUCE.md — exact environment and commands
 
-All paths are relative to the repo root (`/Users/vjmabansag/projects/candid` unless you cloned elsewhere). No step requires a GPU except the ones marked `[GPU]`. Nothing requires uploading, publishing, or committing.
+All paths are relative to the repository root. No step requires a GPU except the ones marked `[GPU]`. Nothing requires uploading, publishing, or committing.
 
 ## 1. Environment
 
@@ -14,18 +14,9 @@ Observed working environment (2026-10-05, local Mac):
 
 GPU jobs (trained pilots, already run — do NOT re-run to verify this release) used Colab T4-class accelerators, ~39 GPU-min total for the four P04 jobs (≈0.8 CU at T4 burn 1.19 CU/hr, ≈1.1 CU at L4 1.71 CU/hr; source `results/p04/SUMMARY.md`). Verifying this release needs 0 CU.
 
-## 2. Network / proxy bypass (mandatory on this machine)
+## 2. Network and historical environment notes
 
-`HTTPS_PROXY` / `HTTP_PROXY` point at `127.0.0.1:58444`, an LLM-only dispatcher that 403s every other host. Every Google/HF fetch must bypass it:
-
-```bash
-NX=(env -u HTTPS_PROXY -u HTTP_PROXY -u https_proxy -u http_proxy)
-$NX colab --auth adc ls
-```
-
-- Always pass `--auth adc` before the `colab` subcommand (the CLI default token belongs to a different account without the paid-plan entitlement; symptom without the flag: `Backend rejected accelerator ... You may not have quota or entitlement`).
-- The `nx` wrapper (`/var/folders/46/0ws3y4716x75ky8sfg0p3jb00000gn/T/opencode/jevlab/nx`) does the same bypass for HTTP: `.../nx curl -s "<url>"`.
-- Full skill text: `~/.config/opencode/skills/colab-gpu-remote-compute/SKILL.md`.
+The offline portfolio export and its CLI checks below do not require any network or proxy changes once dependencies are installed. The original Mac/Colab network setup was specific to the historical run; it is preserved in Git history, not a prerequisite or instruction for current verification. Use only the network access approved for your environment. Do not rerun the historical data fetch or GPU jobs to verify the release.
 
 ## 3. Checks (before and after any change)
 
@@ -44,7 +35,9 @@ file without overwriting an existing one. Do not redirect stdout to
 does not rebuild research claims from aggregate results, fetch data, or change source files.
 Run `python3 -m unittest discover -s tests -p test_build_portfolio.py` for these CLI checks.
 
-## 4. Headline table (the one command from README.md)
+## 4. Historical headline-table run (CPU)
+
+The commands in §§4–7 document historical runs and can rewrite tracked result files. They are not the offline verification path above. If a reproduction is separately authorized, use a disposable checkout and leave the archived results intact.
 
 ```bash
 PYTHONPATH=src python3 -m experiments.n02.run
@@ -60,7 +53,7 @@ PYTHONPATH=src python3 -m experiments.n02.run
 PYTHONPATH=src python3 experiments/p04/n02_full.py
 ```
 
-- Reads `results/p04/n02_full_rows/*.jsonl` (built by `experiments/p04/fetch_full.py` over the `nx` proxy-bypass route; fetch ≈10.8 s wall; row counts match `bench/SOURCES.md` on 6/6 families — source `results/p04/fetch_manifest.json`).
+- Reads `results/p04/n02_full_rows/*.jsonl` (built historically by `experiments/p04/fetch_full.py`; fetch ≈10.8 s wall; row counts match `bench/SOURCES.md` on 6/6 families — source `results/p04/fetch_manifest.json`).
 - Writes `results/p04/n02_full/{metrics.json,table.csv,table.md,falsification.md}` (≈438 s local Mac CPU, 215,535 decisions, 0 CU).
 - K varies within arc `{3,4,5}`, gsm8k `{2,4,5}`, cruxeval `{3,4}`; chance is per-row `1/K` with a K-subgroup breakdown in the table. Do not compare raw accuracies across items with different K.
 
@@ -87,7 +80,7 @@ python3 experiments/p04/p04_n03_job.py
 
 - Config shared by all trained runs: frozen `answerdotai/ModernBERT-base`, K = 16 option queries, 3 epochs, batch 32, lr 1e-4, seed 0 (sources `results/n01/metrics_eval.json`, `results/p01/summary.md`).
 - P04 lane diffs vs N01/N03 are batching-only (46-line diffs, §D3/D4 in the job headers); eval ranges are offset-8 disjoint partitions (cruxeval eval 400 / train 360 / cal 40; humaneval eval 84 / train 60 / cal 20 — source `results/p04/SUMMARY.md`).
-- Colab pattern per job: `env -u HTTPS_PROXY ... colab --auth adc run --gpu T4 --session <name> --keep --timeout 3600 <job> ...`, pull each artifact with one `colab download` per file, then `colab --auth adc stop -s <name>`. Never leave a session running; `colab --auth adc ls` must be empty afterwards.
+- Historical Colab invocation and teardown notes remain in Git history; they are not instructions for present verification.
 - P01 cost observed: eval 490.3 s + sim 369.0 s ≈ 0.28 CU. P04 cost observed: 2347 s total ≈ 0.8–1.1 CU. Far under any cap; still, do not re-burn.
 
 ## 8. What is NOT reproduced here
