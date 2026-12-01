@@ -49,7 +49,7 @@ Two independent projects. Both are measured, pre-registered or critically review
 
 ### Measured results
 
-- Across three temperature-scaled ModernBERT seeds, AUROC was 1.000 on clean text and 0.998–1.000 under paraphrase, while debiased ECE rose in all three matched comparisons. Paired intervals for changes in selective risk and true-positive rate included zero; those changes were not established. See the [historical aggregate results](https://github.com/M1Vj/parsec/blob/8c8929a62a798471a3c02739edf272eb8a9fc11f/results/by_cell.json).
+- Across three temperature-scaled ModernBERT seeds, AUROC was 1.000 on clean text and 0.998–1.000 under paraphrase, while debiased ECE rose in all three matched comparisons. The study report says the intervals for selective-risk and true-positive-rate differences included zero, but [how those intervals were computed remains unverified](https://github.com/M1Vj/parsec/issues/28). These intervals do not establish whether selective risk or true-positive rate changed. See the [historical aggregate results](https://github.com/M1Vj/parsec/blob/8c8929a62a798471a3c02739edf272eb8a9fc11f/results/by_cell.json).
 - Across three prompt wordings on the pooled evaluation slice, zero-shot KEV (`jaredpalmer/kev-0.8b`) had AUROC 0.397–0.485 and a true-positive rate of zero at the target 1% false-positive rate.
 - The [study report](https://github.com/M1Vj/parsec/blob/8c8929a62a798471a3c02739edf272eb8a9fc11f/docs/RESULTS.md) documents the bootstrap intervals, small-sample limits, and deviations from preregistration.
 
