@@ -17,15 +17,15 @@ Two independent projects. Both are measured, pre-registered or critically review
 | Quantity | Value | Source |
 |---|---|---|
 | Accuracy ≤ option-set recall, trained cells | 30 of 30 | `results/n01/correlation.json` |
-| Pooled recall–accuracy correlation | r = 0.999 | `results/n01/correlation.json` |
+| Pooled recall–accuracy correlation | r = 0.999 (descriptive; gold-absent options cannot yield a correct choice) | `results/n01/correlation.json` |
 | Within-family R@K 0→1 gap, 6 families | all positive, sign p = 0.015625 | `results/n02/falsification.md` |
-| Same at full split | 14,369 rows, 215,535 decisions, p = 0.015625, φ = None | `results/p04/n02_full/` |
-| Stratified by scorer confidence | ? of ? bins positive, 143,690 trials | `results/p03/within_metrics.json` |
-| Ranking quality given gold present | r = 0.82–0.90 with the gold | `results/p03/within_metrics.json` |
+| Same at full split | 14,369 rows, 215,535 decisions across three arms; 6/6 family gaps positive (one-sided sign test p = 0.015625). Descriptive φ = 0.398 for the two-arm contrast (143,690 decisions) | [Full-split metrics](https://github.com/M1Vj/candid/blob/ba6879c6cbe0b3950ecbbfd47f1a06e0663cc3c4/results/p04/n02_full/metrics.json) |
+| Stratified by scorer confidence | Gold-present accuracy exceeded gold-absent accuracy in 18/18 confidence terciles across six families and 50/50 confidence deciles across five eligible families (143,690 trials total) | [Per-bin aggregates](https://github.com/M1Vj/candid/blob/ba6879c6cbe0b3950ecbbfd47f1a06e0663cc3c4/results/p03/within_metrics.json) |
+| Ranking quality given gold present | r = 0.82–0.90 between each item's mean probability assigned to the correct option and its mean accuracy across five seeds in the gold-present arm | [Within-task summary](https://github.com/M1Vj/candid/blob/ba6879c6cbe0b3950ecbbfd47f1a06e0663cc3c4/results/p03/summary.md#1-within-task-item-level-prediction-full-splits-per-family) |
 | Distractor authoring effect at fixed recall | ≤ 0.007 accuracy | `results/p03/distractor_metrics.json` |
 | Two-pass propose-then-score baseline | 0 recall / 0 accuracy, 6/6 families | `results/p01/summary.md` |
 | Gold-given scorer (perfect construction) | 0.095–0.495 acc, ECE ≤ 0.11 | `results/p01/summary.md` |
-| Bipartite assignment vs fixed diagonal | ? vs ? alignment | `results/p02/table.md` |
+| Bipartite assignment vs fixed diagonal | 0.848 vs 0.278 exact target recovery with the same exact-cost objective | [P02 alignment table](https://github.com/M1Vj/candid/blob/ba6879c6cbe0b3950ecbbfd47f1a06e0663cc3c4/results/p02/table.md) |
 
 ### What I found that I did not expect
 
