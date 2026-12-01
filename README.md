@@ -34,9 +34,9 @@ Headline table — kill experiment (same scorer, matched K, 5 seeds; sources: `r
 | cruxeval | 0.325±0.068 | 0.000±0.000 | +0.325 |
 | humaneval | 0.375±0.125 | 0.000±0.000 | +0.375 |
 
-6/6 gaps positive, one-sided sign test p = 0.015625 (`results/n02/metrics.json:sign_test_gaps`). Pooled recall–accuracy φ = 0.434, n = 480 (`results/n02/metrics.json:phi_realistic_vs_random`). Oracle arm (K=1, R@K=1) scores 1.000 on 6/6 families — a harness-integrity ceiling, not a result.
+6/6 gaps positive, one-sided sign test p = 0.015625 (`results/n02/metrics.json:sign_test_gaps`). The pooled recall–accuracy association is descriptive: φ = 0.434 across 480 decisions in the realistic-vs-random contrast (`results/n02/metrics.json:phi_realistic_vs_random`). A closed-set scorer cannot select a gold answer that is absent. Oracle arm (K=1, R@K=1) scores 1.000 on 6/6 families — a harness-integrity ceiling, not a result.
 
-At full size the same pattern holds (14,369 rows, 215,535 decisions, rerun bit-identical except wall seconds; sources: `results/p04/SUMMARY.md`, `results/p04/n02_full/table.md`): gaps +0.488 / +0.244 / +0.260 / +0.201 / +0.358 / +0.324, 6/6 positive, p = 0.0156, pooled φ = 0.398 (n = 143,690).
+At full size the same pattern holds (14,369 rows, 215,535 decisions, rerun bit-identical except wall seconds; sources: `results/p04/SUMMARY.md`, `results/p04/n02_full/table.md`): gaps +0.488 / +0.244 / +0.260 / +0.201 / +0.358 / +0.324, 6/6 positive, one-sided sign test p = 0.0156. The descriptive φ = 0.398 is for the 143,690 decisions in the two-arm contrast, not all 215,535 decisions (see the [full-split metrics](results/p04/n02_full/metrics.json)).
 
 The trained-model story is the honest negative (sources: `results/n03/summary.md`, `results/p04/trained_full_table.md`): a diversity penalty fixed slot collapse (mean unique options 1.2–2.7 → 16.0) and lifted sst2 recall (fixture 0.665 → 1.000; full 0.480 → 0.704), yet accuracy did not follow (fixture 0.59 → 0.57; full 0.444 → 0.374). On the other five families recall stays ≈ 0. **Recall is necessary and not sufficient.** Open-vocabulary input→prototype→phrase retrieval is diverse (≈16.0 unique) but recall ≈ 0 everywhere (cruxeval R@16 = 0.035, conditional accuracy 0.0).
 
@@ -44,7 +44,7 @@ The bottleneck localizes to generation, not scoring (source: `results/p01/summar
 
 ## What this does and does not show
 
-Does show: within each task, supplying the gold option set at matched K lifts accuracy (6/6 families, fixture and full size); the effect survives difficulty stratification (positive in 60/60 family×stratum bins over 143,690 trials) and distractor authoring (gsm8k accuracy moves ≤ 0.007 at fixed R@K=1) — sources `results/p03/summary.md`, `results/p03/distractor_metrics.json`. Assignment is load-bearing: fixed-diagonal matching scores 0.278 alignment vs 0.85–0.93 for real assignment; idf-weighted overlap (0.929) beats embedding cosine (0.849) — source `results/p02/table.md`.
+Does show: at matched K, supplying options that included the gold answer raised accuracy in all six families on both fixture and full splits. Gold-present accuracy exceeded gold-absent accuracy in all 18 confidence terciles across six families and all 50 confidence deciles across five eligible families (143,690 trials; [per-bin aggregates](results/p03/within_metrics.json) and [paper §5.3](docs/paper.md#53-answering-the-tautology-objection-p03)). The gold-absent floor is zero by construction. In the separate gsm8k distractor comparison, changing the distractors moved accuracy by at most 0.007 at fixed R@K=1 ([distractor aggregates](results/p03/distractor_metrics.json)). Assignment is load-bearing: fixed-diagonal matching scores 0.278 alignment vs 0.85–0.93 for real assignment; idf-weighted overlap (0.929) beats embedding cosine (0.849) — source `results/p02/table.md`.
 
 Does NOT show: a trained model that generates high-recall option sets (unproven — the one-pass head fails on 5/6 families); above-chance per-family performance as a finding (per-family realistic-vs-chance tests are individually non-significant on fixtures; at full size the scorer sits at/below chance on sst2, arc, gsm8k — the surviving inference is the within-task R@K contrast, not beating chance); calibration over self-generated sets at scale (unmeasured); latency/training-cost claims (unmeasured — see `docs/paper.md` §8/§12 `[PENDING]` list).
 
@@ -54,7 +54,7 @@ Does NOT show: a trained model that generates high-recall option sets (unproven 
 PYTHONPATH=src python3 -m experiments.n02.run
 ```
 
-Repo root, local CPU only (≈0.6 s, no GPU, no downloads), regenerates `results/n02/{metrics.json,table.csv,table.md,figure.svg,falsification.md}`. Full command list, environment pins, proxy-bypass and Colab flags: `REPRODUCE.md`. Test suite: `python3 -m pytest tests bench/tests -q` → 46 passed (observed 2026-10-05; `docs/paper.md` §9 still says 36 — stale, the suite has grown).
+Run from the repo root of a separate, disposable checkout so the frozen results in your working copy stay unchanged. This CPU-only command needs no GPU or downloads and regenerates `results/n02/{metrics.json,table.csv,table.md,figure.svg,falsification.md}` (about 0.6 s in the original run). Full command list, environment pins, proxy-bypass and Colab flags: `REPRODUCE.md`. Run the current suite with `python3 -m pytest tests bench/tests -q`. The original research release recorded 46 passes (October 5, 2026; [reproduction notes](REPRODUCE.md)); that is not a count for the current tree.
 
 ## Repository map
 
