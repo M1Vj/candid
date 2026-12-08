@@ -1,0 +1,199 @@
+{
+  "checks": {
+    "deberta_nli": {
+      "entailment_id": 0,
+      "id2label": {
+        "0": "entailment",
+        "1": "neutral",
+        "2": "contradiction"
+      },
+      "params": 435064835
+    },
+    "dream_lora_vram": {
+      "loss": 11.4132,
+      "micro_batch": 1,
+      "peak_vram_gb": 6.28,
+      "seq_len": 512,
+      "trainable_params": 40370176,
+      "under_45gb_gate": true
+    },
+    "dream_p0_1_multibatch": {
+      "batch_init": 16,
+      "batch_survivors": 8,
+      "d5p4_applied": true,
+      "inference_peak_vram_gb": 7.87,
+      "mask_token_id": 151666,
+      "params": 7615616512,
+      "precision_mode": "nf4_4bit_fp16_compute",
+      "t4_forward_steps": 6,
+      "t4_sample_outputs": [
+        "Janet has 3 apples +\n3 + 4 = 7 apples = 7 apples\n#### The answer is: 7: 7",
+        "Janet has 3 apples and buys 4 more so she so 3+4 7 apples = 7 apples.\n#### 7",
+        "Jan, has 3 + 4 = 7 apples.\nIn equation: 3 + 7 = 10."
+      ],
+      "t4_wall_sec": 6.576,
+      "t8_forward_steps": 9,
+      "t8_sample_outputs": [
+        "Janet has 3 apples and she buys 4 more apples = 7 apples.\nSo, Janet has $\\boxed{{ 7}$ apples.",
+        "Ifet has 3 apples and she buys 4 more, then she has a total of 3 + 4 = 7 1 apples.",
+        "Janet has number3 apples and she buys number4 more apples. So, she has total number3 + + number4 = number7 apples."
+      ],
+      "t8_wall_sec": 7.759
+    },
+    "mbpp_dedup": {
+      "clean_total": 903,
+      "raw_total": 974,
+      "removed_sample": [
+        {
+          "reason": "code_ngram25_overlap(20)",
+          "task_id": 605
+        },
+        {
+          "reason": "code_ngram25_overlap(9)",
+          "task_id": 637
+        },
+        {
+          "reason": "code_ngram25_overlap(20)",
+          "task_id": 666
+        },
+        {
+          "reason": "code_ngram25_overlap(9)",
+          "task_id": 670
+        },
+        {
+          "reason": "code_ngram25_overlap(8)",
+          "task_id": 677
+        },
+        {
+          "reason": "code_ngram25_overlap(9)",
+          "task_id": 680
+        },
+        {
+          "reason": "code_ngram25_overlap(13)",
+          "task_id": 684
+        },
+        {
+          "reason": "code_ngram25_overlap(10)",
+          "task_id": 699
+        },
+        {
+          "reason": "code_ngram25_overlap(8)",
+          "task_id": 703
+        },
+        {
+          "reason": "code_ngram25_overlap(9)",
+          "task_id": 762
+        },
+        {
+          "reason": "code_ngram25_overlap(9)",
+          "task_id": 768
+        },
+        {
+          "reason": "code_ngram25_overlap(8)",
+          "task_id": 820
+        },
+        {
+          "reason": "code_ngram25_overlap(12)",
+          "task_id": 828
+        },
+        {
+          "reason": "code_ngram25_overlap(12)",
+          "task_id": 831
+        },
+        {
+          "reason": "code_ngram25_overlap(12)",
+          "task_id": 839
+        },
+        {
+          "reason": "code_ngram25_overlap(15)",
+          "task_id": 841
+        },
+        {
+          "reason": "token_jaccard",
+          "task_id": 842
+        },
+        {
+          "reason": "code_ngram25_overlap(14)",
+          "task_id": 850
+        },
+        {
+          "reason": "code_ngram25_overlap(9)",
+          "task_id": 855
+        },
+        {
+          "reason": "code_ngram25_overlap(9)",
+          "task_id": 866
+        }
+      ],
+      "removed_total": 71
+    },
+    "modernbert_large": {
+      "hidden_size": 1024,
+      "params": 394781696,
+      "revision": "45bb4654a4d5aaff24dd11d4781fa46d39bf8c13"
+    },
+    "qwen25_7b_parity": {
+      "exact_param_match_to_dream": true,
+      "params": 7615616512,
+      "precision_mode": "bf16_cpu_exact_count"
+    },
+    "splits": {
+      "arc_challenge": {
+        "cal_n": 299,
+        "dev_n": 200,
+        "eval_n": 1164,
+        "eval_sha256": "aff0b4f248f8048646c92bd4d929d99be86a7a5da3a0de0228128c52785f81fc",
+        "oof_ver_n": 0,
+        "train_fit_n": 919
+      },
+      "cruxeval": {
+        "cal_n": 40,
+        "dev_n": 100,
+        "eval_n": 400,
+        "eval_sha256": "f4825082671190778a8d739950fc020a2e2054d0e6fa3134d0a9abb71d422624",
+        "oof_ver_n": 0,
+        "train_fit_n": 260
+      },
+      "gsm8k": {
+        "cal_n": 500,
+        "dev_n": 500,
+        "eval_n": 1311,
+        "eval_sha256": "81079db75702be84f27754e6110242eb9fe12b97bcce884bd8c834eea67da00e",
+        "oof_ver_n": 500,
+        "train_fit_n": 5973
+      },
+      "hellaswag": {
+        "cal_n": 500,
+        "dev_n": 500,
+        "eval_n": 10034,
+        "eval_sha256": "39238ea164d163194b62f168d7592dcf0d080ecbc6218f28761bb63f3979504d",
+        "oof_ver_n": 0,
+        "train_fit_n": 4000
+      },
+      "humaneval": {
+        "cal_n": 20,
+        "dev_n": 60,
+        "eval_n": 84,
+        "eval_sha256": "47c1a8735392eb981f9fc8bc965220bfc0a2909416f50fb2d5c276d9ccff46c2",
+        "oof_ver_n": 0,
+        "train_fit_n": 0
+      },
+      "sst2": {
+        "cal_n": 500,
+        "dev_n": 500,
+        "eval_n": 864,
+        "eval_sha256": "a4f77bb5f30d02fd07fac4436d039b32304ed25e4be65d49f43ceb2481e71d23",
+        "oof_ver_n": 0,
+        "train_fit_n": 4000
+      }
+    },
+    "venv_dream": {
+      "cuda_available": true,
+      "gpu_name": "Tesla T4",
+      "torch_version": "2.14.1+cu130",
+      "transformers_version": "4.49.0",
+      "vllm_installed": false
+    }
+  },
+  "smoke_passed": true
+}

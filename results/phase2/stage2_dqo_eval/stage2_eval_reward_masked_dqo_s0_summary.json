@@ -1,0 +1,98 @@
+{
+  "by_family": {
+    "cruxeval": {
+      "R@8": 0.1429,
+      "R@8_ci95": [
+        0.0761,
+        0.2362
+      ],
+      "conf@1": 0.0952,
+      "conf@1_ci95": [
+        0.042,
+        0.1791
+      ],
+      "maj@1": 0.0476,
+      "maj@1_ci95": [
+        0.0131,
+        0.1175
+      ],
+      "mean_unique": 6.869,
+      "mean_wall_ms": 2501.5,
+      "n_completed": 84,
+      "n_target": 84,
+      "pass@1": 0.0268,
+      "pass@1_k0": 0.0238,
+      "pass@1_k0_ci95": [
+        0.0029,
+        0.0834
+      ]
+    },
+    "humaneval": {
+      "R@8": 0.25,
+      "R@8_ci95": [
+        0.1619,
+        0.3564
+      ],
+      "conf@1": 0.1786,
+      "conf@1_ci95": [
+        0.1035,
+        0.2774
+      ],
+      "maj@1": 0.1786,
+      "maj@1_ci95": [
+        0.1035,
+        0.2774
+      ],
+      "mean_unique": 7.714,
+      "mean_wall_ms": 3460.1,
+      "n_completed": 84,
+      "n_target": 84,
+      "pass@1": 0.1161,
+      "pass@1_k0": 0.131,
+      "pass@1_k0_ci95": [
+        0.0672,
+        0.2222
+      ]
+    }
+  },
+  "eval_jsonl": "stage2_eval_reward_masked_dqo_s0.jsonl",
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "NVIDIA L4",
+    "gpu_vram_gb": 22.03,
+    "peak_vram_allocated_gb": 16.626,
+    "python": "3.13.16",
+    "torch_version": "2.14.1+cu130"
+  },
+  "k_candidates": 8,
+  "lora_dir": "lora_reward_masked_dqo_s0",
+  "overall": {
+    "R@8": 0.1964,
+    "R@8_ci95": [
+      0.1392,
+      0.2646
+    ],
+    "conf@1": 0.1369,
+    "conf@1_ci95": [
+      0.0888,
+      0.1983
+    ],
+    "maj@1": 0.1131,
+    "maj@1_ci95": [
+      0.0695,
+      0.171
+    ],
+    "n_completed": 168,
+    "pass@1": 0.0714,
+    "pass@1_k0": 0.0774,
+    "pass@1_k0_ci95": [
+      0.0418,
+      0.1287
+    ]
+  },
+  "precision_mode": "bf16_native",
+  "seed": 0,
+  "steps_per_block": 8,
+  "use_d5p4": false,
+  "variant": "reward_masked_dqo"
+}

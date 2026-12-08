@@ -1,0 +1,18 @@
+{
+  "gpu_name": "NVIDIA L4",
+  "precision": "bfloat16",
+  "tok256": {
+    "bs1_bo8_p50_ms": 14905.97,
+    "bs1_bo8_p95_ms": 14911.97,
+    "bs32_per_query_bo8_ms": 4127.37,
+    "bs32_total_p50_ms": 16509.47,
+    "max_new_tokens": 256
+  },
+  "tok64": {
+    "bs1_bo8_p50_ms": 3778.08,
+    "bs1_bo8_p95_ms": 5611.17,
+    "bs32_per_query_bo8_ms": 1051.75,
+    "bs32_total_p50_ms": 4207.0,
+    "max_new_tokens": 64
+  }
+}

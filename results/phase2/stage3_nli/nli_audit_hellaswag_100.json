@@ -1,0 +1,1706 @@
+{
+  "family": "hellaswag",
+  "items": [
+    {
+      "best_sem_candidate": "the child looks up with a big smile, scoops more ice cream onto their spoon, and happily continues eating as the adults stroll by, completely engrossed in their treat.",
+      "family": "hellaswag",
+      "gold": "inserts her spoon into her ice cream container on the table.",
+      "input": "A small child seated at a table eats ice cream with a spoon while people walk by in the background. A pair of adult hands briefly enter the camera frame in the foreground. the child",
+      "max_gold_entailment": 0.0109,
+      "max_margin": 0.0082,
+      "nli_hit_at_8": false,
+      "options": [
+        "inserts her spoon into her ice cream container on the table.",
+        "departs from the camera frame, holding a spoon and shakes it in the air.",
+        "lifts the spoon without touching the liquid on the spoon.",
+        "eats with gusto while dancing and smiling to the camera."
+      ],
+      "sid": "hellaswag-eval-167",
+      "top_candidate": "the child looks up with a big smile, clearly enjoying the ice cream as the hands remove the spoon from the frame."
+    },
+    {
+      "best_sem_candidate": "The words suddenly coalesce into a bright, animated headline that reads \"Welcome to the Future of Entertainment!\"",
+      "family": "hellaswag",
+      "gold": "flash across the screen along with a logo and a banner with foreign language written on it.",
+      "input": ". a colorful intro with a lot of flashing words",
+      "max_gold_entailment": 0.001,
+      "max_margin": -0.0059,
+      "nli_hit_at_8": false,
+      "options": [
+        ", leads into a dirt track.",
+        "flash across the screen along with a logo and a banner with foreign language written on it.",
+        "appears giving a description of the video.",
+        "it says as follows."
+      ],
+      "sid": "hellaswag-eval-192",
+      "top_candidate": "The screen fades to a serene nature scene with gentle music playing in the background."
+    },
+    {
+      "best_sem_candidate": "after a group of people rush to her aid, the man quickly pulls the string to bring the sled boat close, ensuring the little girl is safely scooped up and comforted by those nearby.",
+      "family": "hellaswag",
+      "gold": "sled do down the hill until meet other persons.",
+      "input": "A little girl sled in an inflatable boat hold to a string on front a man, suddenly she falls in a hollow. People carry sled boats and the little girl is in a sled boat. after a group of people",
+      "max_gold_entailment": 0.0114,
+      "max_margin": 0.0079,
+      "nli_hit_at_8": false,
+      "options": [
+        "sled do down the hill until meet other persons.",
+        "sled sides a lake of water on horses next to a bridge of boats.",
+        "sled walking in a city square, between other people followed by all running around.",
+        "sled canoes together, then other people sled in the lake."
+      ],
+      "sid": "hellaswag-eval-204",
+      "top_candidate": "after a group of people quickly gather around to check if she is okay, ensuring she is safe and warm before helping her back onto the sled."
+    },
+    {
+      "best_sem_candidate": "he rhythmically beats the drums, his fingers flying over the skins with precision and power, filling the room with a resonant sound that echoes through the audience.",
+      "family": "hellaswag",
+      "gold": "beats the cymbals and drums very fast.",
+      "input": "A man is shown on a stage, playing drums. he",
+      "max_gold_entailment": 0.0182,
+      "max_margin": 0.0152,
+      "nli_hit_at_8": false,
+      "options": [
+        "beats the cymbals and drums very fast.",
+        "is displaying a keyboard and some instrument notes.",
+        "has several accorins, and even cymbals.",
+        "continues playing as bees gather around to watch."
+      ],
+      "sid": "hellaswag-eval-236",
+      "top_candidate": "he rhythmically beats the drums, his movements fluid and precise as he hits each cymbal and drum in perfect time with the music."
+    },
+    {
+      "best_sem_candidate": "people are skillfully dribbling the ball past defenders, trying to score goals while the crowd cheers loudly from the sidelines.",
+      "family": "hellaswag",
+      "gold": "are sitting in the stands watching the game.",
+      "input": "People are playing a game of indoor soccer. people",
+      "max_gold_entailment": 0.0467,
+      "max_margin": 0.0422,
+      "nli_hit_at_8": false,
+      "options": [
+        "are seated around a table watching from the sides.",
+        "are sitting in the stands watching the game.",
+        "start running across the field again, trying to score.",
+        "are sitting on the sidelines watching the game."
+      ],
+      "sid": "hellaswag-eval-423",
+      "top_candidate": "People are playing a game of indoor soccer, and the ball zips past the goalkeeper, who is left gasping for breath after diving to make a save."
+    },
+    {
+      "best_sem_candidate": "they begin to play a friendly game of frisbee, with owners tossing the frisbees for their dogs to fetch, while others watch and cheer from the sidelines.",
+      "family": "hellaswag",
+      "gold": "get their dogs to do numerous tricks using the frisbees.",
+      "input": "A large crowd is gathered around a field. People enter the field with frisbees and their dogs. they",
+      "max_gold_entailment": 0.0017,
+      "max_margin": -0.0002,
+      "nli_hit_at_8": false,
+      "options": [
+        "get their dogs to do numerous tricks using the frisbees.",
+        "take turns putting their dog down.",
+        "are then caught and run home with their dogs.",
+        "approach the shots and begin frisking each other."
+      ],
+      "sid": "hellaswag-eval-454",
+      "top_candidate": "they begin to play a friendly game of frisbee, with owners tossing the frisbees for their dogs to fetch, while others watch and cheer from the sidelines."
+    },
+    {
+      "best_sem_candidate": "the man dips his fingers in a bowl of water and then carefully cleans the pumpkin seeds and pulp from the inside, setting them aside before making a small indentation in the top of the pumpkin where he'll remove the insides.",
+      "family": "hellaswag",
+      "gold": "finishes carving and walks away.",
+      "input": "The man goes into the living room and comes back and carves the pumpkin. The man goes to the sink then leaves the room and comes back. the man",
+      "max_gold_entailment": 0.0034,
+      "max_margin": 0.0012,
+      "nli_hit_at_8": false,
+      "options": [
+        "blows bread then continues working in the living room.",
+        "pierces the pumpkin a second time and sits on the couch.",
+        "shows another pumpkin and puts wax on it then cleans it and puts more wax on it.",
+        "finishes carving and walks away."
+      ],
+      "sid": "hellaswag-eval-462",
+      "top_candidate": "the man dips his fingers in a bowl of water and then carefully washes the pumpkin's carvings to remove any excess moisture before setting it on the dining table."
+    },
+    {
+      "best_sem_candidate": "he pauses to adjust the mower's height and ensure he cuts the grass evenly, then resumes his careful trimming around the flower beds and trees.",
+      "family": "hellaswag",
+      "gold": "walks throughout his backyard as he makes sure he covers the entire area as the rotating blades of the lawn mower cut the grass.",
+      "input": "He brings out the lawn mowing equipment from his garage and begins mowing the lawn. He walks up and down his entire lawn, pushing his lawn mower as he cuts the grass. he",
+      "max_gold_entailment": 0.0491,
+      "max_margin": 0.0453,
+      "nli_hit_at_8": false,
+      "options": [
+        "walks back to the door ending with the last cut.",
+        "then leaves it alone, while he continues talking and talking.",
+        "walks throughout his backyard as he makes sure he covers the entire area as the rotating blades of the lawn mower cut the grass.",
+        "continues mowing his areas before dropping the lawn mower."
+      ],
+      "sid": "hellaswag-eval-482",
+      "top_candidate": "he pauses to adjust the mower's height to ensure the grass is cut evenly, then continues where he left off, paying extra attention to the edges and around the flowers."
+    },
+    {
+      "best_sem_candidate": "the man holds the barbell overhead for a moment, then slowly lowers it back to the ground, watching the\u6c57\u6db2\u5728\u4ed6\u989d\u5934\u4e0a\u6ed1\u843d\uff0c\u5468\u56f4\u7684\u953b\u70bc\u8005\u7ee7\u7eed\u4ed6\u4eec\u7684\u8bad\u7ec3\uff0c\u6ca1\u6709\u4eba\u7279\u522b\u6ce8\u610f\u4ed6\u3002",
+      "family": "hellaswag",
+      "gold": "drops the barbell onto the ground.",
+      "input": "A man lifts a barbell with weights from the ground up in a gym with other people nearby. The man lifts the barbell up above his head. the man",
+      "max_gold_entailment": 0.0099,
+      "max_margin": -0.495,
+      "nli_hit_at_8": false,
+      "options": [
+        "lifts the barbell over his head and drops it on the ground and hang there with one foot.",
+        "lifts the barbell above his head.",
+        "then lifts the barbell over his head and tosses it onto the mat.",
+        "drops the barbell onto the ground."
+      ],
+      "sid": "hellaswag-eval-514",
+      "top_candidate": "the man holds the barbell in a rack position for a few seconds, taking a moment to catch his breath and steady himself before lowering it back down to the ground."
+    },
+    {
+      "best_sem_candidate": "The crowd cheers loudly as the players kick off the match, the energy in the air palpable as the game begins.",
+      "family": "hellaswag",
+      "gold": "continue playing against one another and end by cheering.",
+      "input": "A large group of people are seen cheering on the sides followed by team members standing together for pictures. Several shots are shown afterwards of people playing soccer against one another. people",
+      "max_gold_entailment": 0.0207,
+      "max_margin": 0.0153,
+      "nli_hit_at_8": false,
+      "options": [
+        "continue playing against one another and end by cheering.",
+        "sit and speak to the camera before showing more youtube videos.",
+        "continue jumping along with others in the background.",
+        "celebrate and are seen diving off of a diving board into a pool."
+      ],
+      "sid": "hellaswag-eval-600",
+      "top_candidate": "The crowd erupts in cheers as the ball is kicked into the goal, causing the players to celebrate wildly while the spectators wave flags and chant the team's name."
+    },
+    {
+      "best_sem_candidate": "The other instruments in the band join in, creating a vibrant and harmonious blend of sounds as the lights flash in time with the music.",
+      "family": "hellaswag",
+      "gold": "are played as the focus remains on the violin.",
+      "input": "A band is playing and lights are flashing on a stage. A band is shown on stage, and a man is quickly playing a violin. the other instruments",
+      "max_gold_entailment": 0.0259,
+      "max_margin": -0.0051,
+      "nli_hit_at_8": false,
+      "options": [
+        "are played as the focus remains on the violin.",
+        "join in on song, hitting into one another with harmonicas and zings.",
+        "hit the violin and man continues playing the piano.",
+        "are carried off and people dance as they play along."
+      ],
+      "sid": "hellaswag-eval-617",
+      "top_candidate": "The other instruments join in, with the guitarist strumming passionately and the drummer keeping a steady, energetic beat, as the lights flash in time to the music."
+    },
+    {
+      "best_sem_candidate": "The camera pans across the rooftop, capturing workers in hard hats and safety gear as they maneuver large scaffolding and materials for the ongoing renovation.",
+      "family": "hellaswag",
+      "gold": "moves around so you can see all the different angles, it looks like the worker is on break he even has a drink like maybe he just had lunch.",
+      "input": "Up on top of the roof there is some construction being done. the camera",
+      "max_gold_entailment": 0.0016,
+      "max_margin": -0.0082,
+      "nli_hit_at_8": false,
+      "options": [
+        "moves around so you can see all the different angles, it looks like the worker is on break he even has a drink like maybe he just had lunch.",
+        "keeps following a man painting tiles and nail them down.",
+        "is zoomed in on the roof of a building.",
+        "man is moving features in the ground that he uses to place the shingles and wood board on top of the roof top."
+      ],
+      "sid": "hellaswag-eval-637",
+      "top_candidate": "The camera pans across the roof, showing workers in hard hats and safety gear suspended from harnesses as they install new roofing materials."
+    },
+    {
+      "best_sem_candidate": "continues to lift and lower the weights with controlled movements, demonstrating impressive strength and stability.",
+      "family": "hellaswag",
+      "gold": "does another lit with his weights while another man watches in the background.",
+      "input": "An intro of titles eventually leads to an athlete holding a large amount of weights over his head. the same man",
+      "max_gold_entailment": 0.0052,
+      "max_margin": 0.0023,
+      "nli_hit_at_8": false,
+      "options": [
+        "then lifts the weights over his head and hits a number of full swings before dismounting.",
+        "is then seen spinning around multiple times while a crowd watches on.",
+        "does another lit with his weights while another man watches in the background.",
+        "is then shown walking into frame performing a sit ups series on the weights by jumping over the bars."
+      ],
+      "sid": "hellaswag-eval-739",
+      "top_candidate": "Continuation: then lifts the weights with ease, his muscles flexing as he holds them in a powerful display of strength."
+    },
+    {
+      "best_sem_candidate": "The cartoon\u793a\u8303\u663e\u793a\u5979\u8f7b\u8f7b\u5730\u6309\u6469\u8138\u90e8\uff0c\u76f4\u5230 lotion \u88ab\u5b8c\u5168\u5438\u6536\u3002 (The cartoon demonstration shows her gently massaging her face until the lotion is fully absorbed.)",
+      "family": "hellaswag",
+      "gold": "is shown on the screen.",
+      "input": "A woman puts some lotion on her hand. She rubs the lotion onto her face. a cartoon demonstration",
+      "max_gold_entailment": 0.8961,
+      "max_margin": 0.4852,
+      "nli_hit_at_8": true,
+      "options": [
+        "is shown with a curling brush.",
+        "is then shown of a woman crying.",
+        "is shown on the screen.",
+        "of a cat is shown."
+      ],
+      "sid": "hellaswag-eval-870",
+      "top_candidate": "The cartoon\u793a\u8303\u663e\u793a\u5979\u8f7b\u8f7b\u5730\u6309\u6469\u8138\u90e8\uff0c\u76f4\u5230 lotion \u88ab\u5b8c\u5168\u5438\u6536\u3002 (The cartoon demonstration shows her gently massaging her face until the lotion is fully absorbed.)"
+    },
+    {
+      "best_sem_candidate": "The person wearing gray pants and gloves picks up the lawn trimmer and begins to carefully edge the grass, trying to remove the overgrown patches.",
+      "family": "hellaswag",
+      "gold": "using a lawn trimmer to trim the patches of grass.",
+      "input": "There's a lawn trimmer lying on the ground near some over grown patches of grass. a person wearing gray pants and gloves",
+      "max_gold_entailment": 0.7177,
+      "max_margin": 0.7037,
+      "nli_hit_at_8": true,
+      "options": [
+        "using a lawn trimmer to trim the patches of grass.",
+        "is cutting the grass with a yellow, reusable light green plastic tool.",
+        "is nailing up a small patch of grass.",
+        "cuts the grass with a hose and computer monitor over time."
+      ],
+      "sid": "hellaswag-eval-888",
+      "top_candidate": "The person wearing gray pants and gloves picks up the lawn trimmer, examining it to ensure it's ready for use before heading towards the overgrown grass."
+    },
+    {
+      "best_sem_candidate": "the lady then dips the knife into the water and begins to sharpen it against the sharpener block, carefully controlling the angle and pressure.",
+      "family": "hellaswag",
+      "gold": "then sharpens the knife.",
+      "input": "We see a lady in a chefs coat in a kitchen talking. A lady sharpens a knife on a rod. The lady puts water on a black sharpener block. the lady",
+      "max_gold_entailment": 0.492,
+      "max_margin": 0.4889,
+      "nli_hit_at_8": false,
+      "options": [
+        "then sharpens the knife.",
+        "puts butter on the sharpener and add meat to it.",
+        "holds the rod with a towel on the sharpener.",
+        "sharpens the knife on a minnie mouse and puts it back in the sharpener and keeps sharpening and speaking to the camera."
+      ],
+      "sid": "hellaswag-eval-946",
+      "top_candidate": "the lady then carefully places the knife against the sharpening stone, applying gentle pressure and moving it back and forth in a consistent motion."
+    },
+    {
+      "best_sem_candidate": "she then pours a small amount of the golden honey onto a spoon, holding it up for the camera to showcase its smooth consistency and inviting aroma.",
+      "family": "hellaswag",
+      "gold": "continues speaking and leads into her rubbing honey on her face.",
+      "input": "A woman is seen speaking to the camera and leads into her holing up a jar of honey. she",
+      "max_gold_entailment": 0.0008,
+      "max_margin": 0.0002,
+      "nli_hit_at_8": false,
+      "options": [
+        "whips off the cream and one lens, takes the lens off and puts them back on.",
+        "sprinkles some into a bowl, then stirs it together with honey.",
+        "continues speaking and leads into her rubbing honey on her face.",
+        "then opens the jar and pours the honey around the skillet while on top."
+      ],
+      "sid": "hellaswag-eval-1027",
+      "top_candidate": "she then pours a generous amount of honey onto a slice of toast, her face lighting up as she prepares to take a satisfying bite."
+    },
+    {
+      "best_sem_candidate": "she winces slightly, her face contorting as she feels the strain on her muscles, but she maintains her focus and begins to lift the weight with determination.",
+      "family": "hellaswag",
+      "gold": "holds it up for a good second and then drops it back down to the ground.",
+      "input": "The woman stands still for a short while in her blue/white outfit. Then she lifts the heavy yellow weight and someone who's watching her shows peremptory by yelling. she",
+      "max_gold_entailment": 0.0026,
+      "max_margin": 0.0005,
+      "nli_hit_at_8": false,
+      "options": [
+        "picks it back up and lifts it again, guzzling the last of the shiraz.",
+        "drops the weight and the face of female trainer starts into the screen.",
+        "holds it up for a good second and then drops it back down to the ground.",
+        "slowly lifts the weight up she long the overweight weight over her head, then drops the weight to the ground."
+      ],
+      "sid": "hellaswag-eval-1179",
+      "top_candidate": "she winces slightly, her face contorting as she feels the strain on her muscles, but she maintains her focus and begins to lift the weight with determination."
+    },
+    {
+      "best_sem_candidate": "he introduces himself by saying, \"Hey everyone, my name is Alex, and I'm excited to share my passion for brewing craft beer with you today.\"",
+      "family": "hellaswag",
+      "gold": "puts a harmonica to his mouth and begins playing.",
+      "input": "A young man wearing a cuervo black shirt stares and speaks to the camera as he sits on his chair. he",
+      "max_gold_entailment": 0.0011,
+      "max_margin": 0.0004,
+      "nli_hit_at_8": false,
+      "options": [
+        "puts a harmonica to his mouth and begins playing.",
+        "puts a bar of soap on his hands from a dispenser in the corner.",
+        "is shown attempting to water ski in the water.",
+        "interwops with stills of people playing drums and drums on a snare."
+      ],
+      "sid": "hellaswag-eval-1252",
+      "top_candidate": "he introduces himself by saying, \"Hello, my name is Carlos, and I'm here to share my passion for tequila with you today.\""
+    },
+    {
+      "best_sem_candidate": "the buses are\u9a76\u5411\u8bad\u7ec3\u57fa\u5730,\u51c6\u5907\u8fdb\u884c\u8d5b\u540e\u603b\u7ed3\u548c\u4f11\u606f\u8c03\u6574\u3002 (the buses are heading to the training\u57fa\u5730 to prepare for post-competition summaries and rest adjustments.)",
+      "family": "hellaswag",
+      "gold": "move down the road.",
+      "input": "Athletes are giving interviews, and some show off their participation medals. Athletes are boarding white buses. the buses",
+      "max_gold_entailment": 0.9969,
+      "max_margin": 0.4981,
+      "nli_hit_at_8": true,
+      "options": [
+        "move down the road.",
+        "take off of the ramp.",
+        "are moving down a runway, with people jumping on the ramps.",
+        "pass several athletes sitting on green canopies."
+      ],
+      "sid": "hellaswag-eval-1635",
+      "top_candidate": "the buses will take them to their accommodation for the evening, where they can rest and prepare for the next day's events."
+    },
+    {
+      "best_sem_candidate": "After he gets up, his friends start making funny faces and imitating his earlier antics, causing everyone to laugh even harder.",
+      "family": "hellaswag",
+      "gold": ", all of the boys at the table do the same thing and begin smashing their face and rubbing ice cream around their face.",
+      "input": "A teenage boy is sitting at a table with his friends and begins sticking his face in his food then they all begin to laugh about it and he gets up. after",
+      "max_gold_entailment": 0.0018,
+      "max_margin": 0.0013,
+      "nli_hit_at_8": false,
+      "options": [
+        ", a group of twelve boys begin hitting each other with soccer balls and here is the child really scared, he runs the other way when the boys start to try to get his attention and he doesn't take the time to look into the camera.",
+        ", he grabs his brush and runs down them happy that's it's done.",
+        ", all of the boys at the table do the same thing and begin smashing their face and rubbing ice cream around their face.",
+        "he continues to sit, a small fruit is poured onto his face and he rubs his eyes in frustration."
+      ],
+      "sid": "hellaswag-eval-1834",
+      "top_candidate": "After he gets up, his friends start teasing him about his enthusiastic eating habits, and someone suggests he should try out for the wrestling team."
+    },
+    {
+      "best_sem_candidate": "The outro screen then appears, displaying the names of the winners and encouraging everyone to participate in next year's event.",
+      "family": "hellaswag",
+      "gold": "appears and it includes the logo along with the twitter handles and facebook contact information.",
+      "input": "The people are now starting to approach the finish line and some have ribbons placed around their neck. the outro screen",
+      "max_gold_entailment": 0.0032,
+      "max_margin": 0.0001,
+      "nli_hit_at_8": false,
+      "options": [
+        "appears on the screen stating that this will be the winner for resuming the race.",
+        "appears with \" auto professionalizes 2015 2013 voleyball offering complete and complete money-folds! \".",
+        "holds both names but it changes to a photo of a wakeboarding style boat lined up together.",
+        "appears and it includes the logo along with the twitter handles and facebook contact information."
+      ],
+      "sid": "hellaswag-eval-1913",
+      "top_candidate": "The outro screen then appears, displaying the winners' names and times as the crowd erupts in applause and cheers for the athletes."
+    },
+    {
+      "best_sem_candidate": "The baby's eyes widen with delight as they see an ice cream pop placed in front of them.",
+      "family": "hellaswag",
+      "gold": "goes into her mouth, and she chews a bite from it.",
+      "input": "A baby is sitting in a high chair. an ice cream pop",
+      "max_gold_entailment": 0.044,
+      "max_margin": 0.0279,
+      "nli_hit_at_8": false,
+      "options": [
+        "- up nozzles to bring him out of the high chair.",
+        "tart is sitting on the counter.",
+        "goes into her mouth, and she chews a bite from it.",
+        "- tart is put into the woman's mouth."
+      ],
+      "sid": "hellaswag-eval-1959",
+      "top_candidate": "The baby's eyes widen with excitement as they see the colorful ice cream pop placed in front of them."
+    },
+    {
+      "best_sem_candidate": "After she finishes the last note, she slowly looks up from her violin, a satisfied smile spreading across her face as she takes in the audience's applause.",
+      "family": "hellaswag",
+      "gold": "finishes playing the violin, she smiles and walks away.",
+      "input": "She continues playing her tune on the violin with full concentration without pausing. She constantly looks down at the violin as she plays the notes. after she",
+      "max_gold_entailment": 0.0023,
+      "max_margin": 0.0004,
+      "nli_hit_at_8": false,
+      "options": [
+        "is done in the tune she presents the violin to the camera.",
+        "finishes the song she throws the violin down and moves her arms in the air.",
+        "finishes, she puts the violin away and axes up to play again.",
+        "finishes playing the violin, she smiles and walks away."
+      ],
+      "sid": "hellaswag-eval-2145",
+      "top_candidate": "After she finishes the last note, she slowly looks up from her violin, a satisfied smile spreading across her face as she takes in the audience's applause."
+    },
+    {
+      "best_sem_candidate": "he is carefully scooping cereal from the cup into a nearby bowl, making a mess but smiling with delight.",
+      "family": "hellaswag",
+      "gold": "is eating a white substance as his mother comes to check on him.",
+      "input": "A little boy is seated on the floor with a cup and a spoon. he",
+      "max_gold_entailment": 0.0007,
+      "max_margin": -0.0003,
+      "nli_hit_at_8": false,
+      "options": [
+        "is playing a game of hopscotch.",
+        "is eating a white substance as his mother comes to check on him.",
+        "is playing the flute as he looks up to the camera.",
+        "is playing a drum set."
+      ],
+      "sid": "hellaswag-eval-2211",
+      "top_candidate": "he is carefully scooping cereal from the cup into a nearby bowl, making a mess but smiling with delight."
+    },
+    {
+      "best_sem_candidate": "she then smiles confidently and says, \"And that's how you can achieve a smooth, radiant complexion with our new facial roller!\"",
+      "family": "hellaswag",
+      "gold": "washes her faces and wipes it down with a rag still speaking to the camera.",
+      "input": "A woman speaks to the camera while turning her face back and fourth. She holds up a product and wipes it all along her face. she",
+      "max_gold_entailment": 0.0006,
+      "max_margin": -0.0002,
+      "nli_hit_at_8": false,
+      "options": [
+        "tosses it to a woman next to her.",
+        "then puts the product into her mouth while still speaking.",
+        "holds up a toothbrush while still speaking to the camera.",
+        "washes her faces and wipes it down with a rag still speaking to the camera."
+      ],
+      "sid": "hellaswag-eval-2396",
+      "top_candidate": "she then smiles confidently and says, \"And that's how you can achieve a smooth, radiant complexion with our new facial roller!\""
+    },
+    {
+      "best_sem_candidate": "The adult occasionally glances over from his lawn mowing to watch the boy practice his kicks and dribbling.",
+      "family": "hellaswag",
+      "gold": "mows the lawn with his child.",
+      "input": "A boy kicks a soccer ball in the yard while his father works. the adult",
+      "max_gold_entailment": 0.0176,
+      "max_margin": 0.0147,
+      "nli_hit_at_8": false,
+      "options": [
+        "mows the lawn with his child.",
+        "ducks over to make room for the soccer ball in his hand.",
+        "lets the boy go and gives him a taste of the game.",
+        "tries to get the soccer ball out of the boy's reach."
+      ],
+      "sid": "hellaswag-eval-2420",
+      "top_candidate": "The adult, likely the boy's father, watches him play for a few moments before calling him over to show him how to improve his technique."
+    },
+    {
+      "best_sem_candidate": "he proceeds to carefully arrange the items on a small table, creating a miniature display that seems to tell a story.",
+      "family": "hellaswag",
+      "gold": "then varnishes some wood.",
+      "input": "A man is wearing an orange shirt. He holds up can of something. He then holds several other things too. he",
+      "max_gold_entailment": 0.0008,
+      "max_margin": -0.0003,
+      "nli_hit_at_8": false,
+      "options": [
+        "shows how to sharpen a knife with the steel on top.",
+        "then varnishes some wood.",
+        "then holds up a toothbrush and brushing.",
+        "picks up a strawberry and peels it."
+      ],
+      "sid": "hellaswag-eval-2424",
+      "top_candidate": "he takes a sip from the can and smiles, revealing a can of soda in his hand."
+    },
+    {
+      "best_sem_candidate": "he\u719f\u7ec3\u5730\u64cd\u63a7\u7740\u62d6\u62c9\u673a\uff0c\u5728\u7530\u95f4\u7075\u6d3b\u5730\u8f6c\u5f2f\u548c\u52a0\u901f\uff0c\u540c\u65f6\u811a\u4e0b\u7a33\u5982\u78d0\u77f3\uff0c\u786e\u4fdd\u673a\u5668\u4e0d\u4f1a\u504f\u79bb\u9884\u5b9a\u8def\u7ebf\u3002",
+      "family": "hellaswag",
+      "gold": "continues riding around the grassy area.",
+      "input": "A camera pans around a tractor and shows the man adjusting settings. He then rides the tractor around a field and zooming in on his arms and feet. he",
+      "max_gold_entailment": 0.8881,
+      "max_margin": 0.8291,
+      "nli_hit_at_8": true,
+      "options": [
+        "jumps off and continues to ride around on the tractor.",
+        "continues doing twists and turns as well as riding around in the tractor.",
+        "turns his feet to the side and a man riding an electric lawn mower comes into frame.",
+        "continues riding around the grassy area."
+      ],
+      "sid": "hellaswag-eval-2968",
+      "top_candidate": "he carefully maneuvers the tractor through the uneven terrain, his arms steady as he shifts gears and steers, while his feet work the pedals with precision."
+    },
+    {
+      "best_sem_candidate": "Continuation: To begin building trust, approach your cat slowly and calmly, allowing her to get used to your presence and your scent without any sudden movements or loud noises that might startle her.",
+      "family": "hellaswag",
+      "gold": "For example, maybe she'll give up her nap if you offer her her favorite treat. Don't be offended if she decides not to be persuaded.",
+      "input": "[header] How to gain a cat's trust [title] Understand your cat's mindset. [step] You won't be able to force your cat to do anything, let alone to trust you. Instead, the cat has to be convinced that she'll benefit from an action.",
+      "max_gold_entailment": 0.0494,
+      "max_margin": 0.0007,
+      "nli_hit_at_8": false,
+      "options": [
+        "What this means, of course, is you giving up control of your cat's life. If your cat is not able to trust you, she can't be trusted with you.",
+        "Instead of forcing your shy cat to do something, your cat will do it consistently. When the cat first starts to trust you, give it time and attention.",
+        "In order to establish trust, your cat needs to be educated. She needs to be taught how to interact with another cat, how to look like her and how to obey commands.",
+        "For example, maybe she'll give up her nap if you offer her her favorite treat. Don't be offended if she decides not to be persuaded."
+      ],
+      "sid": "hellaswag-eval-3247",
+      "top_candidate": "To start building trust, approach your cat slowly and calmly, allowing her to get used to your presence and your scent without any sudden movements or loud noises that might startle her."
+    },
+    {
+      "best_sem_candidate": "Next, choose the appropriate version of your iPad from the list to ensure you select compatible jailbreak software.",
+      "family": "hellaswag",
+      "gold": "[title] Select the model of your ipad and its ios version. [substeps] Navigate to settings] general] about on your ipad to identify its ios version.",
+      "input": "[header] How to jailbreak an ipad [title] Go to the redsn0w jailbreak wizard at http: // www.redsn0w.us/2013/10/the-ultimate-jailbreak-wizard.html. [step] This tool allows you to find jailbreak software compatible with your ipad. [title] Select \" ipad \" under the idevice dropdown menu.",
+      "max_gold_entailment": 0.6581,
+      "max_margin": 0.5577,
+      "nli_hit_at_8": true,
+      "options": [
+        "[step] This will display all of the current (and future) ipad apps that you have installed. [title] Scroll down the list and see the current updates available.",
+        "[step] Next to your ipad will appear a list of all jailbreaking programs installed on your device. [title] Enter the password you set for the jailbreak software later in the program.",
+        "[step] You'll find this below the device heading (icon next to the ipad image). On mac, it's also in a lower-case \" tools \" section (] advanced).",
+        "[title] Select the model of your ipad and its ios version. [substeps] Navigate to settings] general] about on your ipad to identify its ios version."
+      ],
+      "sid": "hellaswag-eval-3320",
+      "top_candidate": "Next, choose the appropriate version of your iPad from the list to ensure you select compatible jailbreak software."
+    },
+    {
+      "best_sem_candidate": "For example, if you are calling Switzerland from the United States, you would start with \"011,\" which is the exit code for the U.S., followed by \"41,\" which is the country code for Switzerland.",
+      "family": "hellaswag",
+      "gold": "[substeps] To see a list of common exit codes, review the section on \" calling from specific countries. \" for example, the exit code for the united states is \" 011.",
+      "input": "[header] How to call switzerland [title] Dial your country's exit code. [step] An exit code is a set or series of digits that allows your phone call to \" exit \" the country. In other words, the numbers let the telephone carrier known that the rest of the phone number should be directed outside of the country.",
+      "max_gold_entailment": 0.8343,
+      "max_margin": 0.7115,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] To see a list of common exit codes, review the section on \" calling from specific countries. \" for example, the exit code for the united states is \" 011.",
+        "[substeps] For example, a phone call to switzerland from 0800 would be 0800. [title] Dial the country code from 1 of the countries listed.",
+        "You can generally find this somewhere along the dial pad on all the cell phones. [substeps] The exit code on the us phone will be 93.",
+        "Cell phone service stations can also be easily forgotten. [substeps] Dial the exit code for most countries within switzerland."
+      ],
+      "sid": "hellaswag-eval-3355",
+      "top_candidate": "For example, if you are calling Switzerland from the United States, you would start with \"011\" as the exit code, followed by \"41\" (the country code for Switzerland), and then the local Swiss phone number you wish to dial."
+    },
+    {
+      "best_sem_candidate": "Therefore, it is crucial to review the cemetery's guidelines beforehand to ensure that the headstone you plan to purchase or have custom-made will meet their specifications and fit within the designated space.",
+      "family": "hellaswag",
+      "gold": "[substeps] Call the cemetery where you will be interring your loved one and ask them if there are size limitations on headstones. [title] Consult the cemetery about regulations on headstone type.",
+      "input": "[header] How to select a headstone [title] Identify the cemetery's size limitations for head stones. [step] Each cemetery has its own set of rules and regulations for the size and type of headstones that can be erected. While large headstones might be accepted by some cemeteries, others have strict rules that limit a headstone's size.",
+      "max_gold_entailment": 0.9714,
+      "max_margin": 0.8352,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] Call the cemetery where you will be interring your loved one and ask them if there are size limitations on headstones. [title] Consult the cemetery about regulations on headstone type.",
+        "Avoid choosing a headstone that's too big or hard to put together in some places. [substeps] If you're considering visiting a cemetery, check their size restrictions online before making a purchase.",
+        "[substeps] For example, kentucky news counties are laid on the hardy, mason, inner circle, and greater down roads, while illinois counties are laid on the modestly large. Across the country, either county or federal highway is laid on headstone.",
+        "If your grave has too many headstones and no longer meets these values, opt for larger ones. [substeps] Try building a monument for your cemetery to keep out archetypes."
+      ],
+      "sid": "hellaswag-eval-3370",
+      "top_candidate": "Therefore, it is crucial to measure the designated plot and review the cemetery's guidelines before purchasing a headstone to ensure it meets the size requirements and fits properly within the space allocated."
+    },
+    {
+      "best_sem_candidate": "Continuation: To test your soil, you can purchase a soil testing kit from a gardening store or send a sample to a laboratory for a more detailed analysis, which will provide information on pH levels, nutrient content, and potential soil con",
+      "family": "hellaswag",
+      "gold": "Always get your soil tested before starting your own organic farm. Chemicals from other places may have seeped into your soil, and it may not have the right balance of nutrients to support plant life.",
+      "input": "[header] How to farm organically [title] Test your soil. [step] Your soil may need to be adjusted if it is not healthy enough to support crops. You should not simply place plants in the soil and hope for the best.",
+      "max_gold_entailment": 0.0334,
+      "max_margin": -0.0079,
+      "nli_hit_at_8": false,
+      "options": [
+        "Add soil and water in slow increments over several weeks to ensure that the soil is adequately compacted. Your soil may be very moist but do not expect it to be totally dry.",
+        "Always get your soil tested before starting your own organic farm. Chemicals from other places may have seeped into your soil, and it may not have the right balance of nutrients to support plant life.",
+        "Check your soil level, determine whether it is happy with the amount of organically grown growths, if it is suitable to thrive in warm, moist conditions, and if it is usable for plant development. Look for a ph level of around 6.0 or below, and adjust your soil if you see drainage problems.",
+        "You need to give the soil up somewhere between 2.6 and 3.5-1 in (1.8 to 2.8 cm) of water every day. You can stand this water source a good 10-15 minutes before you are ready to harvest and you'll know that you need to adjust the soil overall to meet the basic needs of a garden."
+      ],
+      "sid": "hellaswag-eval-3438",
+      "top_candidate": "Continuation: To test your soil, you can either purchase a soil testing kit from a garden center or send a sample to a laboratory for a more detailed analysis, which will provide information on pH levels, nutrient content, and potential con"
+    },
+    {
+      "best_sem_candidate": "Continuation: Instead, focus on identifying and replacing any verbs that describe a state of being with more dynamic action verbs to engage your audience more effectively.",
+      "family": "hellaswag",
+      "gold": "\" look for the verbs that are standing on their own, such as in the phrases \" she was angry \" or \" they are happy. \" reword the sentences to replace these verbs with those that are more vivid.",
+      "input": "[header] How to use action verbs in public speaking [title] Comb the text of your speech, circling every verb. [title] Analyze all verbs that denote a state of being like \" is, \" \" was \" and \" had. [step] \" [substeps] Ignore, for now, the instances when these verbs are used in combination with other verbs to such as \" had begged.",
+      "max_gold_entailment": 0.7216,
+      "max_margin": 0.675,
+      "nli_hit_at_8": true,
+      "options": [
+        "\" you can also see how someone writing a speech may use these in combination with other verbs, as if the subject before the verb was \" beg. \" [title] Practice your verbs before you use them in a public speech.",
+        "\" the main idea of action verbs is \" wanted is. \" it should be a phrase often used in public speeches.",
+        "\" look for the verbs that are standing on their own, such as in the phrases \" she was angry \" or \" they are happy. \" reword the sentences to replace these verbs with those that are more vivid.",
+        "\" [title] Anticipate the response from the audience. [step] This has the effect of freezing up the text."
+      ],
+      "sid": "hellaswag-eval-3485",
+      "top_candidate": "Continuation: Instead, focus on identifying and potentially replacing them with more dynamic action verbs to engage your audience more effectively."
+    },
+    {
+      "best_sem_candidate": "Next, gently lift the person and place them in the basin of warm water, supporting their head and neck to ensure they are comfortable and safe.",
+      "family": "hellaswag",
+      "gold": "You want it to be comfortable to the touch, but not too hot. [title] Choose soap that's easy to rinse away.",
+      "input": "[header] How to give a sponge bath [title] Fill two basins or washtubs with warm water. [step] One is used for washing, and the other for rinsing. The water temperature should be 115 degrees f (46 degrees c) or less.",
+      "max_gold_entailment": 0.0112,
+      "max_margin": -0.0072,
+      "nli_hit_at_8": false,
+      "options": [
+        "You want it to be comfortable to the touch, but not too hot. [title] Choose soap that's easy to rinse away.",
+        "Hot water will be less effective at scrubbing the soap out of the sponge, so lukewarm water will be most effective. Try water that is both warm and hot and is not lukewarm.",
+        "Be sure to use a setting on your tap for the temperature of your soap to be lower than average while you're bathing or sponging. Fill the bowls a little more than halfway with warm water, though keep the edge away from your skin.",
+        "[substeps] If you're using simple water, use warm (but not scalding) water only, not warm (but don't use ice water). Sponge baths are considered safer when done by a professional."
+      ],
+      "sid": "hellaswag-eval-3632",
+      "top_candidate": "Next, gently lift the person and place them in the basin of warm water, ensuring they are comfortable and supported throughout the process."
+    },
+    {
+      "best_sem_candidate": "Instead, focus on your topic and the person you're speaking with, allowing the eye contact to flow naturally as you engage in the conversation.",
+      "family": "hellaswag",
+      "gold": "Stay focused on what you are trying to convey in words. As you get into a conversational rhythm with the person you are talking to you will become more comfortable and more able to make eye contact.",
+      "input": "[header] How to maintain eye contact [title] Relax and talk about your topic. [step] Eye contact will come a lot more easily if you feel at ease. Try not to get yourself too stressed out.",
+      "max_gold_entailment": 0.7549,
+      "max_margin": 0.5494,
+      "nli_hit_at_8": true,
+      "options": [
+        "Scientists suggest that one of the best ways to maintain eye contact is to relax and talk about your topic before jumping straight into other topics. [substeps] Think about what your topic is about so that you aren't caught off guard.",
+        "Let alone the fact that your child can practically see your mind flashing through the conversation. [title] Listen with an understanding of your child's development and thoughts.",
+        "Just watch a movie, use a screen over your head, or even give a brief timeout at work. Don't worry about anything else-if the two of you started talking, you can join in later.",
+        "Stay focused on what you are trying to convey in words. As you get into a conversational rhythm with the person you are talking to you will become more comfortable and more able to make eye contact."
+      ],
+      "sid": "hellaswag-eval-3633",
+      "top_candidate": "Instead, focus on your topic and the person you're speaking with, allowing the eye contact to flow naturally as you engage in the conversation."
+    },
+    {
+      "best_sem_candidate": "Discuss potential activities and destinations that align with everyone's preferences, ensuring there are options suitable for all ages and interests.",
+      "family": "hellaswag",
+      "gold": "( if you live far away, get everyone on a conference call or use skype. ) budgetary concerns to address include : [substeps] The amount of money the parents can contribute towards expenses.",
+      "input": "[header] How to take care of your grandchildren on summer vacation [title] Hold an exploratory meeting with their parents. [step] Invite them to dinner to discuss the options. Consider your budgets and the grandchildren's interests and ages.",
+      "max_gold_entailment": 0.021,
+      "max_margin": -0.0061,
+      "nli_hit_at_8": false,
+      "options": [
+        "Bring up the plan (even if it's just \" if you're old enough, \" like \" in the next year \") and ask how they think skiing lessons are appropriate. [substeps] If your grandchildren have a certain percentage of their budget allotted to ski lessons, ease them into it a little more by welcoming them to family activities.",
+        "Also discuss recommendations for where and how you care for them. [substeps] Watch out for retirement or non-retirement age grandparents (aged 1 to 2 years old).",
+        "Explain that you intend to travel after the kids fall asleep. Discuss accommodation, and the backpacking possibilities within your days schedule.",
+        "( if you live far away, get everyone on a conference call or use skype. ) budgetary concerns to address include : [substeps] The amount of money the parents can contribute towards expenses."
+      ],
+      "sid": "hellaswag-eval-3700",
+      "top_candidate": "Discuss potential destinations and activities that align with everyone's preferences, ensuring they are safe, educational, and fun for the grandchildren."
+    },
+    {
+      "best_sem_candidate": "Continuation: Therefore, it's a good idea to reach out to local hospitals, nursing homes, or animal shelters, as they often have partnerships with pet therapy programs that could benefit you or your loved one experiencing homesickness.",
+      "family": "hellaswag",
+      "gold": "It depends on the area and availability of this type of therapy. The hospital in your area might have a pet therapy program in place that is available to patients, and this could be helpful if you are feeling homesick while in the hospital.",
+      "input": "[header] How to reduce homesickness with pet therapy [title] Ask a doctor or therapist about pet therapy. [step] A professional referral might help you to find pet therapists in your area. If you're interested in pet therapy, doctors and therapists may know of programs in your area, but they also might not.",
+      "max_gold_entailment": 0.7351,
+      "max_margin": 0.4099,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] Ask your family, friends, or your current therapist any questions you have about pet therapy. Your therapist may be able to provide a list of therapists or provides gps or a map to help others identify therapists in your area.",
+        "Find a professional like a veterinarian or a hospice to talk to. [substeps] Ask your doctor if you can get a pet therapist.",
+        "It depends on the area and availability of this type of therapy. The hospital in your area might have a pet therapy program in place that is available to patients, and this could be helpful if you are feeling homesick while in the hospital.",
+        "It might be worth your time and mental effort to ask a doctor or therapist about a particular pet therapy program. [substeps] Ask your pediatrician or a vet for a list of pet therapy programs near you."
+      ],
+      "sid": "hellaswag-eval-3718",
+      "top_candidate": "Continuation: Therefore, it can be beneficial to ask around at local hospitals, nursing homes, or animal shelters, as these places often have partnerships with pet therapy programs."
+    },
+    {
+      "best_sem_candidate": "To find the correct county clerk's office, you can search online for \"county clerk [name of your county] North Carolina\" or visit the North Carolina Division of State Governmental Services website for a directory of local county clerk offic",
+      "family": "hellaswag",
+      "gold": "[substeps] You should be able to look up your specific county court office pretty easily. They should have a section on their website listing the \" marriage license \" services offered at each location.",
+      "input": "[header] How to get married in north carolina [title] Find your local county clerk's office. [step] Your will have to go to the county clerk's office to obtain a marriage license. Marriage licenses are granted by each county, so it's easiest if you go to the office for the county you live in.",
+      "max_gold_entailment": 0.7524,
+      "max_margin": -0.1439,
+      "nli_hit_at_8": false,
+      "options": [
+        "Their office will let you know when you will need to go to get your license. If you live in a rural area, this can be relatively convenient and easiest to get your license, but it may take a little time.",
+        "You should get marriage licenses for the county you live in. [substeps] In some counties, you can get a marriage license.",
+        "The clerk will let you know if your local license is accepted or rejected in your area. [substeps] If you don't live near your local courthouse, the clerk will post a link to your state's marriage license website (http: // www.officialris.",
+        "[substeps] You should be able to look up your specific county court office pretty easily. They should have a section on their website listing the \" marriage license \" services offered at each location."
+      ],
+      "sid": "hellaswag-eval-3810",
+      "top_candidate": "To find the correct county clerk's office, you can search online for \"North Carolina county clerk\" followed by the name of your county, or visit the North Carolina Division of Vital Records website for a list of all county clerk offices."
+    },
+    {
+      "best_sem_candidate": "Once you identify the trigger, remove the child from that situation if possible, and provide a calm, quiet space where they can process their emotions safely.",
+      "family": "hellaswag",
+      "gold": "Observe your child and try to figure out the triggers for certain behaviors. If a parent or guardian is aware of the child's triggers, they may be able to avoid it.",
+      "input": "[header] How to calm an autistic child [title] Figure out what triggered the meltdown. [step] Finding the cause can help you keep them away from whatever is upsetting them. This is important in calming an autistic child.",
+      "max_gold_entailment": 0.6961,
+      "max_margin": 0.6264,
+      "nli_hit_at_8": true,
+      "options": [
+        "Observe your child and try to figure out the triggers for certain behaviors. If a parent or guardian is aware of the child's triggers, they may be able to avoid it.",
+        "Better yet, search online or calling their parent and asking what triggered their tantrum. There may be a combination of environmental causes that triggered their meltdown.",
+        "If a meltdown over a range of causes is happening now, then this is a good time to start looking for the source. If you're in the same situation as the child, it may help you better understand their behavior.",
+        "The more often you treat an autistic child, the more they might need a break from the stimuli. After you give them a break, work on disciplining them to make them more relaxed."
+      ],
+      "sid": "hellaswag-eval-3823",
+      "top_candidate": "Continuation: Once you identify the trigger, remove the child from the situation if possible, and provide a calm, quiet space where they can decompress and feel safe."
+    },
+    {
+      "best_sem_candidate": "To maintain the right balance, aim to wash your face twice a day\u2014once in the morning to refresh your skin after waking up, and once in the evening to remove any buildup from the day\u2019s activities.",
+      "family": "hellaswag",
+      "gold": "Washing your face infrequently causes old oil to build up. Find a happy medium by washing your face twice daily; when you wake up and before you go to bed is the best time.",
+      "input": "[header] How to treat oily skin [title] Set up a consistent wash schedule. [step] Oily skin becomes more oily often for two reasons: you wash your skin too often, or not enough. Washing your face too often dries out your skin, causing your body to try to compensate by creating more oil.",
+      "max_gold_entailment": 0.9397,
+      "max_margin": 0.7504,
+      "nli_hit_at_8": true,
+      "options": [
+        "Washing your face infrequently causes old oil to build up. Find a happy medium by washing your face twice daily; when you wake up and before you go to bed is the best time.",
+        "Increasing your wash frequency will account for more oil production, leading to less oily skin. Make sure to wash your face at least twice a day and be extra gentle with your skin.",
+        "Decide if the washing pattern is really for you. [substeps] It can be tricky for you to change your wash routine, but sticking to your routine and following a consistent wash pattern will help improve your complexion.",
+        "Over time, your skin will start producing more oil. Your skin will easily retain oils-and even stay this oily on its own."
+      ],
+      "sid": "hellaswag-eval-3897",
+      "top_candidate": "To maintain the right balance, aim to wash your face twice a day\u2014once in the morning and once in the evening\u2014using a gentle, oil-free cleanser that won't strip your skin of its natural oils."
+    },
+    {
+      "best_sem_candidate": "Next, place your hands on the ground beside your hips, keeping your fingertips pointing towards your feet to prepare for the slide.",
+      "family": "hellaswag",
+      "gold": "Keep the toes of your forward foot pointing upwards. To choose which leg to bend, try both out and see which one feels most comfortable to you.",
+      "input": "[header] How to perform a baseball slide [title] Sit on the ground and make a figure-4 with your legs. [step] Sit with your legs straight out in front of you. Fold one leg under the opposite knee, so you're forming a figure-4 with your legs.",
+      "max_gold_entailment": 0.019,
+      "max_margin": -0.0122,
+      "nli_hit_at_8": false,
+      "options": [
+        "Avoid crossing your legs, as this will make your legs more than a few inches apart. If you really want to move your legs, move your left leg forward and up toward the right leg at roughly a 45 degree angle.",
+        "Keep the toes of your forward foot pointing upwards. To choose which leg to bend, try both out and see which one feels most comfortable to you.",
+        "Your legs should almost be touching, almost parallel to the ground. [substeps] With each turn and step to your left, you should move your right leg to a 90 degree angle.",
+        "Don't try to cross your legs while you do this; this will create extra space between your legs. [substeps] Remember that sitting to your right will build up speed and the momentum necessary to turn the ball to your left foot."
+      ],
+      "sid": "hellaswag-eval-3945",
+      "top_candidate": "Next, place your hands on the ground on either side of your hips, keeping your arms straight and your back straight to prepare for the slide."
+    },
+    {
+      "best_sem_candidate": "To use tea for reducing puffiness and brightening your face, simply steep a tea bag in hot water for a few minutes, then chill it in the refrigerator for at least 15 minutes before placing it gently over your closed eyes for 5-10 minutes.",
+      "family": "hellaswag",
+      "gold": "[substeps] Brew the tea by steaming water and putting the tea bags in to steep. After a couple minutes, drain the water and pop them in the fridge.",
+      "input": "[header] How to make your face look bright and awake [title] Use tea for more than just a drink. [step] The cold and caffeine in tea will bring down any redness, and there are great plant compounds in tea that naturally remove eye puffiness too. Green, black, and chamomile teas are best for their anti-inflammatory properties like caffeine.",
+      "max_gold_entailment": 0.3763,
+      "max_margin": 0.223,
+      "nli_hit_at_8": false,
+      "options": [
+        "You can combine them with teas like green tea. [title] Form bright smiles and don't put on fake lips.",
+        "Experiment with different teas to find the one that is right for you. [substeps] Chamomile is a plant that has anti-inflammatory properties, so it will help relieve your puffy eye and prevent long-term eye problems.",
+        "[substeps] Consider adding a few lemon slices to the tea to deepen its flavor. Lemon has antioxidant properties and increases elasticity of the skin.",
+        "[substeps] Brew the tea by steaming water and putting the tea bags in to steep. After a couple minutes, drain the water and pop them in the fridge."
+      ],
+      "sid": "hellaswag-eval-3957",
+      "top_candidate": "To use tea for its brightening and de-puffing benefits, simply steep a tea bag in cold water for a few minutes, then chill it in the refrigerator for at least 30 minutes before placing it over your closed eyes for 10-15 minutes."
+    },
+    {
+      "best_sem_candidate": "Next, gather inspiration from books, movies, and TV shows that feature wizards similar to your chosen style, and note any specific spells, attire, or accessories that catch your eye.",
+      "family": "hellaswag",
+      "gold": "You can also peruse books with wizards in them for costume ideas. [substeps] For example, maybe you want to be like harry potter, or maybe like merlin, gandalf, or perhaps your very own kind of wizard.",
+      "input": "[header] How to pretend to be a wizard [title] Decide what kind of wizard you want to be. [step] Research your choice. Perform an image search for the character or style that appeals to you the most.",
+      "max_gold_entailment": 0.0544,
+      "max_margin": 0.0335,
+      "nli_hit_at_8": false,
+      "options": [
+        "You can also peruse books with wizards in them for costume ideas. [substeps] For example, maybe you want to be like harry potter, or maybe like merlin, gandalf, or perhaps your very own kind of wizard.",
+        "It might help to take some time to research the other wizards in your town. By choosing a particular character or the culture of your place of origin you can get inspiration for the type of potions you will be creating.",
+        "Find knowledge regarding the character, background, style and personality and come up with a response to each. [substeps] Subscribe to an online wizardry comparison site to find online examples of wizard you wish to emulate.",
+        "Keep doing this until you find the type of wizard you want to be. [substeps] Try to predict if your character will be a wizard or not because it might have some qualities."
+      ],
+      "sid": "hellaswag-eval-4046",
+      "top_candidate": "Next, choose a few key elements from the images you found, such as a specific hat style, staff design, or robe color, to help bring your wizard character to life."
+    },
+    {
+      "best_sem_candidate": "Instead, aim to wash your hair every other day or every three days, depending on your hair type and how oily it gets, to maintain a balanced level of natural oils and prevent dryness and excess oil production.",
+      "family": "hellaswag",
+      "gold": "Try this routine instead : [substeps] Wash your hair just three or four times a week. Giving your hair a break in between washings will restore its balance.",
+      "input": "[header] How to have healthy hair [title] Change your washing routine. [step] Do you wash your hair every single day? This can really dry it out, since you're washing away the oils your scalp produces to keep your hair shiny and healthy. Washing every day can also lead to oily hair, since stripping your hair of its oils causes your oil glands to go into overdrive.",
+      "max_gold_entailment": 0.7019,
+      "max_margin": 0.5634,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] You can remove your oil glands with shampoos and conditioner. Add a dime-size amount of baby shampoo to a small bowl or tub, and stir.",
+        "Try this routine instead : [substeps] Wash your hair just three or four times a week. Giving your hair a break in between washings will restore its balance.",
+        "[substeps] If you wash your hair every day-or even every two days-keep the major washing times small. For example, wash your hair at night and wash it the next morning.",
+        "If possible, try replacing your washing routine with something new and more fun. You'll soon find yourself in the mood to do whatever makes you happy and laugh at the same time."
+      ],
+      "sid": "hellaswag-eval-4097",
+      "top_candidate": "Instead, aim to wash your hair every other day or every three days, depending on your hair type, and use a gentle, moisturizing shampoo and conditioner to help maintain its natural oils and prevent dryness."
+    },
+    {
+      "best_sem_candidate": "After soaking, gently rub the silver with a soft cloth or a soft-bristled brush to remove any remaining soap and polish the surface.",
+      "family": "hellaswag",
+      "gold": "Use your hands to gently scrub the jewelry, rinse with clean water, and dry with a soft, nonabrasive cloth. [title] Try a mixture of olive oil and lemon juice.",
+      "input": "[header] How to clean sterling silver at home [title] Wash sterling silver with a mild dish washing liquid. [step] Try filling a bowl with warm water and a few drops of mild dish soap. Place the silver in the bowl and let it soak for about 15 minutes.",
+      "max_gold_entailment": 0.0022,
+      "max_margin": -0.0225,
+      "nli_hit_at_8": false,
+      "options": [
+        "This will soften the plating so you can easily clean it while it's still grimy and worn. [title] Scrub off any paper or debris that didn't come off easily.",
+        "Then, rinse the silver under running water until the soap breaks up any foreign objects. Get a scoop with 1/8 cup (59 ml) of liquid dish soap and place it on a medium-sized bowl.",
+        "Use your hands to gently scrub the jewelry, rinse with clean water, and dry with a soft, nonabrasive cloth. [title] Try a mixture of olive oil and lemon juice.",
+        "[substeps] Rinse with a soft cloth and then set aside any leftover cleaning liquid. [title] Tear the silver into pieces and separate small flakes."
+      ],
+      "sid": "hellaswag-eval-4171",
+      "top_candidate": "After soaking, gently rub the silver with a soft cloth or a soft-bristled brush to remove any remaining soap and polish the surface."
+    },
+    {
+      "best_sem_candidate": "Next, cook the mackerel for about 3-4 minutes on the skin side until the skin is crispy and golden brown before flipping it over.",
+      "family": "hellaswag",
+      "gold": "Season the side facing you with salt and pepper. Turn the fish after 5 minutes and cook for an additional five minutes.",
+      "input": "[header] How to cook mackerel [title] Fry mackerel [substeps] Pan frying is a quick method of cooking mackerel that requires little preparation. Add a small amount of oil or melted butter to a heated pan. Place the mackerel fillet in the pan skin side down.",
+      "max_gold_entailment": 0.3471,
+      "max_margin": 0.3114,
+      "nli_hit_at_8": false,
+      "options": [
+        "Fry for about 2 minutes on each side at low heat. Stir occasionally with a wooden spoon or chopstick while frying.",
+        "Season the side facing you with salt and pepper. Turn the fish after 5 minutes and cook for an additional five minutes.",
+        "Bring the pan to a temperature of 145 \u00b0 f (70 \u00b0 c). Cook the mackerel fillet for 12 to 14 minutes.",
+        "Press down gently to remove some of the fat and grit. Place the pan in the preheated oven to cook."
+      ],
+      "sid": "hellaswag-eval-4602",
+      "top_candidate": "Cook the mackerel for about 3-4 minutes on the skin side, or until the skin is crispy and golden brown, before flipping it over and cooking the other side for an additional 2-3 minutes or until the fish is cooked through and flakes easily w"
+    },
+    {
+      "best_sem_candidate": "The next logical sentence to continue this context could be:",
+      "family": "hellaswag",
+      "gold": "It is vital to get at least one, preferably two or more, professional estimates on the job. If the cost of repairing the roof is not cost effective, or if the consumer would like a new roof for cosmetic reasons, replacement is a better option.",
+      "input": "[header] How to save money during roof repair [title] Consider aspects when estimating roof repairs for your home. [step] Especially, if you staying in a place like plano, that experiences heavy demand for such a service. [substeps] One definite consideration should be whether or not the roof is worth repairing.",
+      "max_gold_entailment": 0.8857,
+      "max_margin": 0.2775,
+      "nli_hit_at_8": true,
+      "options": [
+        "Many homes to repair most of all cost a lot more, and they often require the assistance of a contractor or construction company to ensure they have all the necessary capital. For instance, your home may suffer significant structural changes over time, making repair costs worth the extra effort.",
+        "Most people living cheaply do not need a roof repair for medical or beauty care purposes. If this is the case, consider whether or not you need the handyman for financial reasons or if you are spending most of your money primarily on improvements at home.",
+        "It is vital to get at least one, preferably two or more, professional estimates on the job. If the cost of repairing the roof is not cost effective, or if the consumer would like a new roof for cosmetic reasons, replacement is a better option.",
+        "In some locations, you might be in a position to lower a roof's cost unnecessarily. Some areas require that a contractor have to pay for the roof to have it repaired."
+      ],
+      "sid": "hellaswag-eval-4711",
+      "top_candidate": "The next sentence could be:"
+    },
+    {
+      "best_sem_candidate": "Continuation: One key sign to look for is an excessive need for admiration and attention, often to the point where they dominate conversations and expect constant praise or validation from others.",
+      "family": "hellaswag",
+      "gold": "Ask yourself if the person : [substeps] Has an exaggerated sense of their own importance. Expects or demands constant praise and attention from others.",
+      "input": "[header] How to deal with a narcissist [title] Learn to identify a narcissist. [step] Before you start tossing the word around, you need to remember that a lot of people have some narcissistic tendencies but aren't necessarily narcissists. By learning what makes a narcissist, you'll be able to better avoid them and deal with the ones already in your life.",
+      "max_gold_entailment": 0.8716,
+      "max_margin": 0.5695,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] For example, narcissists might tease and call you names that you'd rather not hear. They may say these things to you, but they might not mean them.",
+        "Look for moments where you have little or no evidence of a narcissist. These moments may include : [substeps] Surprising your spouse during a break-up.",
+        "Ask yourself if the person : [substeps] Has an exaggerated sense of their own importance. Expects or demands constant praise and attention from others.",
+        "[substeps] A narcissist can be all about attention. They may be interested in someone else when they're talking about them but want someone else's attention right away."
+      ],
+      "sid": "hellaswag-eval-5022",
+      "top_candidate": "Understanding the core traits of a narcissist, such as an excessive need for admiration, a sense of entitlement, and a lack of empathy, is crucial for recognizing their behavior patterns and responding appropriately."
+    },
+    {
+      "best_sem_candidate": "Continuation: Start by creating a comfortable and quiet environment where she can relax, free from distractions and interruptions.",
+      "family": "hellaswag",
+      "gold": "Prepare to focus entirely on her for at least 30 minutes if not longer. Think about what she likes when she relaxes and use those insights to create the perfect environment for a backrub.",
+      "input": "[header] How to give your wife a backrub [title] Prepare your mind to focus on her. [step] This massage is to relax her. Your goal is to make her time with you better through this intimate connection.",
+      "max_gold_entailment": 0.2325,
+      "max_margin": 0.1963,
+      "nli_hit_at_8": false,
+      "options": [
+        "[substeps] Focus the massage towards her the massage itself. Be mindful about when her mind is wandering with certain thoughts, feelings or images.",
+        "Your effort is to keep her curious and interested throughout the massage. So get her interested in more tender and more intimate genital areas.",
+        "Prepare to focus entirely on her for at least 30 minutes if not longer. Think about what she likes when she relaxes and use those insights to create the perfect environment for a backrub.",
+        "[substeps] Tease her to take a look at your face before the massage. This is known as \" kneading \" and takes the stress from anxiety-provoking scenarios from your mind."
+      ],
+      "sid": "hellaswag-eval-5188",
+      "top_candidate": "Before you begin, make sure the room is at a comfortable temperature and free from distractions, so she can fully relax and enjoy the experience."
+    },
+    {
+      "best_sem_candidate": "Apply a small amount of wax to a disposable applicator stick or a piece of waxing tape, depending on the kit you purchased.",
+      "family": "hellaswag",
+      "gold": "Non-heated wax removal products often come with the wax already on a strip, which can provide a more precise application of wax on ear hairs. This is the safest way to wax your ear hair.",
+      "input": "[header] How to wax ear hairs [title] Buy an at-home waxing kit. [step] Purchase a wax that is designed to be used on sensitive areas. You can use heated or non-heated wax.",
+      "max_gold_entailment": 0.0128,
+      "max_margin": 0.0017,
+      "nli_hit_at_8": false,
+      "options": [
+        "Leave the kit in the same spot and wait three to six hours before using the product. [substeps] You can wax just one area of the ear.",
+        "Purchase an at-home waxing kit that is made to be used on sensitive skin. You can request wax directly from your dermatologist or pharmacist.",
+        "Non-heated wax removal products often come with the wax already on a strip, which can provide a more precise application of wax on ear hairs. This is the safest way to wax your ear hair.",
+        "A wax at home wax kit should contain waxing supplies, and work beside a heated wax tray in a cool, dark area. Your wax kit will also be used on affected areas, such as the backs of your nose and temple."
+      ],
+      "sid": "hellaswag-eval-5330",
+      "top_candidate": "Once you have your waxing kit, prepare your workspace by laying down a towel or disposable waxing pad to catch any excess wax and make cleanup easier."
+    },
+    {
+      "best_sem_candidate": "Continuation: Take time to explore your body in a private space, such as your home, by looking at yourself in the mirror without any clothing, and practice accepting all parts of yourself.",
+      "family": "hellaswag",
+      "gold": "Take some time to get reacquainted with yourself in your most natural state, without judgment or self-consciousness. [substeps] Learn to love and accept your body.",
+      "input": "[header] How to go outside naked [title] Get comfortable with your body. [step] Most people aren't used to seeing themselves naked. In order to work up the courage to go uncovered outdoors, you first have to be confident in the way you look and feel.",
+      "max_gold_entailment": 0.6626,
+      "max_margin": 0.3879,
+      "nli_hit_at_8": true,
+      "options": [
+        "Additionally, you'll be aware of the physical aspect of being naked, so you can make an educated decision in the way that your skin feels. [substeps] Being naked isn't a punishment.",
+        "When you are out naked, you will be known to be an alpha and you will show others that you can be just as confident. You will also be attracted to your surroundings because of this confidence.",
+        "Make time for a few hours each day to watch yourself naked. [substeps] Even the most confident people always get naked after a workout or before bed.",
+        "Take some time to get reacquainted with yourself in your most natural state, without judgment or self-consciousness. [substeps] Learn to love and accept your body."
+      ],
+      "sid": "hellaswag-eval-5633",
+      "top_candidate": "Continuation: Start by practicing being naked in private spaces, such as your bedroom or bath, and focus on the positive aspects of your body, rather than any perceived flaws."
+    },
+    {
+      "best_sem_candidate": "Instead, choose a bandeau or strapless bra that can smoothly lie beneath the tank top, providing support without compromising your outfit's aesthetic.",
+      "family": "hellaswag",
+      "gold": "A bandeau or strapless bra will give you the support you need without drawing attention to your tank top. [substeps] If you can't find a strapless bra that fits, try getting one with clear straps instead.",
+      "input": "[header] How to wear tank tops [title] Wear a bandeau or strapless bra if your tank top has thin, spaghetti straps. [step] Most bra straps won't fit under thin, spaghetti straps. The extra pair of straps also won't always look good.",
+      "max_gold_entailment": 0.4646,
+      "max_margin": 0.4121,
+      "nli_hit_at_8": false,
+      "options": [
+        "As a result, you don't want to make your bra look as big as it actually is. [substeps] If you want to wear a strapless, scoop neck top, top with lots of straps, or full coverage bras, try wearing your tank top in the same look.",
+        "A bandeau or strapless bra will give you the support you need without drawing attention to your tank top. [substeps] If you can't find a strapless bra that fits, try getting one with clear straps instead.",
+        "\" spandex \" tank tops are a great option if you don't like your strapless tank top, because they are over-sized and prevent the straps from falling down over your breasts. [substeps] If you have butyl or elastin, you can wear strapless tank tops without straps.",
+        "Just go with a scoop neck shirt or even tank top with thin, spaghetti strap straps to add comfort. [substeps] Strapless bras aren't especially comfortable, so they're best avoided as they provide an added support."
+      ],
+      "sid": "hellaswag-eval-5756",
+      "top_candidate": "Instead, opt for a bandeau or strapless bra that can lie flat against your skin, providing support without adding bulk or altering the fit of your tank top."
+    },
+    {
+      "best_sem_candidate": "To determine if you meet the threshold income requirements, you need to review your earnings from your employment history over the base period, which is typically the 12 months prior to the date you file your claim for unemployment benefits",
+      "family": "hellaswag",
+      "gold": "\" essentially, then, you must have made at least a minimum income for the full year preceding the last quarter, before you applied for benefits. [substeps] If you do not have enough taxable wages from employment in the base period, you aren't eligible for unemployment benefits.",
+      "input": "[header] How to apply for unemployment in texas [title] Meet threshold income requirements. [step] Texas, like other states, requires that you meet a certain minimum taxable income in order to qualify for unemployment benefits. They will look at the first 4 of the last 5 quarters as a \" base period.",
+      "max_gold_entailment": 0.9809,
+      "max_margin": 0.753,
+      "nli_hit_at_8": true,
+      "options": [
+        "\" in this case, your maximum income is $99 , 250. [substeps] Other taxes that are required for unemployed individuals include housework, student loans, wages, mortgages, sick days, and spousal support.",
+        "\" essentially, then, you must have made at least a minimum income for the full year preceding the last quarter, before you applied for benefits. [substeps] If you do not have enough taxable wages from employment in the base period, you aren't eligible for unemployment benefits.",
+        "\" [substeps] You will be required to be at least 65 years of age. Income earned in payroll may be supported by employment for a limited period.",
+        "\" but you must be over the age of 40 years old and under the age of 25 before you qualify for benefits. [substeps] If you do not meet the minimum taxable income requirements, or if your income is too insufficient, you will need to seek help from your family to start the process."
+      ],
+      "sid": "hellaswag-eval-5777",
+      "top_candidate": "To determine your eligibility, the Texas Workforce Commission (TWC) will review your earnings from your highest-paid quarter within that base period, ensuring it meets or exceeds the state's minimum wage threshold for that quarter."
+    },
+    {
+      "best_sem_candidate": "Continuation: For example, you might role-play a scenario where a stranger approaches your child and offers them a ride in their car, teaching your child to ask you or another trusted adult before accepting rides from anyone they don't know",
+      "family": "hellaswag",
+      "gold": "You can even use dolls or other toys to make this less intimidating for your child. [title] Select an age-appropriate book and teach your child the parts of the body.",
+      "input": "[header] How to prevent child molestation [title] Teach your children safety basics first. [step] This means covering not only the way to safely cross the street and watch for oncoming traffic but also role-playing situations that mimic the types of things would-be predators might do or say to get a child's attention. Try to tailor this activity to the age and maturity level of your child.",
+      "max_gold_entailment": 0.132,
+      "max_margin": -0.8506,
+      "nli_hit_at_8": false,
+      "options": [
+        "[substeps] Allow him to develop basic safety skills. Encourage your child to do so out of the comfort of his own home.",
+        "You can teach them the dangers of falling, that can cost them their life, and how to walk safely on sidewalks. [substeps] Use books and packages to explain safety skills.",
+        "Some ideas are : [substeps] Identify the traffic or safety hazards that your child is experiencing within a given intersection. Identify the hazards that your child may be facing.",
+        "You can even use dolls or other toys to make this less intimidating for your child. [title] Select an age-appropriate book and teach your child the parts of the body."
+      ],
+      "sid": "hellaswag-eval-5932",
+      "top_candidate": "Continuation: For younger children, you might use simple scenarios like a stranger offering them a ride in their car or asking for help finding a lost pet, while for older children, you could discuss more complex situations involving online"
+    },
+    {
+      "best_sem_candidate": "Next, identify the one, four, and five chords for the key you've determined, and practice playing these chords in sequence to get a feel for the progression and how they fit within the melody or harmony of the piece.",
+      "family": "hellaswag",
+      "gold": "For example, in the key of c major, you can play the c major, f major, and g major chords. [title] Play the root of each chord with your left hand.",
+      "input": "[header] How to play bassline when playing the piano [title] Find the key and accompanying chords. [step] Determine which key the piece is in, and learn the basic chords for each key signature. In a major key, the one, four, and five chords are always major, and together they make a common chord progression.",
+      "max_gold_entailment": 0.1807,
+      "max_margin": -0.0259,
+      "nli_hit_at_8": false,
+      "options": [
+        "[substeps] Alternatively, you can find chords tuner, jokey, or syncopated. This is specific to the piece as well as to the melody.",
+        "Make your way down the keyboard until you find the four chords for each key. [substeps] If your chord is in, play the note progression key, then the chords numerical row with the two ascending steps.",
+        "For example, in the key of c major, you can play the c major, f major, and g major chords. [title] Play the root of each chord with your left hand.",
+        "In a minor key, there's a four-chord pattern that you can vary. [substeps] Note that if you are playing the keyboard at all, you may notice that you shuffle each chord in the same order."
+      ],
+      "sid": "hellaswag-eval-5961",
+      "top_candidate": "Next, practice playing these chords in sequence to get a feel for the progression and how they sound together, as this will form the foundation of your bassline."
+    },
+    {
+      "best_sem_candidate": "Rinse the blade under running water to remove any salt or soap, then use a soft cloth or towel to dry it thoroughly to prevent any remaining moisture from causing further corrosion.",
+      "family": "hellaswag",
+      "gold": "Using an old toothbrush, simply scrub across the blade a few times to clean away any leftover skin and hair, before rinsing it in water again. [title] Dry your razor thoroughly after each use.",
+      "input": "[header] How to make razor blades last longer [title] Clean the razor after each use. [step] Salt from your skin will corrode your razor blade, causing it to dull faster. Don't stop at simply rinsing the blade, give it a good scrubbing.",
+      "max_gold_entailment": 0.048,
+      "max_margin": -0.0238,
+      "nli_hit_at_8": false,
+      "options": [
+        "The blade shouldn't feel gritty or like sand. Rinse the blade between frequently dirty brushes.",
+        "Using an old toothbrush, simply scrub across the blade a few times to clean away any leftover skin and hair, before rinsing it in water again. [title] Dry your razor thoroughly after each use.",
+        "You shouldn't go farther than a quarter of an inch or so, but you can go a fraction farther. [title] Moisten the blade with hydrogen peroxide.",
+        "Scrub down the blade of the razor with a hand towel as soon as you see any nicks or scratches. Rinse your razor with running water if you see anything once you've scrubbed it."
+      ],
+      "sid": "hellaswag-eval-6279",
+      "top_candidate": "After scrubbing, rinse the razor thoroughly under running water to remove all soap and salt, then dry it with a clean towel to prevent any moisture from causing further corrosion."
+    },
+    {
+      "best_sem_candidate": "If the label indicates that the garment is indeed dry clean only, it's best to take it to a professional cleaner to ensure it maintains its quality and integrity.",
+      "family": "hellaswag",
+      "gold": "These should be taken to the dry cleaner for a professional cleaning. [title] Mix soap with cold water in a basin or bucket.",
+      "input": "[header] How to wash a dry clean only garment [title] Read the garment's label. [step] If the item is made from wool, silk, or cotton, you may gently wash it by hand. [substeps] Avoid washing suede, leather, fur, feathers, and other extremely fragile fabrics by hand.",
+      "max_gold_entailment": 0.7485,
+      "max_margin": 0.402,
+      "nli_hit_at_8": true,
+      "options": [
+        "Washing silk and leather clothes through a machine or dryer will break down delicate fabrics, leaving very light fibers behind. Suede and leather clothing may also be washed with a wool net.",
+        "These materials can be dirty and could be easily damaged during the washing process. [title] Follow up with a quick wash with detergent and hot water.",
+        "These should be taken to the dry cleaner for a professional cleaning. [title] Mix soap with cold water in a basin or bucket.",
+        "You should look for vintage or newer garments made of natural fibers as opposed to synthetic materials. [title] Determine how frequently you would wash the garment or its seams."
+      ],
+      "sid": "hellaswag-eval-6289",
+      "top_candidate": "If the label indicates that the garment is dry clean only, it is best to take it to a professional dry cleaner to ensure it is cleaned safely and maintains its quality and appearance."
+    },
+    {
+      "best_sem_candidate": "Understanding these specific needs will help you make informed choices about which ingredients to include in your baby's diet and how to prepare them for optimal nutritional value.",
+      "family": "hellaswag",
+      "gold": "Without information about the ideal combination of infant nutrition, consumers may end up purchasing food that will not provide their babies with the adequate level of significant vitamins and nutrients. Examine the many resources available for new parents with regard to healthy food items that provide the nutrients that infants need to grow healthy and strong.",
+      "input": "[header] How to prepare your own baby food [title] Research baby nutrition needs. [substeps] Learn about the nutritional needs of infants before rushing out to purchase a variety of food with which to prepare baby food. Infants require a different combination of vitamins and minerals than adults do.",
+      "max_gold_entailment": 0.826,
+      "max_margin": 0.6212,
+      "nli_hit_at_8": true,
+      "options": [
+        "Without information about the ideal combination of infant nutrition, consumers may end up purchasing food that will not provide their babies with the adequate level of significant vitamins and nutrients. Examine the many resources available for new parents with regard to healthy food items that provide the nutrients that infants need to grow healthy and strong.",
+        "To cook and store baby food, consult with an expert in the baby's nutrition needs before trying to prepare it yourself. Hold up a chart indicating your baby's age, sex, and weight for reference.",
+        "Because infants are so old, they do not really understand how to process nutrition in different ways. Babies will do better with an active diet high in complex carbohydrates.",
+        "Therefore, if you are not up to date on all the research that you can about baby foods and will be preparing them your own way, then you should test the whole thing out beforehand. [title] Read book reviews of your newborn's nutritional needs before planning a trip."
+      ],
+      "sid": "hellaswag-eval-6366",
+      "top_candidate": "Continuation: For example, infants need a significant amount of iron to support their rapid growth and development, which is why iron-fortified cereals are often recommended as one of the first solid foods for babies."
+    },
+    {
+      "best_sem_candidate": "For instance, if you have a straighter body type or an apple shape, where the waist isn't as defined, you might want to consider wearing a high-waisted pant with a different waistband style to create the illusion of a slimmer silhouette.",
+      "family": "hellaswag",
+      "gold": "[substeps] You may want to avoid paperbag waist pants if you carry most of your weight in your midsection or lack a defined waist. For example, apple and rectangle body shapes may find the style less flattering.",
+      "input": "[header] How to wear paperbag waist pants [title] Check that the pants are flattering for your body type. [step] While paperbag waist pants are extremely comfortable, they aren't always the best option depending on what part of your body that you wish to emphasize or de-emphasize. In particular, they work best on shapes with a defined waist, such as an hourglass or pear.",
+      "max_gold_entailment": 0.6876,
+      "max_margin": 0.4226,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] You may want to avoid paperbag waist pants if you carry most of your weight in your midsection or lack a defined waist. For example, apple and rectangle body shapes may find the style less flattering.",
+        "[substeps] Use a sizing guide that is relevant to your body type and your interests. Pants with square waists tend to slim down the legs and highlight your body for extra appeal.",
+        "[substeps] If you want to balance out your waist shape without covering it completely, try feeling at the waist for curves. If you want a waist that looks cakey, the way to go is to try different clothing styles.",
+        "A well-fitting and comfortable waist will have a very noticeable effect on your clothes. If you're looking for a more flattering waist, go for straight leg-high pants that above-emphasize your waist."
+      ],
+      "sid": "hellaswag-eval-6598",
+      "top_candidate": "Therefore, if you have a straighter body type or a smaller waist, you might want to consider accentuating your natural waist with a belt or a fitted top to create visual interest and ensure the pants flatter your figure."
+    },
+    {
+      "best_sem_candidate": "By assigning simple tasks like picking up toys or setting the table, you can help your child develop a sense of responsibility and improve their ability to follow through with assigned duties.",
+      "family": "hellaswag",
+      "gold": "Remember, this is not to make your child feel tired or sad. It is good for your child when he or she starts learning to know that helping out is a good thing to do.",
+      "input": "[header] How to build your young child's social skills [title] Give your child some light chores to do. [step] Children can already understand some instructions, as early as when they are 2 or 3 years of age. Giving a little work to do will make him or her learn to obey and follow instructions.",
+      "max_gold_entailment": 0.5007,
+      "max_margin": 0.2056,
+      "nli_hit_at_8": false,
+      "options": [
+        "As your child goes on to learn these skills, give some solid tasks and praise them. [substeps] If your child goes to the bathroom and does not flush the toilet after she does, just praise her and tell her, \" that's a good boy right there.",
+        "[substeps] Let your child help with the cleaning, this helps really you identify which of the items can be washed and which can be cleaned yourself. Organizing the baby's diaper area helps your child keep organized in case of an accident.",
+        "Remember, this is not to make your child feel tired or sad. It is good for your child when he or she starts learning to know that helping out is a good thing to do.",
+        "It will also help your child strengthen and relax emotionally. Giving him or her some light chores can also reinforce his or her social skills."
+      ],
+      "sid": "hellaswag-eval-6641",
+      "top_candidate": "By assigning simple tasks like picking up toys or setting the table, you not only teach your child to follow directions but also help them develop a sense of responsibility and contribution to the family."
+    },
+    {
+      "best_sem_candidate": "Continuation: Carat weight refers to the diamond's weight and size, with one carat equaling 200 milligrams, so a diamond weighing 0.5 carats would be half a carat or 100 milligrams.",
+      "family": "hellaswag",
+      "gold": "[title] Determine the weight of the loose diamond. [step] A diamond is normally weighed in carats.",
+      "input": "[header] How to evaluate loose diamonds [title] Buying that perfect loose diamond is not difficult at all, especially if you know what you are looking for. [step] The best way to make a conclusion about the cost of a diamond-is to understand what makes it desirable. Four major criteria define the quality and value of the diamond-its carat weight, diamond's cut its clarity and its color.",
+      "max_gold_entailment": 0.8668,
+      "max_margin": 0.5655,
+      "nli_hit_at_8": true,
+      "options": [
+        "As a general rule, diamonds should be sold by a jeweler, who will inspect the stones closely. Children, teens, and older persons are also likely to purchase off-the-shelf, expensive, timeless pieces.",
+        "[substeps] Flex diamonds are probably the most economical way to calculate mass, while gold are a good choice. Mm diamonds cost less than mm diamonds, but you will generally save money on more precise measurements.",
+        "[title] Determine the weight of the loose diamond. [step] A diamond is normally weighed in carats.",
+        "You will find diamonds that do not reflect these criteria at all due to constant wear and tear. Because of this, diamonds that were costly during the years of cosmetic do not reflect their worth or durability."
+      ],
+      "sid": "hellaswag-eval-6805",
+      "top_candidate": "Continuation: Carat weight refers to the diamond's size and is measured in carats, with one carat equaling 200 milligrams, so a 1-carat diamond weighs 200 milligrams, and a half-carat diamond weighs 100 milligrams."
+    },
+    {
+      "best_sem_candidate": "Continuation: If your hair is fine and straight, an undercut might not be the best choice as it could make your hair look even more fragile and less voluminous.",
+      "family": "hellaswag",
+      "gold": "[substeps] If you have fine or thin hair, you may want to reconsider choosing an undercut. It can actually make your hair appear thinner and take away the body.",
+      "input": "[header] How to do undercut hair for women [title] Inspect your hair's texture. [step] Before going for an undercut, it's important to consider your hair's texture. An undercut removes some of the weight and body from your hair so it's an ideal option for thick, coarse hair that can sometimes get too puffy.",
+      "max_gold_entailment": 0.79,
+      "max_margin": 0.4421,
+      "nli_hit_at_8": true,
+      "options": [
+        "To assess whether you're happy with your hair, add a few drops of water to a blender or bread container filled with flour. [substeps] If you prefer to wear wet hair, it can help to choose a texturizing conditioner.",
+        "This can prevent the hair from fro, diminish, or break out. A rough undercut looks great when it's plucked or tweezed straight.",
+        "[substeps] If you have fine or thin hair, you may want to reconsider choosing an undercut. It can actually make your hair appear thinner and take away the body.",
+        "Before you start cutting, talk to your hair stylist or hairdresser and gauge your hair's overall softness. [substeps] Try using blow drying products in place of hair gel to ensure you're using a consistent amount of product."
+      ],
+      "sid": "hellaswag-eval-7274",
+      "top_candidate": "If your hair is fine and straight, an undercut might not be the best choice as it could make your hair appear even thinner or more lifeless."
+    },
+    {
+      "best_sem_candidate": "After gathering their insights, reflect on their feedback and consider approaching the girl with empathy and an open heart to discuss the issue.",
+      "family": "hellaswag",
+      "gold": "It's important to know why she isn't talking to you. This knowledge will help you know how to approach the situation in a positive way.",
+      "input": "[header] How to contact a girl who's mad at you [title] Ask friends and family for their honest opinion. [step] Don't use this time to gossip or spread false narratives about the situation. Only try to find the truth of what's happening and determine what the cause of the fight is.",
+      "max_gold_entailment": 0.6507,
+      "max_margin": 0.5314,
+      "nli_hit_at_8": true,
+      "options": [
+        "It's important to know why she isn't talking to you. This knowledge will help you know how to approach the situation in a positive way.",
+        "If they say' i know ,' respond differently. They may have previously said bad things to you or done something that didn't directly offend you.",
+        "This will help you avoid getting annoyed with the girl and get a better sense of how she will behave once she calms down. [substeps] Share some of the details of the fight with some friends.",
+        "This will convey to the girl that you're the one, not that some way outside her control is playing a role in the scene. Don't let this prejudice ruin your friendship with her, but also avoid bothering her about it."
+      ],
+      "sid": "hellaswag-eval-7426",
+      "top_candidate": "After gathering their insights, approach the girl in a respectful and sincere manner, expressing your willingness to listen to her side of the story and work towards resolving the issue."
+    },
+    {
+      "best_sem_candidate": "Common symptoms to look out for include a persistent cough that may produce phlegm, chest pain that worsens with deep breaths or coughing, fever and chills, and shortness of breath.",
+      "family": "hellaswag",
+      "gold": "Signs of pneumonia include : [substeps] Fever sweating and shivering discomfort in your chest when you cough or breathe, particularly breathing when breathing deeply fast, shallow breathing. This may occur only when you are physically active.",
+      "input": "[header] How to determine if you have pneumonia [title] Identify symptoms of pneumonia. [step] If you think you might have pneumonia, it is important to treat it promptly before it gets worse. The symptoms may worsen gradually over several days or suddenly be very severe from the onset.",
+      "max_gold_entailment": 0.6578,
+      "max_margin": 0.6324,
+      "nli_hit_at_8": true,
+      "options": [
+        "If you have ever had pneumonia, call your doctor to make an appointment for evaluation and exam if needed. [substeps] Warning signs of pneumonia include: tingling or tightness in your chest or abdomen, difficulty breathing, severe cramping, diarrhea, and over night sweats.",
+        "Pneumonia is very difficult to treat, but following the precautions shown in the steps above can help with the trial and error of a more accurate diagnosis. [substeps] It is a good idea to get a doctor's log detailing symptoms of pneumonia.",
+        "Signs of pneumonia include : [substeps] Fever sweating and shivering discomfort in your chest when you cough or breathe, particularly breathing when breathing deeply fast, shallow breathing. This may occur only when you are physically active.",
+        "If you have pneumonia, take your doctor's exam or even a blood test to rule out pneumonia. [substeps] Pneumonia is a mycoplasma type."
+      ],
+      "sid": "hellaswag-eval-7602",
+      "top_candidate": "One of the key symptoms to look out for is a persistent cough that may produce phlegm, which can be green, yellow, or even bloody."
+    },
+    {
+      "best_sem_candidate": "Continuation: For example, in the surname \"O'Connor,\" the prefix \"O'\" is often an abbreviation of \"\u00d3,\" which denotes descent from a male ancestor, such as a great-grandfather, and is common in Irish surnames.",
+      "family": "hellaswag",
+      "gold": "Certain prefixes come from specific places and cultures, such as gaelic, irish, and english. Your surname may have prefixes like : [substeps] \" mac \" or \" mc, \" such as \" macdonald \" or \" mccloud.",
+      "input": "[header] How to find the origin of your last name [title] Look at the prefix in your surname. [step] The prefix is the first two or three letters of your surname. The prefix was often added to notate if the head of your family was the \" son of \" or the \" daughter of \" the head of their family.",
+      "max_gold_entailment": 0.4715,
+      "max_margin": -0.16,
+      "nli_hit_at_8": false,
+      "options": [
+        "This prefix should be easily found under the name \" * \" or from your mother-just like lamilos. [title] Look at the social media profiles of other lps in your family.",
+        "It is important to find the prefix in your surname, as it may help confirm your parentage or determine the source of your name. [substeps] To look up the prefix, say \" michael drake.",
+        "Certain prefixes come from specific places and cultures, such as gaelic, irish, and english. Your surname may have prefixes like : [substeps] \" mac \" or \" mc, \" such as \" macdonald \" or \" mccloud.",
+        "Look at the second and third letters of your surname. [substeps] Look for the prefix above the suffix \" k \" on their last name (e.g."
+      ],
+      "sid": "hellaswag-eval-7777",
+      "top_candidate": "For example, if your surname is O'Connor, the prefix \"O'\" likely indicates that your ancestor was a son or daughter of a man named Con or Conor, which was a common practice in Irish naming traditions to denote lineage."
+    },
+    {
+      "best_sem_candidate": "It's important to wash your hands thoroughly before handling your false eyelashes to avoid transferring dirt, oils, or bacteria to your lashes, which could cause irritation or infections.",
+      "family": "hellaswag",
+      "gold": "[step] To start, wash your hands in clean tap water and antibacterial soap. You do not want to handle false eyelashes with dirty hands, as this can cause an eye infection.",
+      "input": "[header] How to clean false eyelashes [title] Gather your supplies. [step] Before you begin cleaning your false eyelashes, gather the supplies to do so. In order to use this method, you'll need the following : [substeps] Makeup remover, specifically designed to remove eye makeup rubbing alcohol cotton balls cotton swab/q-tip tweezers [title] Wash your hands.",
+      "max_gold_entailment": 0.8436,
+      "max_margin": 0.4239,
+      "nli_hit_at_8": true,
+      "options": [
+        "[step] To start, wash your hands in clean tap water and antibacterial soap. You do not want to handle false eyelashes with dirty hands, as this can cause an eye infection.",
+        "[step] Sanitize your hands with antibacterial soap and water. In an office setting, perhaps the simplest solution would be to scrub your eyes using a clean towel soaked in isopropyl alcohol.",
+        "[step] When all other methods fail, you need to wash your hands thoroughly. Dry off any wetness before you begin.",
+        "[step] Put on gloves to wash your hands. Wipe any makeup from your eyes with rubbing alcohol."
+      ],
+      "sid": "hellaswag-eval-7801",
+      "top_candidate": "It's important to wash your hands thoroughly before handling your false eyelashes to avoid introducing any dirt or bacteria that could irritate your eyes."
+    },
+    {
+      "best_sem_candidate": "To create your floral crown, you can gather various flowers in your wedding color scheme or choose seasonal blooms that complement your overall wedding theme, and then attach them to a flexible wire or band to fit comfortably around your he",
+      "family": "hellaswag",
+      "gold": "[substeps] Floral crowns can be made from real or artificial flowers, depending on your preferences. A floral crown can easily make use of your wedding colors.",
+      "input": "[header] How to opt for a bridal veil alternative [title] Wear a floral crown. [step] A floral crown is a crown of flowers you wear wrapped around your head. It has a lovely, bohemian vibe that can serve to replace your veil if you want something slightly less dressy but still retaining a feminine feel.",
+      "max_gold_entailment": 0.7886,
+      "max_margin": 0.6213,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] Floral crowns can be made from real or artificial flowers, depending on your preferences. A floral crown can easily make use of your wedding colors.",
+        "The crown is either made of your favourite material, a lightweight fabric or a fabric wadding if desired. [title] Present your veil loosely around your head.",
+        "It is more centrally favored with men, who wear floral crowns less often. They're a great option for formal events, vacations, and to wear in outfits.",
+        "It also complements the rose petals and ruffles of your veil. Alternatively, you could choose a crown large enough to hang over your head, but still tastefully made."
+      ],
+      "sid": "hellaswag-eval-7937",
+      "top_candidate": "To create your floral crown, you can gather a variety of flowers that complement your wedding color scheme, and use wire or floral tape to secure them together into a circular shape that fits comfortably on your head."
+    },
+    {
+      "best_sem_candidate": "After you've had some distance from your work, return to it with an open mind, ready to see it through new eyes and identify areas for improvement.",
+      "family": "hellaswag",
+      "gold": "Then, after a few days, pull it out again and read it to yourself with fresh eyes. You may be surprised at how different it reads to you after you have not been staring at it for several hours straight.",
+      "input": "[header] How to edit a short story [title] Come to the story with fresh eyes. [step] To edit the story effectively, you need to try to read it with a fresh perspective. You may need to take a break and put the story away for a few days so you can think about other things or other stories.",
+      "max_gold_entailment": 0.486,
+      "max_margin": 0.2557,
+      "nli_hit_at_8": false,
+      "options": [
+        "By using the first few weeks of writing as a time to come to the story, you can identify some important discrepancies in the quality of the characters. [substeps] Try to avoid goops or costumes, since these can cause many of the scene changes to be confusing and overwhelming.",
+        "Then, after a few days, pull it out again and read it to yourself with fresh eyes. You may be surprised at how different it reads to you after you have not been staring at it for several hours straight.",
+        "Reading different short stories may help you uncover interesting key ideas and write stories based off of them. [substeps] Before you write a short story, read it over and over again.",
+        "[substeps] Even if the original story was famously very bad, you can still read it a few times and figure out if something is off. Make sure you are really committed to revising the book before you take a break."
+      ],
+      "sid": "hellaswag-eval-7955",
+      "top_candidate": "Once you've had some distance from your work, revisit the story with a clear mind, ready to approach it as if you were the first reader."
+    },
+    {
+      "best_sem_candidate": "This exercise can help you gain a different perspective on your situation and provide insight into how a supportive figure might encourage you, which can be particularly enlightening during an existential crisis.",
+      "family": "hellaswag",
+      "gold": "This is a great way to give yourself advice, but in a more detached sense. [substeps] For example, you might express your concerns to imaginary oprah winfrey and guess what she'd tell you to do.",
+      "input": "[header] How to deal with an existential crisis [title] Identify your crisis triggers by examining your recent actions and thoughts. [step] Think about someone who you admire, even if you've never met them. Then, envision telling them how you are feeling and what they'd say in response.",
+      "max_gold_entailment": 0.5348,
+      "max_margin": 0.265,
+      "nli_hit_at_8": false,
+      "options": [
+        "Think about how you have reacted to these scenarios. [substeps] For example, if someone you admire tells you, \" i really like him, but his act of kindness is not appropriate for everyday interaction.",
+        "This will help you to feel more in control. Reading your thoughts aloud can also help to sort them and reframe them to introduce things about you and the past.",
+        "Worry a lot over how you felt, what your response would be, and so forth. [substeps] During this time, find some concrete solutions and ways you can relax and cope.",
+        "This is a great way to give yourself advice, but in a more detached sense. [substeps] For example, you might express your concerns to imaginary oprah winfrey and guess what she'd tell you to do."
+      ],
+      "sid": "hellaswag-eval-8025",
+      "top_candidate": "This exercise can help you gain perspective and identify constructive ways to address your feelings, as the advice given would likely come from a place of wisdom and understanding."
+    },
+    {
+      "best_sem_candidate": "When reaching out, be clear about what you need, whether it's someone to talk to when you're feeling manic or just a listening ear during a depressive episode, and how they can best support you.",
+      "family": "hellaswag",
+      "gold": "When you struggle with a mental illness, you need a strong support system, and if you can, start at home and with those close to you. [substeps] Let your family know your struggles and how they can help.",
+      "input": "[header] How to find a social support system when you're bipolar [title] Reach out to family and friends, if you feel you can. [step] If you have family and friends who care about you and want to help support you, give them the chance to help you. Reaching out to them for support is a sign of strength.",
+      "max_gold_entailment": 0.9217,
+      "max_margin": 0.8221,
+      "nli_hit_at_8": true,
+      "options": [
+        "You should only contact them when you're feeling depressed, need medical attention, have concerns about your well-being, or have thoughts of hurting yourself or your loved ones. [substeps] You can call your loved ones' friends.",
+        "[substeps] If you're going through a difficult time, or you know that you have a support system that could help you with any issue, reach out to them or talk to a counselor or other mental health professional. [title] Don't become dependent on others.",
+        "When you struggle with a mental illness, you need a strong support system, and if you can, start at home and with those close to you. [substeps] Let your family know your struggles and how they can help.",
+        "[substeps] Say, \" i just want to let you know i'm struggling with this. All of my friends and family are supportive, and they are always in my corner."
+      ],
+      "sid": "hellaswag-eval-8055",
+      "top_candidate": "Continuation: Consider having an open and honest conversation with them about your bipolar disorder, explaining how their support can specifically help you manage your symptoms and improve your overall well-being."
+    },
+    {
+      "best_sem_candidate": "To identify your motherboard's socket type, consult the manufacturer's documentation or specifications, which can typically be found in the user manual or online support pages for your specific motherboard model.",
+      "family": "hellaswag",
+      "gold": "Your motherboard's documentation will provide you the necessary socket information. [substeps] You cannot install an intel cpu in an amd motherboard, or vice versa.",
+      "input": "[header] How to install a new processor [title] Find your motherboard's documentation. [step] The number one factor that determines what processor you can install is the socket type of your motherboard. Amd and intel use different sockets, and both manufacturers use multiple socket types depending on the processor.",
+      "max_gold_entailment": 0.9094,
+      "max_margin": 0.2779,
+      "nli_hit_at_8": true,
+      "options": [
+        "Make sure your motherboard has socket type included before you start installing your new processor. [title] Visit the amd site at https: // www.amd/download-files-for-new-computer-site.",
+        "You should use either socket type or socket size indicated in the information on the packaging. [title] Go online to extract your motherboard's documentation.",
+        "The process is much simpler with amd. [substeps] The socket type will determine what processor to install.",
+        "Your motherboard's documentation will provide you the necessary socket information. [substeps] You cannot install an intel cpu in an amd motherboard, or vice versa."
+      ],
+      "sid": "hellaswag-eval-8111",
+      "top_candidate": "To proceed, consult your motherboard's user manual or specifications to identify the exact socket type, such as AM4 for AMD or LGA 1700 for Intel, as this will guide you in selecting the compatible processor."
+    },
+    {
+      "best_sem_candidate": "Additionally, pay attention to your speech rate and pause occasionally to give others time to process what you are saying, which can enhance comprehension and make your communication more effective.",
+      "family": "hellaswag",
+      "gold": "Things that can help include slowing down, lowering the tone of your voice, listening to and borrowing from actors whose accent or tone you like, etc. [substeps] Avoid using a monotone (no variances in your speech).",
+      "input": "[header] How to speak nicely [title] Pronounce your words clearly. [step] People range in their ability to hear and understand language, and you have a greater chance of being heard and understood when you speak clearly. Practice with a recorder or ask a friend to help you learn to pronounce your words with more clarity.",
+      "max_gold_entailment": 0.7527,
+      "max_margin": 0.7007,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] Stay in tune with your body language by remembering that your brows are raised at any emphasis. You should also keep your mouth shut so that you appear poised.",
+        "[title] Be more inquisitive by asking deeper questions. [step] If you're questioning your own words or even the people around you, take the time to learn how to ask them.",
+        "[substeps] You may work with your therapist or tutor for help if you're having trouble with pronunciation of words that have to be pronounced in the center of the mouth. Other examples of sounds that would be heard with proper grammar include \" oh \" and \" uh.",
+        "Things that can help include slowing down, lowering the tone of your voice, listening to and borrowing from actors whose accent or tone you like, etc. [substeps] Avoid using a monotone (no variances in your speech)."
+      ],
+      "sid": "hellaswag-eval-8153",
+      "top_candidate": "Additionally, pay attention to your speech rate, slowing down slightly to ensure that each word is properly enunciated without rushing through your sentences."
+    },
+    {
+      "best_sem_candidate": "Continuation: Instead of internalizing their negativity, focus on understanding that their words are a reflection of their own challenges or emotional state, and not a comment on your worth or actions.",
+      "family": "hellaswag",
+      "gold": "It is difficult to face an onslaught of negativity, and especially so when you are the target of it. But keep in mind that the complaints are likely just a way for the individual to vent.",
+      "input": "[header] How to be positive when surrounded by negativity [title] Avoid taking things personally. [step] People who speak negatively oftentimes have a bad habit of doing so. It may be aimed directly at you, but more likely it is merely about the myriad of other factors which are going on in that person's life.",
+      "max_gold_entailment": 0.8528,
+      "max_margin": 0.3527,
+      "nli_hit_at_8": true,
+      "options": [
+        "It is difficult to face an onslaught of negativity, and especially so when you are the target of it. But keep in mind that the complaints are likely just a way for the individual to vent.",
+        "[substeps] You may also be coming across as bad if you shift the focus across from yourself. This may include making remarks about others having things others don't like, sharing opinions that belong to another person, or expressing opinions that you disagree with.",
+        "Reacting negatively towards the person you care about has little to do with you representing themselves to this person, or acquiring their respect. [substeps] If you, for example, remember when your mom always told you that you didn't look smart to begin with, consider confronting her on the issue again.",
+        "Listen to your gut and often call on help to truly step outside of your comfort zone. [substeps] Your own emotional investment is not a factor in your life and should be taken seriously as it would be impossible to make someone change."
+      ],
+      "sid": "hellaswag-eval-8155",
+      "top_candidate": "Continuation: Recognize that their negativity is not a reflection of your worth or the situation, and try to understand any underlying issues they might be dealing with that could be contributing to their negative outlook."
+    },
+    {
+      "best_sem_candidate": "Next, consider supporting the team by attending games at Kauffman Stadium or watching them on television to show your unwavering dedication to the Royals.",
+      "family": "hellaswag",
+      "gold": "You don't have to buy expensive clothing. Even something such as a royals t-shirt will do.",
+      "input": "[header] How to be a kansas city royals fan [title] Get yourself a royals jersey. [step] A baseball cap is also a must. Always wear your royals outfit to home and road games.",
+      "max_gold_entailment": 0.0025,
+      "max_margin": -0.0084,
+      "nli_hit_at_8": false,
+      "options": [
+        "[substeps] Keep the cap hooked with a fashionable ribbon around the back of the cap. This adds extra class and is now known as a preparedness cap or sports cap.",
+        "You don't want to miss an inning in front of the whole football team. Make sure your jersey is well-tied or longer than you like.",
+        "At least you can get some access to a jersey that makes you feel comfortable. [title] Donate! [step] Most royals fans bring donated articles of clothing, food, and merchandise.",
+        "You don't have to buy expensive clothing. Even something such as a royals t-shirt will do."
+      ],
+      "sid": "hellaswag-eval-8254",
+      "top_candidate": "Next, make sure to follow the team on social media to stay updated on game schedules, scores, and team news."
+    },
+    {
+      "best_sem_candidate": "These towels also help to minimize friction and reduce the risk of frizz, making them an excellent choice for drying your hair without causing damage.",
+      "family": "hellaswag",
+      "gold": "They are less likely to snag, rip, or tear your hair than regular towels. Microfiber towels can also help reduce frizz.",
+      "input": "[header] How to dry your hair [title] Pat your hair dry with a towel. [step] If you can, try to use a microfiber towel. Microfiber towels are soft and gentle on all hair types.",
+      "max_gold_entailment": 0.9087,
+      "max_margin": 0.6667,
+      "nli_hit_at_8": true,
+      "options": [
+        "Avoid using dull towels, since they make hair really dry quickly. [substeps] If you're in a hurry, dampen a microfiber towel with some water and wring it out.",
+        "You don't need to rub the towel over your hair, just pat it dry. [title] Choose a hair shade that reflects well.",
+        "They are less likely to snag, rip, or tear your hair than regular towels. Microfiber towels can also help reduce frizz.",
+        "Make sure to pat the towel dry gently and without abrading your hair. After drying, use the apple cider vinegar spray to gently splash your hair with cool water."
+      ],
+      "sid": "hellaswag-eval-8287",
+      "top_candidate": "These towels also help to absorb moisture more effectively and can reduce the friction that can cause damage to your hair, making them an excellent choice for drying your hair gently and efficiently."
+    },
+    {
+      "best_sem_candidate": "Next, evaluate whether your existing plan meets your specific needs or if you need additional coverage through a hospitalization insurance policy.",
+      "family": "hellaswag",
+      "gold": "[title] Review plans available from your own health insurer and other insurance companies. [step] You may be able to add additional hospitalization insurance to your current health plan, if you have one.",
+      "input": "[header] How to obtain hospitalization insurance [title] Take a look at your current health insurance. [step] Pay attention to what costs are covered if you need surgery or a lengthy hospital stay. This will prepare you for the type of hospitalization insurance you need.",
+      "max_gold_entailment": 0.7799,
+      "max_margin": 0.583,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] Generally, these are insurance costs which will be covered by your insurance plan as you recover from carpal tunnel syndrome. With carpal tunnel syndrome, benefits from hospital stay are minimal and medical care is minimal.",
+        "[title] Review plans available from your own health insurer and other insurance companies. [step] You may be able to add additional hospitalization insurance to your current health plan, if you have one.",
+        "[title] Ask about the exact coverage you would like to have. [step] The health insurance information sheets section of your yellow pages will give you a breakdown of how much coverage you can require over a specific geographical area.",
+        "[substeps] Illness, physical and emotional health is usually covered in these hospitals, but for health premiums you will need to consider additional health treatment programs. Also look at the cost statement or surcharge you receive as well as your payment history."
+      ],
+      "sid": "hellaswag-eval-8308",
+      "top_candidate": "Next, review the specific details of your current plan, such as the deductible, copayments, and out-of-pocket maximums, to understand any potential gaps in coverage that hospitalization insurance could fill."
+    },
+    {
+      "best_sem_candidate": "Anxiety disorders, on the other hand, typically involve persistent and excessive worry that occurs frequently or even persists most of the time, not just in specific situations or before events.",
+      "family": "hellaswag",
+      "gold": "However, if you have an anxiety disorder, then you may be anxious for days or weeks leading up to an event. The time you spend feeling anxious may be much greater than the situation warrants.",
+      "input": "[header] How to spot the difference between normal anxiety and anxiety disorder [title] Identify the timing of the anxiety. [step] Normal levels of anxiety may occur right before or during an event. You may feel stressed out or anxious because of the situation, and this is often normal.",
+      "max_gold_entailment": 0.9327,
+      "max_margin": 0.6609,
+      "nli_hit_at_8": true,
+      "options": [
+        "However, if you have an anxiety disorder, then you may be anxious for days or weeks leading up to an event. The time you spend feeling anxious may be much greater than the situation warrants.",
+        "If it's something relatively minor, sometimes normal anxiety might occur spontaneously. Other times, it may happen immediately after an event, and often more frequently throughout the course of a day or holiday.",
+        "However, anxiety can occur near major events, as well. If someone has both of these symptoms, that person may be under stress.",
+        "However, anxiety may also occur while going on a date, seeing a friend, or going to a social event. [substeps] To recognize the timing of your anxiety disorder, take notes of when you felt anxious the prior to your date."
+      ],
+      "sid": "hellaswag-eval-8327",
+      "top_candidate": "Anxiety related to specific events or situations, such as public speaking or job interviews, is typically temporary and subsides once the event is over or the situation has passed."
+    },
+    {
+      "best_sem_candidate": "After wetting your armpits, gently pat them dry with a towel to remove excess water, leaving your skin slightly damp.",
+      "family": "hellaswag",
+      "gold": "[substeps] If you tend to get ingrown hairs, exfoliate your skin with a body scrub, too. If you have very sensitive skin, do the process at night to give your skin chance to rest overnight.",
+      "input": "[header] How to remove armpit hair [title] Wet your armpits with warm water. [step] The process of shaving will go more smoothly if your skin is soft, supple and warm. Either shave in the shower or get your armpits wet with warm water before you begin.",
+      "max_gold_entailment": 0.0157,
+      "max_margin": -0.0106,
+      "nli_hit_at_8": false,
+      "options": [
+        "[substeps] If you tend to get ingrown hairs, exfoliate your skin with a body scrub, too. If you have very sensitive skin, do the process at night to give your skin chance to rest overnight.",
+        "This will prevent your armpit hair from drying out overnight. [substeps] You can also blow dry your armpit hair, but do not dry it out as this will only dry out the skin.",
+        "[title] Take out a long-handled shaving sponge or a stocking. [step] Using the sponge or stocking will ensure that any excess lather remains to be removed in no time.",
+        "Soaking in warm water for about 15 minutes will give the shaving gel time to settle in and soak into the follicles. If you need to shave early in the morning, this step is purely optional."
+      ],
+      "sid": "hellaswag-eval-8339",
+      "top_candidate": "Next, apply a generous amount of shaving cream or gel to your armpits to further soften the hair and provide a smooth surface for shaving."
+    },
+    {
+      "best_sem_candidate": "After you've searched and found that there are no monsters, you can explain to your child that monsters are just imaginary creatures and that there's nothing to be afraid of in their room.",
+      "family": "hellaswag",
+      "gold": "[substeps] You don't want to just say, \" there's nothing there; go to sleep, \" nor do you want to encourage the fear by pretending the monsters are there and you can remove them. The best way to tackle the fear is to actually show your child that the monsters aren't real and they have nothing to fear.",
+      "input": "[header] How to stop kids from being afraid of monsters [title] Search for monsters. [step] Ask your child where she thinks the monsters are-under the bed, in the closet, and so on. Then look for the monsters together, and show your child they don't exist.",
+      "max_gold_entailment": 0.7551,
+      "max_margin": 0.7284,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] You don't want to just say, \" there's nothing there; go to sleep, \" nor do you want to encourage the fear by pretending the monsters are there and you can remove them. The best way to tackle the fear is to actually show your child that the monsters aren't real and they have nothing to fear.",
+        "Obviously it's easier said than done, but you are bound to be surprised at how many creatures there are. [title] Make room for horror that your child hasn't ever seen.",
+        "If some kids are scared of monsters, look for them too, to have fun with them. [substeps] You can draw pictures of the monsters for your child to draw as she watches it all.",
+        "[substeps] Give your child suggestions so they think about what to look for. Something from your own childhood can help teach your child exactly where monsters are."
+      ],
+      "sid": "hellaswag-eval-8348",
+      "top_candidate": "After finding and dispelling any perceived monsters, reassure your child that the room is safe and explain that monsters are not real, helping them understand that their imagination can sometimes play tricks on them."
+    },
+    {
+      "best_sem_candidate": "Continuation: They might be overly mistrustful and constantly question the motives of others, even in casual or friendly situations, always looking for hidden agendas or ulterior motives.",
+      "family": "hellaswag",
+      "gold": "[title] Notice if there is a preoccupation with unjustified doubts about the loyalty of friends and other associates. [step] These types will see hidden agendas to every action performed by others, even though this may not be the case.",
+      "input": "[header] How to recognize someone with paranoid personality disorder [title] Look out for four or more of the following character traits in people who are diagnosed with paranoid personality disorder. [title] Pay attention to the suspicious nature of the person concerned. [step] Do they suspect, without sufficient basis, that others are exploiting, harming or deceiving them in some way or another.",
+      "max_gold_entailment": 0.9173,
+      "max_margin": 0.8738,
+      "nli_hit_at_8": true,
+      "options": [
+        "[title] Notice if there is a preoccupation with unjustified doubts about the loyalty of friends and other associates. [step] These types will see hidden agendas to every action performed by others, even though this may not be the case.",
+        "[title] Pay attention to people who accuse them of these things. [step] They may never let you know what is going on.",
+        "It may even be caused by the feeling of being undervalued, contacted, manipulated, or ignored in a company or role they may invest in. The more suspicious and paranoid the person becomes, the stronger the problem is.",
+        "[title] Look for techniques that might help you identify a paranoid person. [step] There is a vast range of techniques for identifying someone with paranoid personality disorder."
+      ],
+      "sid": "hellaswag-eval-8411",
+      "top_candidate": "Continuation: They may also frequently question the loyalty or trustworthiness of friends, associates, and even family members, often interpreting innocent actions as signs of betrayal or hidden motives."
+    },
+    {
+      "best_sem_candidate": "Continuation: By actively listening, you not only strengthen your bond with them but also help fill the gap in their lives, providing them with the attention and support they might be missing from their parents.",
+      "family": "hellaswag",
+      "gold": "In this way, you are almost acting as a supplemental parent by offering your niece or nephew your attention when they need it. [substeps] Practice active listening with your nieces and nephews.",
+      "input": "[header] How to be a great auntie [title] Listen to them. [step] Sometimes parents are too busy to listen to their children, especially if they have multiple children and busy careers. In situations such as these, as an auntie you can give more time to all the stories and news that your nieces and nephews want to share.",
+      "max_gold_entailment": 0.8918,
+      "max_margin": 0.6927,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] If a cousin complains that his niece is more experienced than his niece, you may want to write down a list of things you think will make them feel great. For example, maybe your nieces all saw the lion lion or you three saw a bottle moon.",
+        "The longer you teach them how to be a good niece, the more rewarding they will feel when you are on their minds. [substeps] Behave maturely and patiently so that you get each niece and nephew the exact same amount of time to listen to them.",
+        "So if your nieces and nephews spend the bulk of their time alone, then you might be welcome to stay and listen. [substeps] Let your niece or nephew know that you're there for them to call it a day.",
+        "In this way, you are almost acting as a supplemental parent by offering your niece or nephew your attention when they need it. [substeps] Practice active listening with your nieces and nephews."
+      ],
+      "sid": "hellaswag-eval-8698",
+      "top_candidate": "Continuation: By providing a dedicated listening ear, you not only strengthen your bond with them but also help fill the gap in their lives, making them feel valued and understood."
+    },
+    {
+      "best_sem_candidate": "Continuation: For example, in the \"House/apartment\" folder, include lease agreements, rent receipts, mortgage statements, and property insurance policies, ensuring all documents are organized and easily accessible for review or updates.",
+      "family": "hellaswag",
+      "gold": "[step] For example, under \" house/apartment \" you would keep mortgage or lease/rent documents. Under \" utilities \" you'd file gas/electricity, water, sewage, tv/internet, and phone bills.",
+      "input": "[header] How to be financially disciplined [title] Organize all your financial documents. [step] Create a file folder or a cabinet or box with sections for all your expenses, insurance, assets, income and liabilities. You could label the folders this way : [substeps] House/apartment income insurance medical vehicle utilities taxes [title] In each folder put everything associated with the category.",
+      "max_gold_entailment": 0.8837,
+      "max_margin": 0.3811,
+      "nli_hit_at_8": true,
+      "options": [
+        "[step] List all your use, co-pay, net income and any monthly expenses. [title] Click the \" get started \" button.",
+        "[step] Make sure they are easy to access, accessible and organized. [substeps] For example, are bills and health plans on your bed when you get up in the morning? Any essential information you will want to put together, such as dates from the last month.",
+        "[step] If the category interests, it might be in the category folder. If it is not, it might be relating to the category.",
+        "[step] For example, under \" house/apartment \" you would keep mortgage or lease/rent documents. Under \" utilities \" you'd file gas/electricity, water, sewage, tv/internet, and phone bills."
+      ],
+      "sid": "hellaswag-eval-8712",
+      "top_candidate": "Continuation: For example, in the \"House/apartment\" folder, include lease agreements, utility bills, and any maintenance receipts, while the \"Income\" folder should contain pay stubs, W-2 forms, and any other documents related to your earnin"
+    },
+    {
+      "best_sem_candidate": "Therefore, start by assessing your current makeup collection to identify what works for you and what you genuinely need to replace or add.",
+      "family": "hellaswag",
+      "gold": "Likewise, if you already own four bright red lipsticks, one more isn't going to make a difference. [substeps] Before heading to the store, make a list of products you need or would actually use.",
+      "input": "[header] How to shop for makeup [title] Take stock of what you own and use. [step] Buying makeup is a waste of time if you're not going to use it. If you're the kind of person who only wears a little mascara, buying a large quantity of skin products isn't going to help you.",
+      "max_gold_entailment": 0.8307,
+      "max_margin": 0.4035,
+      "nli_hit_at_8": true,
+      "options": [
+        "Likewise, if you already own four bright red lipsticks, one more isn't going to make a difference. [substeps] Before heading to the store, make a list of products you need or would actually use.",
+        "If you bring you makeup without having any idea what's in it, you'll waste time. [substeps] Buy your product in one of three categories-lite, liquid and gel.",
+        "Here are a few things you'll need : [substeps] Wide-mouth bags large batches of makeup will save you spending more time in the bathroom cleanser and moisturizer. Lip gloss and lanolin can add an extra layer of color to your skin.",
+        "Try ordering cosmetics with several different colors, for example. If you just need foundation, consider getting one in a shade similar to what you usual spend money on."
+      ],
+      "sid": "hellaswag-eval-8787",
+      "top_candidate": "Instead, take an inventory of your current makeup collection to see what you already have and what you might need to\u8865\u9f50\u53e5\u5b50\uff0c\u53ef\u4ee5\u662f\uff1a"
+    },
+    {
+      "best_sem_candidate": "If the corset did not come pre-laced or if you need to adjust the lacing, proceed to the next step by determining the correct tightness for your desired fit.",
+      "family": "hellaswag",
+      "gold": "It should look similar to how a shoe is laced (with x's), but with the strings meeting in the center of the back instead of at either end. [substeps] If your corset came pre-laced, make sure the laces meet in the middle.",
+      "input": "[header] How to put on a corset [title] Check to see if the corset came pre-laced. [step] When you bought your corset, it may have come laced up for you. If this is the case, don't worry about lacing the corset unless the corset is laced incorrectly.",
+      "max_gold_entailment": 0.814,
+      "max_margin": 0.6783,
+      "nli_hit_at_8": true,
+      "options": [
+        "It should look similar to how a shoe is laced (with x's), but with the strings meeting in the center of the back instead of at either end. [substeps] If your corset came pre-laced, make sure the laces meet in the middle.",
+        "[substeps] If the corset came pre-laced for you, it will probably have already been laced. If it hasn't, you can make adjustments as needed, including loosening and unlacing the corset.",
+        "Run your hand or a tool over the corset to feel for the zipper. [substeps] If your corset was lightly embellished or otherwise made up, it may still be a good fit.",
+        "Now, some corset brands will preprepare a corset to show off your waist. Some high-quality corset trainers will preform a corset just for you, but others will preform an corset for all genders."
+      ],
+      "sid": "hellaswag-eval-8832",
+      "top_candidate": "If the corset did not come pre-laced or if you need to relace it, start by laying the corset flat on a clean surface and ensure all the bones and laces are in good condition before beginning the lacing process."
+    },
+    {
+      "best_sem_candidate": "Instead, focus on sharing your excitement in moderation and make time for your friends and family to share their own wedding plans and experiences, fostering a more supportive and joyful atmosphere for everyone involved.",
+      "family": "hellaswag",
+      "gold": "[substeps] Ask friends and family about what is going on in their lives. Step away from the wedding by getting involved or at least asking about what friends and family members are doing.",
+      "input": "[header] How to be a laid back bride [title] Remember that your wedding is not the only event in the world. [step] Talking about your big day excessively will lead to anxiety and most likely annoy everyone around you. If you can limit how much you gush and obsess you and your friends and family will be much happier.",
+      "max_gold_entailment": 0.8811,
+      "max_margin": 0.63,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] Ask friends and family about what is going on in their lives. Step away from the wedding by getting involved or at least asking about what friends and family members are doing.",
+        "If you have friends from all over the world, you can name a couple of your most loyal friends. Make sure these people can experience the exciting wedding before you! [title] Mingle with important people.",
+        "Even if you come home at the end of the night feeling like you are the center of attention, your wedding day is going to be extremely different. [substeps] You can do this by focusing on the beauty in your wedding.",
+        "[substeps] Take time to do the things that you want to do, just as you always wanted to do. Wearing colorful dresses, shining your shoes, and bringing your cute little girl back to school will increase your excitement about the event."
+      ],
+      "sid": "hellaswag-eval-8935",
+      "top_candidate": "Instead, share your excitement in small doses and focus on enjoying the preparation process, which can be just as rewarding as the big day itself."
+    },
+    {
+      "best_sem_candidate": "Wearing shoes that fit properly can significantly reduce moisture buildup and prevent odor-causing bacteria from thriving.",
+      "family": "hellaswag",
+      "gold": "[title] Wear shoes that have breathable fabrics. [step] It's not a horribly revolutionary idea, but wearing shoes with more breathable fabrics will cut down on foot-sweat and odor.",
+      "input": "[header] How to keep your shoes from stinking [title] Wear shoes that fit you. [step] When your shoes don't fit you, your feet could sweat more than usual (aside from being incredibly uncomfortable). Get fitted before buying shoes and don't be afraid to see a podiatrist if your feet begin to hurt you.",
+      "max_gold_entailment": 0.9074,
+      "max_margin": 0.6277,
+      "nli_hit_at_8": true,
+      "options": [
+        "[title] Avoid wearing them for two to four months, if possible. [step] The more you wear them, the better your chances are at preventing toe blisters.",
+        "[title] Go to an emergency walk every day. [step] Going too far can leave you with the urge to hate your feet.",
+        "[title] Wear shoes that have breathable fabrics. [step] It's not a horribly revolutionary idea, but wearing shoes with more breathable fabrics will cut down on foot-sweat and odor.",
+        "Podiatrists will help you to avoid getting blisters and are free to use shoes if your feet begin to bother you. [title] Apply an antibiotic to your feet once a day to help with inflammation and pain."
+      ],
+      "sid": "hellaswag-eval-8993",
+      "top_candidate": "Wearing properly fitting shoes is the first step in preventing foot odor, as it reduces the likelihood of excessive sweating and creates a healthier environment for your feet."
+    },
+    {
+      "best_sem_candidate": "Continuation: Maintain regular check-ins through phone calls, video chats, or text messages to ensure she feels connected and supported, even when you can't be physically present.",
+      "family": "hellaswag",
+      "gold": "[title] Consider the ways in which you might be able to help her tangibly. [step] Think about the sorts of things that might help her through this hard time.",
+      "input": "[header] How to help your daughter survive divorce [title] Let her know that you are there for her. [step] Make it clear that no matter what the time of day or night, she has a place to come to if she needs respite, or an ear to talk to if she is in need. When you live far away from her, the phone connection is even more crucial.",
+      "max_gold_entailment": 0.836,
+      "max_margin": 0.511,
+      "nli_hit_at_8": true,
+      "options": [
+        "Listen for things that your daughter is grateful for and offer to call her every time. [substeps] Ask how she connects with friends and family, like when she needs to see a doctor or is caught up in school.",
+        "[title] Consider the ways in which you might be able to help her tangibly. [step] Think about the sorts of things that might help her through this hard time.",
+        "Making it a point to get in touch without calling is essential for a successful mother. How are you helping her cope with the divorce? [substeps] Give hugs when she gets home from the hospital.",
+        "[substeps] Say something like, \" let's try to talk more frequently when i am away. We have different lives now, so try to give her some little space."
+      ],
+      "sid": "hellaswag-eval-9096",
+      "top_candidate": "Continuation: Maintain regular check-ins through phone calls, video chats, or text messages to ensure she feels connected and supported, even when you can't be physically present."
+    },
+    {
+      "best_sem_candidate": "It's important to ensure that both you and your partner are ready to take on the responsibilities that come with introducing a child to a new relationship, including providing stability and consistency in the child's life.",
+      "family": "hellaswag",
+      "gold": "Children are susceptible to forming bonds with people quickly and if the relationship is unstable and your partner leaves, your child will also suffer the loss. Be sure of your relationship before making any decisions.",
+      "input": "[header] How to introduce a child to a new boyfriend [title] This first step is one that should be considered in all new relationships where a child is concerned. [step] Make sure that you and your partner have a stable and happy relationship with potential for a future before making any introductions. Chopping and changing partners and introducing your child to every man you meet can be emotionally damaging and confusing to the child.",
+      "max_gold_entailment": 0.9087,
+      "max_margin": 0.3583,
+      "nli_hit_at_8": true,
+      "options": [
+        "Be honest and open as you present your child with the attentive eye of a man with whom you already have a relationship. [title] Determine whether you feel comfortable with a new woman to begin with.",
+        "[title] When setting up a new partner, teach your child that this person should be trusted and that it is \" for the good of both parties. [step] \" [title] If your partner has agreed, give this to your child.",
+        "Children are susceptible to forming bonds with people quickly and if the relationship is unstable and your partner leaves, your child will also suffer the loss. Be sure of your relationship before making any decisions.",
+        "Use skill sets you or your partner have learned through doing these things. [substeps] Avoid demeaning or protecting your child at all costs."
+      ],
+      "sid": "hellaswag-eval-9219",
+      "top_candidate": "It's important to introduce your partner to your child in a gradual and controlled manner, allowing the child time to get to know and feel comfortable with the new person in a safe environment."
+    },
+    {
+      "best_sem_candidate": "Additionally, keeping unhealthy snacks out of sight can help reduce their temptation and encourage your children to reach for healthier options instead.",
+      "family": "hellaswag",
+      "gold": "[title] Set a good example for your kids. [step] Avoid eating junk food in front of them; this will make them eat it too.",
+      "input": "[header] How to keep your kids from eating too much junk food [title] Provide healthy foods for your children to snack on. [step] Healthy snacks include baby carrots with ranch, pieces of cheese and fruit. Having healthy snacks for your children satisfies their hunger without them eating unhealthily.",
+      "max_gold_entailment": 0.1738,
+      "max_margin": 0.1623,
+      "nli_hit_at_8": false,
+      "options": [
+        "It also deprives them of processed, sugary treats. [substeps] Make your own peanut butter and chips for your kids to snack on.",
+        "Make a meal plan or schedule in time for your child each day. [substeps] Have portions of an egg carton in the fridge for your kids to snack on throughout the day.",
+        "[title] Set a good example for your kids. [step] Avoid eating junk food in front of them; this will make them eat it too.",
+        "[substeps] Consider helping your children manage their portion size by giving them a plate of dry cereal with high fiber content at the table. It's also a good idea to offer your children small servings of fruits and vegetables throughout the day, keeping your own portions small."
+      ],
+      "sid": "hellaswag-eval-9225",
+      "top_candidate": "Additionally, keep these healthy snacks easily accessible in the kitchen or pantry so that they become the go-to option when your children are hungry between meals."
+    },
+    {
+      "best_sem_candidate": "When selecting a reputable seller or shelter, look for reviews or recommendations from other bird owners to ensure you are getting a healthy and well-cared-for budgie.",
+      "family": "hellaswag",
+      "gold": "Wherever you get your budgie from, make sure the seller has healthy and humanely treated birds. [substeps] Look at online reviews for the sellers you find.",
+      "input": "[header] How to choose a good budgie [title] Locate budgies for sale from a reputable seller. [step] You can find budgies for sale online, in want-ads, or in pet stores. You can also get one from your local animal shelter.",
+      "max_gold_entailment": 0.8859,
+      "max_margin": 0.8671,
+      "nli_hit_at_8": true,
+      "options": [
+        "Most animal shelters sell budgies for a flat fee, so this will limit your bank expenses. [substeps] You might also be able to compare prices to get a good deal.",
+        "You'll need to get a price point that is reasonable. Here's a guide to locate an experienced seller : [substeps] Generally , 20-50% off the appraised price is reasonable.",
+        "Wherever you get your budgie from, make sure the seller has healthy and humanely treated birds. [substeps] Look at online reviews for the sellers you find.",
+        "Basically, you need to find a good seller who has had previous owners. [substeps] Check to see if the parent owned the budgie."
+      ],
+      "sid": "hellaswag-eval-9381",
+      "top_candidate": "When choosing a reputable seller or shelter, look for reviews or recommendations from other bird enthusiasts or pet owners to ensure you are getting a healthy and well-cared-for budgie."
+    },
+    {
+      "best_sem_candidate": "Next, position your feet shoulder-width apart for balance, and ensure your stance is such that your dominant hand is over the handle, ready to deliver a powerful, controlled swing.",
+      "family": "hellaswag",
+      "gold": "A glancing blow could strike your leg, or send the wood flying off like a dangerous projectile. Set yourself up for success by placing the wood securely.",
+      "input": "[header] How to split hardwood firewood [title] Place your first log on the chopping block. [step] Make sure it is stable, and near the center of the block, if possible. [substeps] Swinging a heavy maul at an unsteady block is extremely dangerous.",
+      "max_gold_entailment": 0.7394,
+      "max_margin": 0.7187,
+      "nli_hit_at_8": true,
+      "options": [
+        "A glancing blow could strike your leg, or send the wood flying off like a dangerous projectile. Set yourself up for success by placing the wood securely.",
+        "[title] Prepare a heavy pit if your log are new. [step] On very large logs, shells or smaller logs may become countertop stones, which can break as you throw a log.",
+        "If you make it too rough or horizontal, you could break the stem. [title] Make sure that your axe is equipped with at least a six-foot-long pickaxe or shortstaff.",
+        "Too long of a block can cause slopes, like a log downhill, to fall and, more importantly, likely get damaged by the vibrations produced by the wood. Try to get a person there to reduce its temperature."
+      ],
+      "sid": "hellaswag-eval-9552",
+      "top_candidate": "Next, position your feet shoulder-width apart for balance, and stand slightly to the side of the maul's swing path to maintain control and safety."
+    },
+    {
+      "best_sem_candidate": "Continuation: For example, as labor progresses, you may notice that your contractions start at about 20 minutes apart and last for 30-40 seconds, gradually shortening the interval to 15 minutes and increasing in duration to 45-60 seconds.",
+      "family": "hellaswag",
+      "gold": "[substeps] You will be able to expect when the contractions will happen. There will not be gaps of time where the contractions stop, such as an hour long break.",
+      "input": "[header] How to recognize contractions [title] Notice if contractions are regular. [step] Real labor contractions will quickly develop a pattern of duration and frequency. While the length of time that you experience the contractions and the time between them will vary, the changes will be progressive and steady.",
+      "max_gold_entailment": 0.684,
+      "max_margin": 0.6258,
+      "nli_hit_at_8": true,
+      "options": [
+        "[substeps] You will be able to expect when the contractions will happen. There will not be gaps of time where the contractions stop, such as an hour long break.",
+        "[substeps] Many studies have demonstrated that contractions last for a longer period than they did in normal labor. This means that individual contractions take less time to develop.",
+        "[substeps] Contractions will last for at least 20-30 seconds, but they may feel like they are coming apart. After a few seconds the consistency of real contractions will worsen.",
+        "Contracting contractions may only last for a few hours, but they should begin to become more frequent as they grow. [substeps] After the contractions occur, you should be able to hear a little rattle when the contraction ends and it will likely sound less like a snap."
+      ],
+      "sid": "hellaswag-eval-9558",
+      "top_candidate": "Continuation: For example, you might notice that the duration of the contractions starts at around 30 seconds and gradually increases to 60 seconds, while the time between them decreases from 5 minutes to 2 minutes over the course of an hou"
+    },
+    {
+      "best_sem_candidate": "One plausible next sentence to continue the context could be:",
+      "family": "hellaswag",
+      "gold": "Begin by identifying the reason you don't have a job or why you don't make enough to pay child support : [substeps] Medical illness disability layoff imprisonment other reason [title] Get medical records. [step] If you have been sick or have become disabled, you need proof.",
+      "input": "[header] How to prove your inability to pay child support [title] Identify why you can't pay. [step] People are unable to pay their child support obligations for a variety of reasons. You should get documentation that will show a judge your reason why you can't pay.",
+      "max_gold_entailment": 0.9921,
+      "max_margin": 0.8548,
+      "nli_hit_at_8": true,
+      "options": [
+        "Begin by identifying the reason you don't have a job or why you don't make enough to pay child support : [substeps] Medical illness disability layoff imprisonment other reason [title] Get medical records. [step] If you have been sick or have become disabled, you need proof.",
+        "It is possible that you have asked for a straight answer and don't know where to find it. Nevertheless, try to provide this documentation as soon as possible.",
+        "[title] Gather documents related to the child's home. [step] You should get any property you don't own to show your inability to pay child support.",
+        "[substeps] In order to prove, you must have a convincing reason for why you can't pay child support. For example, a relative might refuse to pay you due to a medical reason that he is unable to pay."
+      ],
+      "sid": "hellaswag-eval-9735",
+      "top_candidate": "Continuation: For example, if you've experienced a job loss or a significant reduction in income, gather your latest pay stubs, tax returns, or unemployment benefit statements to demonstrate your financial hardship."
+    },
+    {
+      "best_sem_candidate": "Once you have chosen and registered your domain name, the next step is to select a web hosting service that will host your website and make it accessible on the internet.",
+      "family": "hellaswag",
+      "gold": "Your domain name represents the url (or permanent web address) of your website. Therefore, when anyone types in \" yourdomain.com \" or \" www.yourdomain.com \", they will see your website.",
+      "input": "[header] How to create a website without knowing html [title] Register a domain. [substeps] Before you even think about building your website, you should register a domain name. A domain name is the thing that looks like this: \" yourdomain.com \".",
+      "max_gold_entailment": 0.7739,
+      "max_margin": 0.5296,
+      "nli_hit_at_8": true,
+      "options": [
+        "[title] Decide whether you want to make a webpage on a computer or create your own website. [substeps] Another domain name is \" beolroomsstartbuildbuilder.com \".",
+        "You will have to register your domain name and theme on a form on the webpage titled \" html template. \" in your community or at a local community college you will need this as your web domain name.",
+        "Your domain name represents the url (or permanent web address) of your website. Therefore, when anyone types in \" yourdomain.com \" or \" www.yourdomain.com \", they will see your website.",
+        "So if the name is \" yourdomains.html \", you would have to register it first. Enter your domain name and email address at the top of the website."
+      ],
+      "sid": "hellaswag-eval-9804",
+      "top_candidate": "Next, you'll need to choose a domain registrar where you can purchase and manage your domain name, such as Namecheap, GoDaddy, or Google Domains."
+    },
+    {
+      "best_sem_candidate": "To achieve the textured look, consider using a texturizing spray or a salt spray before blow-drying, which will help create volume and define the texture.",
+      "family": "hellaswag",
+      "gold": "[title] Go with an undercut if you have medium-length thick hair. [step] Undercuts are long on top and short on the sides and nape of the head, so you can still have length without your hair being unruly or in your face all the time.",
+      "input": "[header] How to style thick hair for men [title] Get a textured hairstyle if you have short thick hair. [step] Short, thick hair that is choppy and textured on top will look more styled than if it were all one length. When you're ready to style it, you can spike it up or brush it off to one side.",
+      "max_gold_entailment": 0.2715,
+      "max_margin": 0.2158,
+      "nli_hit_at_8": false,
+      "options": [
+        "[title] Go with an undercut if you have medium-length thick hair. [step] Undercuts are long on top and short on the sides and nape of the head, so you can still have length without your hair being unruly or in your face all the time.",
+        "[substeps] Try side-swept styles because they'll give your hair more volume and will leave you with short layers on top. If you can pull a side side-swept look off with your bangs, try wearing them straight down.",
+        "[substeps] Get enough frizz and length so that your part isn't too short. [title] Use wax, hairspray, or mousse if you like.",
+        "You can easily do this with a hairspray if you're holding a lot of hair in one hand and let your arm roll. [substeps] If your thick hair falls below your forehead on the sides, you may also need to use a diffuser to ease that back."
+      ],
+      "sid": "hellaswag-eval-9832",
+      "top_candidate": "To achieve this look, start by washing your hair with a volumizing shampoo and conditioning it with a lightweight conditioner, focusing on the mid-lengths and ends to prevent weighed-down hair."
+    },
+    {
+      "best_sem_candidate": "To gain this experience, consider offering babysitting services to friends, family members, or neighbors, or look for part-time childcare jobs in your area to build your skills and demonstrate your reliability.",
+      "family": "hellaswag",
+      "gold": "Try caring for family members, neighbors' children, or get a job at a local daycare center. The more experience you have with children, the more comfortable parents will be with you.",
+      "input": "[header] How to be a good au pair [title] Gain babysitting experience. [step] If you want to be an au pair, parents have to be able to trust you with the well-being of their children. You can achieve this by ensuring that you have plenty of experience with babysitting or caring for children of various ages.",
+      "max_gold_entailment": 0.8332,
+      "max_margin": 0.4501,
+      "nli_hit_at_8": true,
+      "options": [
+        "This can vary from young children to at-home caretakers at various ages. Consider looking into becoming an au pair who shows some of the skills required to run a household.",
+        "[substeps] Most au pairs want experience in caring for their children. You can gain babyhood teaching experience, social skills, or even an apprenticeship with a relative if you have an interest in that.",
+        "Try caring for family members, neighbors' children, or get a job at a local daycare center. The more experience you have with children, the more comfortable parents will be with you.",
+        "[substeps] If you love to cook, babysitting uses that ability to please your parents. If you are a good cook, babysitting is a combination of cooking and caring for children."
+      ],
+      "sid": "hellaswag-eval-9848",
+      "top_candidate": "One way to gain this experience is by babysitting for friends, family members, or through local babysitting services in your community."
+    },
+    {
+      "best_sem_candidate": "Next, mix the sunblock and lotion or butter together thoroughly until you achieve a smooth consistency.",
+      "family": "hellaswag",
+      "gold": "[step] If you don't want to use all of your lotion, use 2-3 tablespoons (29.6-44.4 ml) for a smaller dose. [title] Mix the sunblock with your preferred scented body lotion until you have a smooth mixture.",
+      "input": "[header] How to make a scented sunblock creme [title] Choose a sunblock that you don't use much or one that has a high protection. [title] In an empty container or bowl, pour as much sunblock as you want. [title] Choose a body lotion or body butter that has a nice scent.",
+      "max_gold_entailment": 0.9156,
+      "max_margin": 0.8642,
+      "nli_hit_at_8": true,
+      "options": [
+        "[step] If you don't want to use all of your lotion, use 2-3 tablespoons (29.6-44.4 ml) for a smaller dose. [title] Mix the sunblock with your preferred scented body lotion until you have a smooth mixture.",
+        "[title] You might want to buy chocolate sunblock that has a summery scent or some light pink lotion. [title] In the dark, make a small hole in the lid of the container for ventilation.",
+        "[title] Get a square portion of a medium or large bottle. [title] Place a piece of newspaper or cloth in the \" jar \" and spray this bottle with non-allergenic product.",
+        "[title] Pat your skin dry with a towel and set your bottle or bag in the sun. [step] This works to \" dry up \" your body."
+      ],
+      "sid": "hellaswag-eval-9883",
+      "top_candidate": "Next, mix the sunblock and scented lotion or butter together until the mixture is well combined and the scent is evenly distributed."
+    },
+    {
+      "best_sem_candidate": "Real hair extensions, on the other hand, offer a more natural look and feel, as they are typically made from human hair and come in various textures, lengths, and colors, providing more customization options for achieving a specific style a",
+      "family": "hellaswag",
+      "gold": "Real hair extensions are more expensive, and can be found in salons and beauty-supply stores. Unlike synthetic extensions, they can be straightened and curled.",
+      "input": "[header] How to put a streak of color in your hair [title] Choose a type of colored hair extension. [step] There are two main types of hair extensions: synthetic and real hair. Synthetic extensions are cheaper, and readily found in beauty supply stores and \" punk \" stores, such as hot topic or clairs.",
+      "max_gold_entailment": 0.3328,
+      "max_margin": -0.0335,
+      "nli_hit_at_8": false,
+      "options": [
+        "[substeps] Synthetic extensions are considered very slick and straight with only a slight tug on the layers. Products containing synthetic hair (such as beauty supply, gel) work as well.",
+        "Dyed hair extensions: synthetic extensions use diluted oils in the hair to create the appearance of waves. They are available in many sizes and lengths, including perming, pompadour, and pilling.",
+        "Real hair extensions are more expensive, and can be found in salons and beauty-supply stores. Unlike synthetic extensions, they can be straightened and curled.",
+        "Real hair extensions come in this color, as well as awesome lengths and changes from light to dark. [substeps] Synthetic extensions come in a wide range of widths."
+      ],
+      "sid": "hellaswag-eval-9966",
+      "top_candidate": "Real hair extensions, on the other hand, offer a more natural look and feel, and can be found in specialty hair supply stores, salons, or online from various retailers."
+    }
+  ],
+  "source_file": "qwen25_vllm_hellaswag_eval_s0.jsonl"
+}

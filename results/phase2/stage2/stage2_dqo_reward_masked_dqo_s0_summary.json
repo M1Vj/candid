@@ -1,0 +1,22 @@
+{
+  "entropy_collapsed": false,
+  "lora_dir": "lora_reward_masked_dqo_s0",
+  "mean_R@8_first20": 0.15,
+  "mean_R@8_last20": 0.2,
+  "mean_entropy_last20": 0.9108,
+  "mean_pass1_first20": 0.0437,
+  "mean_pass1_last20": 0.0563,
+  "peak_vram_gb": 16.63,
+  "pool_meta": {
+    "cruxeval_oof_ver_reserved": 80,
+    "cruxeval_train_fit_rl": 180,
+    "gsm8k_train_fit": 5973,
+    "humaneval_rl_rows": 0,
+    "mbpp_oof_ver": 200,
+    "mbpp_removed_dedup": 67,
+    "mbpp_rl": 707
+  },
+  "seed": 0,
+  "steps_completed": 60,
+  "variant": "reward_masked_dqo"
+}

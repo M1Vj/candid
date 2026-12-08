@@ -1,0 +1,255 @@
+{
+  "compute_provenance": "dedicated Colab GPU compute",
+  "created_utc": "2026-12-06T05:09:20.068543+00:00",
+  "files": {
+    "qwen25_vllm_arc_challenge_cal_s0.jsonl": {
+      "bytes": 369792,
+      "sha256": "9ecd72dc4786a3b91a2c034fd14fbaf13df7e3ae501030165ce574c31eb23c46"
+    },
+    "qwen25_vllm_arc_challenge_dev_s0.jsonl": {
+      "bytes": 251482,
+      "sha256": "c0c4ee9790e9b12a69597614432907eff340a43ec2d690ef961e7680be34ff38"
+    },
+    "qwen25_vllm_cruxeval_cal_s0.jsonl": {
+      "bytes": 32873,
+      "sha256": "be34455b310df85bbd5b3acd59d69fe8a35a099aa92577096e6cf243d0f79ae5"
+    },
+    "qwen25_vllm_cruxeval_dev_s0.jsonl": {
+      "bytes": 79738,
+      "sha256": "c6b010fa0a64a8659f94a66709534d2bf7623c4c79b6b3b9185aa6048eb2290e"
+    },
+    "qwen25_vllm_dev_cal_summary.json": {
+      "bytes": 3789,
+      "sha256": "744174472d0be0e58262fad125022e1484bf6f72db91f29cb7b3fb5b0e007353"
+    },
+    "qwen25_vllm_gsm8k_cal_s0.jsonl": {
+      "bytes": 2700658,
+      "sha256": "671da7636596ed61f2091660a8776cc98d9c5d639473d75bdfee39072c488f86"
+    },
+    "qwen25_vllm_gsm8k_dev_s0.jsonl": {
+      "bytes": 2685587,
+      "sha256": "b431b494d06c4d0125354f96fb15a2096dcf85251dc444b87d3c29d53665fc44"
+    },
+    "qwen25_vllm_hellaswag_cal_s0.jsonl": {
+      "bytes": 1300078,
+      "sha256": "02214625a3275c1788feca0bc687872a77bf3143363c5b2b0889dff9d81d2759"
+    },
+    "qwen25_vllm_hellaswag_dev_s0.jsonl": {
+      "bytes": 1346184,
+      "sha256": "66eb875d90cd5a7f6cdfd4a34c546830d03674e1befc26b0cb1c7ce09355cd03"
+    },
+    "qwen25_vllm_humaneval_cal_s0.jsonl": {
+      "bytes": 173186,
+      "sha256": "9d572ff49b0f0b3d3553b4b2202dcfaeb4cc365c672a0866c882b5fb53f047c2"
+    },
+    "qwen25_vllm_humaneval_dev_s0.jsonl": {
+      "bytes": 597828,
+      "sha256": "d9d4b5df8e0ba663a06f8020ce915315b04f2ee35a1bd3d5f87ea78282f0cd81"
+    },
+    "qwen25_vllm_sst2_cal_s0.jsonl": {
+      "bytes": 277116,
+      "sha256": "d58764690bcb9516cd764bffabe9eefed8c466647bbf0d9c3e7f69e8b7d7a20f"
+    },
+    "qwen25_vllm_sst2_dev_s0.jsonl": {
+      "bytes": 277124,
+      "sha256": "f51ab21fe745518fbf974d972d94b7a1efe26b86375570b7d6ca1a1706f1e564"
+    }
+  },
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "NVIDIA A100-SXM4-40GB",
+    "gpu_vram_gb": 39.49,
+    "peak_vram_allocated_gb": 0.0,
+    "python": "3.13.16",
+    "torch_version": "2.14.0+cu130"
+  },
+  "metadata": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "rollouts": {
+      "arc_challenge_cal_s0": {
+        "R@8": 0.0368,
+        "R@8_ci95": [
+          0.0185,
+          0.0649
+        ],
+        "family": "arc_challenge",
+        "mean_unique": 3.615,
+        "n": 299,
+        "pass@1_sample0": 0.0201,
+        "seed": 0,
+        "split_role": "cal",
+        "top1_conf": 0.0234,
+        "top1_maj": 0.0234
+      },
+      "arc_challenge_dev_s0": {
+        "R@8": 0.02,
+        "R@8_ci95": [
+          0.0055,
+          0.0504
+        ],
+        "family": "arc_challenge",
+        "mean_unique": 3.645,
+        "n": 200,
+        "pass@1_sample0": 0.01,
+        "seed": 0,
+        "split_role": "dev",
+        "top1_conf": 0.015,
+        "top1_maj": 0.015
+      },
+      "cruxeval_cal_s0": {
+        "R@8": 0.3,
+        "R@8_ci95": [
+          0.1656,
+          0.4653
+        ],
+        "family": "cruxeval",
+        "mean_unique": 2.075,
+        "n": 40,
+        "pass@1_sample0": 0.275,
+        "seed": 0,
+        "split_role": "cal",
+        "top1_conf": 0.275,
+        "top1_maj": 0.275
+      },
+      "cruxeval_dev_s0": {
+        "R@8": 0.3,
+        "R@8_ci95": [
+          0.2124,
+          0.3998
+        ],
+        "family": "cruxeval",
+        "mean_unique": 2.65,
+        "n": 100,
+        "pass@1_sample0": 0.23,
+        "seed": 0,
+        "split_role": "dev",
+        "top1_conf": 0.23,
+        "top1_maj": 0.23
+      },
+      "gsm8k_cal_s0": {
+        "R@8": 0.912,
+        "R@8_ci95": [
+          0.8837,
+          0.9353
+        ],
+        "family": "gsm8k",
+        "mean_unique": 1.916,
+        "n": 500,
+        "pass@1_sample0": 0.788,
+        "seed": 0,
+        "split_role": "cal",
+        "top1_conf": 0.804,
+        "top1_maj": 0.844
+      },
+      "gsm8k_dev_s0": {
+        "R@8": 0.91,
+        "R@8_ci95": [
+          0.8814,
+          0.9336
+        ],
+        "family": "gsm8k",
+        "mean_unique": 1.982,
+        "n": 500,
+        "pass@1_sample0": 0.786,
+        "seed": 0,
+        "split_role": "dev",
+        "top1_conf": 0.814,
+        "top1_maj": 0.82
+      },
+      "hellaswag_cal_s0": {
+        "R@8": 0.0,
+        "R@8_ci95": [
+          0.0,
+          0.0074
+        ],
+        "family": "hellaswag",
+        "mean_unique": 7.636,
+        "n": 500,
+        "pass@1_sample0": 0.0,
+        "seed": 0,
+        "split_role": "cal",
+        "top1_conf": 0.0,
+        "top1_maj": 0.0
+      },
+      "hellaswag_dev_s0": {
+        "R@8": 0.0,
+        "R@8_ci95": [
+          0.0,
+          0.0074
+        ],
+        "family": "hellaswag",
+        "mean_unique": 7.708,
+        "n": 500,
+        "pass@1_sample0": 0.0,
+        "seed": 0,
+        "split_role": "dev",
+        "top1_conf": 0.0,
+        "top1_maj": 0.0
+      },
+      "humaneval_cal_s0": {
+        "R@8": 0.75,
+        "R@8_ci95": [
+          0.509,
+          0.9134
+        ],
+        "family": "humaneval",
+        "mean_unique": 3.75,
+        "n": 20,
+        "pass@1_sample0": 0.6,
+        "seed": 0,
+        "split_role": "cal",
+        "top1_conf": 0.55,
+        "top1_maj": 0.6
+      },
+      "humaneval_dev_s0": {
+        "R@8": 0.7833,
+        "R@8_ci95": [
+          0.658,
+          0.8793
+        ],
+        "family": "humaneval",
+        "mean_unique": 3.883,
+        "n": 60,
+        "pass@1_sample0": 0.6167,
+        "seed": 0,
+        "split_role": "dev",
+        "top1_conf": 0.5833,
+        "top1_maj": 0.6167
+      },
+      "sst2_cal_s0": {
+        "R@8": 0.914,
+        "R@8_ci95": [
+          0.8859,
+          0.9371
+        ],
+        "family": "sst2",
+        "mean_unique": 1.038,
+        "n": 500,
+        "pass@1_sample0": 0.902,
+        "seed": 0,
+        "split_role": "cal",
+        "top1_conf": 0.908,
+        "top1_maj": 0.902
+      },
+      "sst2_dev_s0": {
+        "R@8": 0.92,
+        "R@8_ci95": [
+          0.8927,
+          0.9422
+        ],
+        "family": "sst2",
+        "mean_unique": 1.028,
+        "n": 500,
+        "pass@1_sample0": 0.912,
+        "seed": 0,
+        "split_role": "dev",
+        "top1_conf": 0.912,
+        "top1_maj": 0.912
+      }
+    }
+  },
+  "schema_version": "candid_phase2_manifest_v1",
+  "stage": "vllm_qwen25_dev_cal",
+  "wall_seconds": 562.63
+}

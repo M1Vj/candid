@@ -1,0 +1,193 @@
+{
+  "regime": "eval",
+  "families": [
+    "sst2",
+    "arc_challenge",
+    "hellaswag"
+  ],
+  "backbone": "answerdotai/ModernBERT-base",
+  "backbone_frozen": true,
+  "n_options": 16,
+  "revisions": {
+    "sst2": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+    "arc_challenge": "UNPINNED_FALLBACK",
+    "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76"
+  },
+  "train_counts": {
+    "sst2": 1500,
+    "arc_challenge": 1058,
+    "hellaswag": 1500
+  },
+  "cal_counts": {
+    "sst2": 100,
+    "arc_challenge": 60,
+    "hellaswag": 100
+  },
+  "eval_counts": {
+    "sst2": 864,
+    "arc_challenge": 1164,
+    "hellaswag": 10034
+  },
+  "loss_per_epoch": [
+    7.1305892765522,
+    6.42379392683506,
+    6.337861314415932
+  ],
+  "temperature": 2.40984329010846,
+  "qhat": 0.854085773229599,
+  "phrase_table_size": 6000,
+  "leak_audit": {
+    "sst2": {
+      "n_eval": 864,
+      "gold_in_table": 864,
+      "fraction": 1.0
+    },
+    "arc_challenge": {
+      "n_eval": 1164,
+      "gold_in_table": 129,
+      "fraction": 0.11082474226804123
+    },
+    "hellaswag": {
+      "n_eval": 10034,
+      "gold_in_table": 2,
+      "fraction": 0.00019932230416583617
+    }
+  },
+  "per_family": {
+    "sst2": {
+      "n": 864,
+      "closed_set_baseline_acc": 0.49074074074074076,
+      "abstention_rate": 0.9884259259259259,
+      "mean_unique_options": 1.2094907407407407,
+      "leak_gold_in_table_frac": 1.0,
+      "at_k": {
+        "1": {
+          "recall": 0.4444444444444444,
+          "accuracy": 0.4444444444444444,
+          "cond_acc_given_recall": 1.0,
+          "oracle_ceiling": 0.4444444444444444,
+          "n_hits": 384
+        },
+        "2": {
+          "recall": 0.48032407407407407,
+          "accuracy": 0.4444444444444444,
+          "cond_acc_given_recall": 0.9253012048192771,
+          "oracle_ceiling": 0.48032407407407407,
+          "n_hits": 415
+        },
+        "4": {
+          "recall": 0.48032407407407407,
+          "accuracy": 0.4444444444444444,
+          "cond_acc_given_recall": 0.9253012048192771,
+          "oracle_ceiling": 0.48032407407407407,
+          "n_hits": 415
+        },
+        "8": {
+          "recall": 0.48032407407407407,
+          "accuracy": 0.4444444444444444,
+          "cond_acc_given_recall": 0.9253012048192771,
+          "oracle_ceiling": 0.48032407407407407,
+          "n_hits": 415
+        },
+        "16": {
+          "recall": 0.48032407407407407,
+          "accuracy": 0.4444444444444444,
+          "cond_acc_given_recall": 0.9253012048192771,
+          "oracle_ceiling": 0.48032407407407407,
+          "n_hits": 415
+        }
+      }
+    },
+    "arc_challenge": {
+      "n": 1164,
+      "closed_set_baseline_acc": 0.2551546391752577,
+      "abstention_rate": 0.9621993127147767,
+      "mean_unique_options": 2.4218213058419242,
+      "leak_gold_in_table_frac": 0.11082474226804123,
+      "at_k": {
+        "1": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        },
+        "2": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        },
+        "4": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        },
+        "8": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        },
+        "16": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        }
+      }
+    },
+    "hellaswag": {
+      "n": 10034,
+      "closed_set_baseline_acc": 0.27217460633844925,
+      "abstention_rate": 0.9959138927646004,
+      "mean_unique_options": 2.6660354793701417,
+      "leak_gold_in_table_frac": 0.00019932230416583617,
+      "at_k": {
+        "1": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        },
+        "2": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        },
+        "4": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        },
+        "8": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        },
+        "16": {
+          "recall": 0.0,
+          "accuracy": 0.0,
+          "cond_acc_given_recall": null,
+          "oracle_ceiling": 0.0,
+          "n_hits": 0
+        }
+      }
+    }
+  },
+  "wall_seconds": 856.872971534729,
+  "seed": 0,
+  "epochs": 3
+}

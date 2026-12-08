@@ -1,0 +1,189 @@
+name: CANDID CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install CPU PyTorch, NumPy, pytest, matplotlib, and editable package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch
+          python -m pip install "numpy>=1.24" "pytest>=7" "matplotlib>=3.8" pyyaml
+          python -m pip install -e . --no-deps
+
+      - name: Run unit and integration test suite
+        run: pytest tests bench/tests experiments/p01/test_p01_logic.py -q
+
+      - name: Verify Phase 2 SHA-256 manifests and GPU provenance
+        run: python experiments/phase2/verify_manifests.py --results-dir results/phase2 --require-manifests --require-gpu-provenance
+
+      - name: Verify Phase 2 paper-to-artifact numeric parity
+        run: python experiments/phase2/verify_paper_numbers.py
+
+      - name: Run zero-secret, zero-hardcoded-path, and Phase 1 freeze sanity check
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+          import sys
+          import yaml
+
+          root = Path(".")
+          secret_patterns = [
+              re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
+              re.compile(r"\bgh" + r"[pousr]_[A-Za-z0-9_]{20,}\b"),
+              re.compile(r"\bhf" + r"_[A-Za-z0-9]{20,}\b"),
+              re.compile(r"\bsk" + r"-[A-Za-z0-9]{20,}\b"),
+              re.compile(r"\bAKIA" + r"[0-9A-Z]{16}\b"),
+              re.compile(r"\bAIza" + r"[0-9A-Za-z_-]{35}\b"),
+              re.compile(r"\bxox" + r"[baprs]-[0-9A-Za-z-]{10,}\b"),
+          ]
+          local_path_patterns = [
+              re.compile(r"/" + r"Users/[A-Za-z0-9._-]+"),
+              re.compile(r"/" + r"home/[A-Za-z0-9._-]+"),
+              re.compile(r"C:\\" + r"Users\\[A-Za-z0-9._-]+"),
+          ]
+
+          binary_suffixes = {
+              ".pt", ".pth", ".bin", ".png", ".jpg", ".jpeg", ".gif", ".pdf",
+              ".pyc", ".pyo", ".so", ".dylib", ".zip", ".gz", ".tar",
+          }
+
+          violations = []
+
+          # 1. Secret scan across repository text files
+          for path in sorted(root.rglob("*")):
+              if not path.is_file() or ".git" in path.parts or ".pytest_cache" in path.parts:
+                  continue
+              if path.suffix.lower() in binary_suffixes:
+                  continue
+              try:
+                  text = path.read_text(encoding="utf-8", errors="ignore")
+              except OSError:
+                  continue
+              for pat in secret_patterns:
+                  if pat.search(text):
+                      violations.append(f"secret-pattern in {path.as_posix()}")
+
+          # 2. Hardcoded local-path scan on active code, tests, docs, paper, and packaging files
+          path_scan_roots = [
+              root / "src",
+              root / "bench",
+              root / "experiments" / "phase2",
+              root / "experiments" / "p03",
+              root / "tests",
+              root / "paper",
+              root / "docs",
+              root / "README.md",
+              root / "journal.md",
+              root / "PREREGISTRATION.md",
+              root / "REPRODUCE.md",
+              root / "build_portfolio.py",
+              root / "CITATION.cff",
+              root / "LICENSE",
+              root / "pyproject.toml",
+              root / ".github",
+          ]
+          for entry in path_scan_roots:
+              candidates = [entry] if entry.is_file() else sorted(entry.rglob("*")) if entry.is_dir() else []
+              for path in candidates:
+                  if not path.is_file() or path.suffix.lower() in binary_suffixes:
+                      continue
+                  if "__pycache__" in path.parts:
+                      continue
+                  text = path.read_text(encoding="utf-8", errors="ignore")
+                  for pat in local_path_patterns:
+                      if pat.search(text):
+                          violations.append(f"hardcoded-local-path in {path.as_posix()}")
+
+          # 3. Phase 1 frozen paths existence & drift check against origin/main when available
+          frozen_paths = [
+              "results/n01",
+              "results/n02",
+              "results/n03",
+              "results/p01",
+              "results/p02",
+              "results/p03",
+              "results/p04",
+              "bench/fixtures",
+              "PORTFOLIO.md",
+          ]
+          for rel in frozen_paths:
+              if not (root / rel).exists():
+                  violations.append(f"missing-phase1-frozen-path: {rel}")
+
+          base_ref = None
+          for candidate_ref in ("origin/main", "main"):
+              probe = subprocess.run(
+                  ["git", "rev-parse", "--verify", "--quiet", candidate_ref],
+                  capture_output=True,
+                  text=True,
+              )
+              if probe.returncode == 0:
+                  base_ref = candidate_ref
+                  break
+
+          if base_ref is not None:
+              diff = subprocess.run(
+                  ["git", "diff", "--name-only", base_ref, "--", *frozen_paths],
+                  capture_output=True,
+                  text=True,
+                  check=True,
+              )
+              for changed in [line.strip() for line in diff.stdout.splitlines() if line.strip()]:
+                  violations.append(f"phase1-frozen-drift vs {base_ref}: {changed}")
+
+          # 4. CITATION.cff ORCID and exact affiliation compliance check
+          cit_path = root / "CITATION.cff"
+          if not cit_path.is_file():
+              violations.append("missing CITATION.cff")
+          else:
+              cit_data = yaml.safe_load(cit_path.read_text(encoding="utf-8")) or {}
+              authors = cit_data.get("authors") if isinstance(cit_data, dict) else None
+              if not isinstance(authors, list) or not authors:
+                  violations.append("CITATION.cff missing authors list")
+              else:
+                  first_author = authors[0] if isinstance(authors[0], dict) else {}
+                  expected_orcid = "https://orcid.org/0009-0003-3716-3129"
+                  expected_affil = "Visayas State University, Department of Computer Science and Technology"
+                  if first_author.get("orcid") != expected_orcid:
+                      violations.append(
+                          f"CITATION.cff author orcid mismatch: {first_author.get('orcid')!r} != {expected_orcid!r}"
+                      )
+                  if first_author.get("affiliation") != expected_affil:
+                      violations.append(
+                          f"CITATION.cff author affiliation mismatch: {first_author.get('affiliation')!r} != {expected_affil!r}"
+                      )
+
+          if violations:
+              print("Sanity check FAILED:", file=sys.stderr)
+              for item in violations:
+                  print(f"  - {item}", file=sys.stderr)
+              sys.exit(1)
+
+          print("Sanity check PASSED (0 secrets, 0 hardcoded local paths, 0 Phase 1 drift, CITATION.cff ORCID/affiliation OK).")
+          PY

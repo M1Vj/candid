@@ -1,0 +1,115 @@
+{
+  "compute_provenance": "dedicated Colab GPU compute",
+  "created_utc": "2026-12-07T02:13:05.701862+00:00",
+  "files": {
+    "genrm_lora_s0/README.md": {
+      "bytes": 5104,
+      "sha256": "4888895b56d1273647827474e3da5f8056bf7517f089499353bea35fef97d674"
+    },
+    "genrm_lora_s0/adapter_config.json": {
+      "bytes": 1027,
+      "sha256": "e7bce12bf41384fc1d20ef5e68d2443797d0905a60fa0c384e1bc363248259c1"
+    },
+    "genrm_scored_dream_base_cruxeval_eval_T8_d5p4_s0.jsonl": {
+      "bytes": 96224,
+      "sha256": "882ddcbb7fa13aad75dff42d49afcac0e2df4d38ca9bae694d82010b6c836ae7"
+    },
+    "genrm_scored_dream_base_humaneval_eval_T8_d5p4_s0.jsonl": {
+      "bytes": 188267,
+      "sha256": "6b63c74eb4a48f09791b54f2a59c0f25ab99dd2f7000370d211f53f294e6054e"
+    },
+    "genrm_scored_qwen25_vllm_gsm8k_eval_s0.jsonl": {
+      "bytes": 1129397,
+      "sha256": "67da458f321db02a2eded913af3209992955a84137d69ee1df5e5203c3b0d83c"
+    },
+    "oof_rollouts_s0.jsonl": {
+      "bytes": 122106,
+      "sha256": "35ee279d70d375f9204dfaf4133ae79c1e8ef5717ec96eff0bbfd86cdb556c1d"
+    },
+    "stage2_oof_genrm_s0_summary.json": {
+      "bytes": 2378,
+      "sha256": "6368916b33dc0dda4870beacd0a0471dd6c5244e3fabdb90e2e4686a490a081e"
+    }
+  },
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "gpu_vram_gb": 14.56,
+    "peak_vram_allocated_gb": 13.143,
+    "python": "3.13.16",
+    "torch_version": "2.14.1+cu130"
+  },
+  "metadata": {
+    "eval_scores": {
+      "dream_base_cruxeval_eval_T8_d5p4_s0.jsonl": {
+        "delta_genrm_vs_conf": 0.0088,
+        "delta_genrm_vs_maj": 0.0175,
+        "genrm_overhead_pct_a100_bf16_cross_sku": null,
+        "genrm_overhead_pct_t4_nf4_matched": 30.29,
+        "k_candidates": 8,
+        "n": 114,
+        "n_target": 114,
+        "passes_15pct_overhead_gate_t4_nf4": false,
+        "ref_gen_ms": 7144.25,
+        "ref_gen_sku": "Tesla T4 (NF4)",
+        "top1_conf": 0.0351,
+        "top1_genrm": 0.0439,
+        "top1_maj": 0.0263
+      },
+      "dream_base_humaneval_eval_T8_d5p4_s0.jsonl": {
+        "cross_sku_overhead_note": "Cross-SKU same-precision (A100-SXM4-40GB BF16 GenRM 245.16 ms vs. RTX PRO 6000 G4 BF16 HumanEval T=8 1627.85 ms) reference ratio is 15.06%; not same-SKU matched.",
+        "delta_genrm_vs_conf": 0.0595,
+        "delta_genrm_vs_maj": 0.1071,
+        "genrm_overhead_pct_bf16_humaneval_T8": 15.06,
+        "k_candidates": 8,
+        "n": 84,
+        "n_target": 84,
+        "passes_15pct_overhead_gate_bf16": false,
+        "precision_class_matched_for_overhead": true,
+        "ref_gen_ms": 1627.85,
+        "ref_gen_sku": "NVIDIA RTX PRO 6000 G4 (BF16)",
+        "sku_matched_for_overhead": false,
+        "top1_conf": 0.2024,
+        "top1_genrm": 0.2619,
+        "top1_maj": 0.1548
+      },
+      "qwen25_vllm_gsm8k_eval_s0.jsonl": {
+        "delta_genrm_vs_conf": 0.07,
+        "delta_genrm_vs_maj": 0.005,
+        "genrm_overhead_pct": null,
+        "k_candidates": 8,
+        "n": 200,
+        "n_target": 200,
+        "passes_15pct_overhead_gate": null,
+        "ref_gen_ms": null,
+        "ref_gen_sku": "NVIDIA A100-SXM4-40GB (vLLM BF16)",
+        "top1_conf": 0.75,
+        "top1_genrm": 0.82,
+        "top1_maj": 0.815
+      }
+    },
+    "genrm_k8_batch_p50_ms": 2164.18,
+    "genrm_k8_batch_p50_ms_a100_bf16": 245.16,
+    "genrm_k8_batch_p50_ms_t4_nf4": 2164.18,
+    "genrm_lora_dir": "genrm_lora_s0",
+    "genrm_overhead_pct_a100_bf16": null,
+    "genrm_overhead_pct_bf16_humaneval_T8": 15.06,
+    "genrm_overhead_pct_t4_nf4_cruxeval_T8": 30.29,
+    "genrm_overhead_pct_t4_nf4_tok256_T8": 6.56,
+    "genrm_overhead_pct_t4_nf4_tok64_T8": 15.54,
+    "n_balanced_genrm_pairs": 344,
+    "n_oof_prompts": 129,
+    "natural_oof_miss_rate": 0.5349,
+    "oof_corpus_families": {
+      "cruxeval": 0,
+      "gsm8k": 129,
+      "mbpp": 0
+    },
+    "passes_15pct_overhead_gate_a100_bf16": false,
+    "passes_15pct_overhead_gate_t4_nf4_cruxeval_T8": false,
+    "seed": 0
+  },
+  "schema_version": "candid_phase2_manifest_v1",
+  "stage": "stage2_oof_genrm",
+  "wall_seconds": 1691.72
+}

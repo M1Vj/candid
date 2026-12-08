@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "candid"
+version = "0.1.0"
+description = "CANDID: option-generating decision model (one-pass candidate options + calibrated distribution + abstain)"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0", "numpy>=1.24"]
+license = { text = "Apache-2.0" }
+
+[project.optional-dependencies]
+test = ["pytest>=7", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests", "bench/tests"]

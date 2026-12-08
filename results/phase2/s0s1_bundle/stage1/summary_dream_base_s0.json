@@ -1,0 +1,108 @@
+{
+  "latency_parity": {
+    "dream_fast_dllm_d5p4": {
+      "tok256_T16": {
+        "bs1_bo8_p50_ms": 44200.7,
+        "bs1_bo8_p95_ms": 45529.67,
+        "bs32_p50_ms": 95272.7,
+        "bs32_per_query_bo8_ms": 23818.18,
+        "forward_steps_bs1": 53,
+        "max_new_tokens": 256,
+        "steps_per_block": 16
+      },
+      "tok256_T4": {
+        "bs1_bo8_p50_ms": 26062.28,
+        "bs1_bo8_p95_ms": 26203.46,
+        "bs32_p50_ms": 58479.93,
+        "bs32_per_query_bo8_ms": 14619.98,
+        "forward_steps_bs1": 34,
+        "max_new_tokens": 256,
+        "steps_per_block": 4
+      },
+      "tok256_T8": {
+        "bs1_bo8_p50_ms": 32966.76,
+        "bs1_bo8_p95_ms": 34006.95,
+        "bs32_p50_ms": 76225.79,
+        "bs32_per_query_bo8_ms": 19056.45,
+        "forward_steps_bs1": 40,
+        "max_new_tokens": 256,
+        "steps_per_block": 8
+      },
+      "tok64_T16": {
+        "bs1_bo8_p50_ms": 17373.49,
+        "bs1_bo8_p95_ms": 18021.88,
+        "bs32_p50_ms": 41940.18,
+        "bs32_per_query_bo8_ms": 10485.05,
+        "forward_steps_bs1": 22,
+        "max_new_tokens": 64,
+        "steps_per_block": 16
+      },
+      "tok64_T4": {
+        "bs1_bo8_p50_ms": 8357.49,
+        "bs1_bo8_p95_ms": 8616.22,
+        "bs32_p50_ms": 18066.88,
+        "bs32_per_query_bo8_ms": 4516.72,
+        "forward_steps_bs1": 10,
+        "max_new_tokens": 64,
+        "steps_per_block": 4
+      },
+      "tok64_T8": {
+        "bs1_bo8_p50_ms": 13930.06,
+        "bs1_bo8_p95_ms": 14107.1,
+        "bs32_p50_ms": 31278.94,
+        "bs32_per_query_bo8_ms": 7819.73,
+        "forward_steps_bs1": 16,
+        "max_new_tokens": 64,
+        "steps_per_block": 8
+      }
+    },
+    "dream_precision_mode": "nf4_4bit_fp16_compute",
+    "gpu_name": "Tesla T4",
+    "n_bs32_iters": 2,
+    "n_iters": 3,
+    "n_warmup": 1,
+    "qwen25_pytorch_sdpa_ar": {
+      "tok256": {
+        "bs1_bo8_p50_ms": 29259.13,
+        "bs1_bo8_p95_ms": 29453.22,
+        "bs32_p50_ms": 43031.45,
+        "bs32_per_query_bo8_ms": 10757.86,
+        "max_new_tokens": 256
+      },
+      "tok64": {
+        "bs1_bo8_p50_ms": 7805.01,
+        "bs1_bo8_p95_ms": 7840.03,
+        "bs32_p50_ms": 10840.11,
+        "bs32_per_query_bo8_ms": 2710.03,
+        "max_new_tokens": 64
+      }
+    },
+    "qwen_precision_mode": "nf4_4bit_fp16_compute",
+    "speedup_vs_pytorch_sdpa_ar": {
+      "tok256_T16": {
+        "bs1_speedup_vs_pytorch_ar": 0.662,
+        "bs32_speedup_vs_pytorch_ar": 0.452
+      },
+      "tok256_T4": {
+        "bs1_speedup_vs_pytorch_ar": 1.123,
+        "bs32_speedup_vs_pytorch_ar": 0.736
+      },
+      "tok256_T8": {
+        "bs1_speedup_vs_pytorch_ar": 0.888,
+        "bs32_speedup_vs_pytorch_ar": 0.565
+      },
+      "tok64_T16": {
+        "bs1_speedup_vs_pytorch_ar": 0.449,
+        "bs32_speedup_vs_pytorch_ar": 0.258
+      },
+      "tok64_T4": {
+        "bs1_speedup_vs_pytorch_ar": 0.934,
+        "bs32_speedup_vs_pytorch_ar": 0.6
+      },
+      "tok64_T8": {
+        "bs1_speedup_vs_pytorch_ar": 0.56,
+        "bs32_speedup_vs_pytorch_ar": 0.347
+      }
+    }
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "n_clean": 903,
+  "removed": [
+    {
+      "reason": "code_ngram25_overlap(20)",
+      "task_id": 605
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 637
+    },
+    {
+      "reason": "code_ngram25_overlap(20)",
+      "task_id": 666
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 670
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 677
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 680
+    },
+    {
+      "reason": "code_ngram25_overlap(13)",
+      "task_id": 684
+    },
+    {
+      "reason": "code_ngram25_overlap(10)",
+      "task_id": 699
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 703
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 762
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 768
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 820
+    },
+    {
+      "reason": "code_ngram25_overlap(12)",
+      "task_id": 828
+    },
+    {
+      "reason": "code_ngram25_overlap(12)",
+      "task_id": 831
+    },
+    {
+      "reason": "code_ngram25_overlap(12)",
+      "task_id": 839
+    },
+    {
+      "reason": "code_ngram25_overlap(15)",
+      "task_id": 841
+    },
+    {
+      "reason": "token_jaccard",
+      "task_id": 842
+    },
+    {
+      "reason": "code_ngram25_overlap(14)",
+      "task_id": 850
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 855
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 866
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 871
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 874
+    },
+    {
+      "reason": "code_ngram25_overlap(10)",
+      "task_id": 885
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 900
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 904
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 913
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 964
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 11
+    },
+    {
+      "reason": "code_ngram25_overlap(15)",
+      "task_id": 22
+    },
+    {
+      "reason": "token_jaccard",
+      "task_id": 29
+    },
+    {
+      "reason": "code_ngram25_overlap(11)",
+      "task_id": 30
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 31
+    },
+    {
+      "reason": "code_ngram25_overlap(12)",
+      "task_id": 41
+    },
+    {
+      "reason": "code_ngram25_overlap(10)",
+      "task_id": 46
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 51
+    },
+    {
+      "reason": "code_ngram25_overlap(13)",
+      "task_id": 60
+    },
+    {
+      "reason": "code_ngram25_overlap(13)",
+      "task_id": 74
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 79
+    },
+    {
+      "reason": "code_ngram25_overlap(13)",
+      "task_id": 92
+    },
+    {
+      "reason": "code_ngram25_overlap(11)",
+      "task_id": 101
+    },
+    {
+      "reason": "code_ngram25_overlap(15)",
+      "task_id": 113
+    },
+    {
+      "reason": "code_ngram25_overlap(13)",
+      "task_id": 130
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 138
+    },
+    {
+      "reason": "code_ngram25_overlap(15)",
+      "task_id": 149
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 191
+    },
+    {
+      "reason": "token_jaccard",
+      "task_id": 202
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 223
+    },
+    {
+      "reason": "code_ngram25_overlap(12)",
+      "task_id": 226
+    },
+    {
+      "reason": "code_ngram25_overlap(12)",
+      "task_id": 245
+    },
+    {
+      "reason": "token_jaccard",
+      "task_id": 295
+    },
+    {
+      "reason": "code_ngram25_overlap(14)",
+      "task_id": 296
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 327
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 334
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 336
+    },
+    {
+      "reason": "code_ngram25_overlap(11)",
+      "task_id": 338
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 372
+    },
+    {
+      "reason": "code_ngram25_overlap(10)",
+      "task_id": 403
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 405
+    },
+    {
+      "reason": "code_ngram25_overlap(11)",
+      "task_id": 407
+    },
+    {
+      "reason": "token_jaccard",
+      "task_id": 425
+    },
+    {
+      "reason": "token_jaccard",
+      "task_id": 437
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 455
+    },
+    {
+      "reason": "token_jaccard",
+      "task_id": 505
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 521
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 527
+    },
+    {
+      "reason": "code_ngram25_overlap(9)",
+      "task_id": 541
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 546
+    },
+    {
+      "reason": "code_ngram25_overlap(12)",
+      "task_id": 564
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 582
+    },
+    {
+      "reason": "code_ngram25_overlap(10)",
+      "task_id": 595
+    },
+    {
+      "reason": "code_ngram25_overlap(8)",
+      "task_id": 598
+    }
+  ]
+}

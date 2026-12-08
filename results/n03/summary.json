@@ -1,0 +1,344 @@
+{
+  "variants": [
+    "control",
+    "diverse",
+    "openbank"
+  ],
+  "families": [
+    "sst2",
+    "arc_challenge",
+    "hellaswag",
+    "gsm8k",
+    "cruxeval",
+    "humaneval"
+  ],
+  "K": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "per_family": [
+    {
+      "family": "sst2",
+      "control": {
+        "unique": 1.18,
+        "recall": {
+          "1": 0.59,
+          "2": 0.665,
+          "4": 0.665,
+          "8": 0.665,
+          "16": 0.665
+        },
+        "accuracy": 0.59,
+        "cond_acc_given_recall": 0.8872180451127819,
+        "gold_given_ceiling": 0.495,
+        "leak_overlap_frac": 1.0,
+        "abstention_rate": 0.94,
+        "table_exhausted_rows": 0
+      },
+      "diverse": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.57,
+          "2": 1.0,
+          "4": 1.0,
+          "8": 1.0,
+          "16": 1.0
+        },
+        "accuracy": 0.57,
+        "cond_acc_given_recall": 0.57,
+        "gold_given_ceiling": 0.495,
+        "leak_overlap_frac": 1.0,
+        "abstention_rate": 0.965,
+        "table_exhausted_rows": 0
+      },
+      "openbank": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.495,
+        "leak_overlap_frac": 1.0,
+        "abstention_rate": 0.94,
+        "table_exhausted_rows": 0
+      }
+    },
+    {
+      "family": "arc_challenge",
+      "control": {
+        "unique": 2.2,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.27,
+        "leak_overlap_frac": 0.12,
+        "abstention_rate": 0.93,
+        "table_exhausted_rows": 0
+      },
+      "diverse": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.27,
+        "leak_overlap_frac": 0.12,
+        "abstention_rate": 0.965,
+        "table_exhausted_rows": 0
+      },
+      "openbank": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.27,
+        "leak_overlap_frac": 0.12,
+        "abstention_rate": 0.93,
+        "table_exhausted_rows": 0
+      }
+    },
+    {
+      "family": "hellaswag",
+      "control": {
+        "unique": 2.675,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.255,
+        "leak_overlap_frac": 0.0,
+        "abstention_rate": 0.98,
+        "table_exhausted_rows": 0
+      },
+      "diverse": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.255,
+        "leak_overlap_frac": 0.0,
+        "abstention_rate": 0.99,
+        "table_exhausted_rows": 0
+      },
+      "openbank": {
+        "unique": 15.995,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.255,
+        "leak_overlap_frac": 0.0,
+        "abstention_rate": 0.98,
+        "table_exhausted_rows": 0
+      }
+    },
+    {
+      "family": "gsm8k",
+      "control": {
+        "unique": 1.48,
+        "recall": {
+          "1": 0.005,
+          "2": 0.005,
+          "4": 0.005,
+          "8": 0.005,
+          "16": 0.005
+        },
+        "accuracy": 0.005,
+        "cond_acc_given_recall": 1.0,
+        "gold_given_ceiling": 0.095,
+        "leak_overlap_frac": 0.925,
+        "abstention_rate": 0.92,
+        "table_exhausted_rows": 0
+      },
+      "diverse": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.005,
+          "2": 0.005,
+          "4": 0.01,
+          "8": 0.01,
+          "16": 0.01
+        },
+        "accuracy": 0.005,
+        "cond_acc_given_recall": 0.5,
+        "gold_given_ceiling": 0.095,
+        "leak_overlap_frac": 0.925,
+        "abstention_rate": 0.9,
+        "table_exhausted_rows": 0
+      },
+      "openbank": {
+        "unique": 15.99,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.095,
+        "leak_overlap_frac": 0.925,
+        "abstention_rate": 0.92,
+        "table_exhausted_rows": 0
+      }
+    },
+    {
+      "family": "cruxeval",
+      "control": {
+        "unique": 1.53,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.33,
+        "leak_overlap_frac": 0.28,
+        "abstention_rate": 0.965,
+        "table_exhausted_rows": 0
+      },
+      "diverse": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.33,
+        "leak_overlap_frac": 0.28,
+        "abstention_rate": 0.955,
+        "table_exhausted_rows": 0
+      },
+      "openbank": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.0,
+          "2": 0.02,
+          "4": 0.03,
+          "8": 0.035,
+          "16": 0.035
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": 0.0,
+        "gold_given_ceiling": 0.33,
+        "leak_overlap_frac": 0.28,
+        "abstention_rate": 0.965,
+        "table_exhausted_rows": 0
+      }
+    },
+    {
+      "family": "humaneval",
+      "control": {
+        "unique": 1.890625,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.40625,
+        "leak_overlap_frac": 0.0,
+        "abstention_rate": 0.9375,
+        "table_exhausted_rows": 0
+      },
+      "diverse": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.40625,
+        "leak_overlap_frac": 0.0,
+        "abstention_rate": 0.890625,
+        "table_exhausted_rows": 0
+      },
+      "openbank": {
+        "unique": 16.0,
+        "recall": {
+          "1": 0.0,
+          "2": 0.0,
+          "4": 0.0,
+          "8": 0.0,
+          "16": 0.0
+        },
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "gold_given_ceiling": 0.40625,
+        "leak_overlap_frac": 0.0,
+        "abstention_rate": 0.9375,
+        "table_exhausted_rows": 0
+      }
+    }
+  ],
+  "verdicts": {
+    "diverse": "Slot collapse is removed (mean unique 16.0 on all six families vs 1.18-2.68 for control) and sst2 recall@16 rises 0.665->1.0, but accuracy does NOT follow (sst2 0.59->0.57; gsm8k flat at 0.005; 0.0 on arc/hellaswag/cruxeval/humaneval). Diversity without gold-alignment buys coverage, not correctness.",
+    "openbank": "Honest failure: input->learned-prototype->phrase retrieval is diverse (unique ~16.0) but recall is ~0 on all families (cruxeval R@16=0.035 with conditional accuracy 0.0). Without the set-loss slot->target alignment, the learned bank does not find golds. Reported plainly as not working.",
+    "control": "Bit-identical replication of n01 (loss, recall, accuracy, unique all match): the comparison baseline is valid."
+  },
+  "colab_job_wall_seconds": {
+    "eval_control": 387.97316217422485,
+    "eval_diverse": 386.54286789894104,
+    "eval_openbank": 400.1984746456146,
+    "sim_control": 230.7966685295105,
+    "sim_diverse": 229.08798003196716,
+    "sim_openbank": 237.28001594543457
+  },
+  "note": "accuracy = open-table top-1 == gold; identical definition in all variants. gold_given_ceiling = frozen-encoder cosine over the supplied gold option set (recomputed per job). leak_audit = fraction of eval golds (normalized) already present in the train-only phrase inventory: overlap, not a leak of eval rows into training; inventory construction uses train rows only."
+}

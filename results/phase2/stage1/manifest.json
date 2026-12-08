@@ -1,0 +1,130 @@
+{
+  "compute_provenance": "dedicated Colab GPU compute",
+  "created_utc": "2026-12-07T02:13:05.697873+00:00",
+  "files": {
+    "dream_base_cruxeval_eval_T8_d5p4_s0.jsonl": {
+      "bytes": 85246,
+      "sha256": "661cbf64f2d5827278e73388259a16de2a537ee586ca9a21c337b03666dfdec6"
+    },
+    "dream_base_humaneval_eval_T4_d5p4_s0.jsonl": {
+      "bytes": 176312,
+      "sha256": "d2fd6be9b849c30dfa5873fac6e590ebe92832c8a43a13d75b3068fcfa5447b4"
+    },
+    "dream_base_humaneval_eval_T8_d5p4_s0.jsonl": {
+      "bytes": 180066,
+      "sha256": "72e8f5fd53bc8e2b20c0dbda8edd26d7edaf4859d66c87b3ae399d351a4ee912"
+    },
+    "latency_parity_pytorch.json": {
+      "bytes": 2830,
+      "sha256": "d7cdc91f0a223af91319e6f015be89bd54b4b02015626c528150b66a5c9f4694"
+    },
+    "summary_dream_base_s0.json": {
+      "bytes": 1208,
+      "sha256": "55a8c21d7d3fada32f8559ff55b3b3bda87f8840a107b36691fda61fe3395221"
+    }
+  },
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "Tesla T4 (CRUXEval/latency NF4) + NVIDIA RTX PRO 6000 G4 (HumanEval BF16)",
+    "gpu_vram_gb": "14.56 (Tesla T4) / 95.60 (NVIDIA RTX PRO 6000 G4)",
+    "gpu_vram_gb_by_sku": {
+      "NVIDIA RTX PRO 6000 (Colab G4)": 95.6,
+      "Tesla T4": 14.56
+    },
+    "peak_vram_allocated_gb": 9.662,
+    "python": "3.13.16",
+    "torch_version": "2.14.1+cu130"
+  },
+  "metadata": {
+    "historical_cumulative_wall_seconds": 1825.35,
+    "wall_seconds_note": "wall_seconds (1104.01s) is the exact sum of the 3 committed Dream-7B rollout JSONLs (868.52s T4 CRUXEval T=8 + 84.40s G4 HumanEval T=4 + 151.09s G4 HumanEval T=8); latency_parity_pytorch.json (1991.45s T4) is recorded in per_file_provenance.",
+    "per_file_provenance": {
+      "dream_base_cruxeval_eval_T8_d5p4_s0.jsonl": {
+        "gpu_name": "Tesla T4",
+        "gpu_vram_gb": 14.56,
+        "mean_wall_ms": 7618.6,
+        "median_wall_ms": 7144.25,
+        "n_completed": 114,
+        "precision_mode": "nf4_4bit"
+      },
+      "dream_base_humaneval_eval_T4_d5p4_s0.jsonl": {
+        "gpu_name": "NVIDIA RTX PRO 6000 (Colab G4)",
+        "mean_wall_ms": 1004.7,
+        "n_completed": 84,
+        "precision_mode": "bf16_native"
+      },
+      "dream_base_humaneval_eval_T8_d5p4_s0.jsonl": {
+        "gpu_name": "NVIDIA RTX PRO 6000 (Colab G4)",
+        "mean_wall_ms": 1798.7,
+        "median_wall_ms": 1627.85,
+        "n_completed": 84,
+        "precision_mode": "bf16_native"
+      },
+      "latency_parity_pytorch.json": {
+        "gpu_name": "Tesla T4",
+        "gpu_vram_gb": 14.56,
+        "precision_mode": "nf4_4bit",
+        "wall_seconds": 1991.45
+      }
+    },
+    "rollouts": {
+      "cruxeval_T8_d5p4_s0": {
+        "R@8": 0.0965,
+        "R@8_ci95": [
+          0.0492,
+          0.1661
+        ],
+        "family": "cruxeval",
+        "mean_unique": 7.57,
+        "mean_wall_ms": 7618.6,
+        "n_completed": 114,
+        "n_target": 150,
+        "seed": 0,
+        "split": "eval",
+        "steps_per_block": 8,
+        "top1_conf": 0.0351,
+        "top1_maj": 0.0263,
+        "use_d5p4": true
+      },
+      "humaneval_T4_d5p4_s0": {
+        "R@8": 0.2738,
+        "R@8_ci95": [
+          0.1821,
+          0.382
+        ],
+        "family": "humaneval",
+        "mean_unique": 7.821,
+        "mean_wall_ms": 1004.7,
+        "n_completed": 84,
+        "n_target": 84,
+        "seed": 0,
+        "split": "eval",
+        "steps_per_block": 4,
+        "top1_conf": 0.1905,
+        "top1_maj": 0.1071,
+        "use_d5p4": true
+      },
+      "humaneval_T8_d5p4_s0": {
+        "R@8": 0.369,
+        "R@8_ci95": [
+          0.2663,
+          0.4813
+        ],
+        "family": "humaneval",
+        "mean_unique": 7.738,
+        "mean_wall_ms": 1798.7,
+        "n_completed": 84,
+        "n_target": 84,
+        "seed": 0,
+        "split": "eval",
+        "steps_per_block": 8,
+        "top1_conf": 0.2024,
+        "top1_maj": 0.1548,
+        "use_d5p4": true
+      }
+    }
+  },
+  "schema_version": "candid_phase2_manifest_v1",
+  "stage": "stage1_dream_base",
+  "wall_seconds": 1104.01
+}

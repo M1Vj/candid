@@ -1,0 +1,97 @@
+{
+  "compute_provenance": "dedicated Colab GPU compute",
+  "created_utc": "2026-12-07T02:13:05.695358+00:00",
+  "files": {
+    "closed_arc_challenge_candid_firewall_s0.json": {
+      "bytes": 12642,
+      "sha256": "c80bb31b8f7071248a468effd8aab018c7359ed16128fa29d79fa26a0417750b"
+    },
+    "closed_arc_challenge_k1_baseline_s0.json": {
+      "bytes": 12638,
+      "sha256": "6c271b0305da52967b317954cf171b43f03b0c62b6c17a0ad8b53b3677bab3f6"
+    },
+    "closed_sst2_candid_firewall_s0.json": {
+      "bytes": 10573,
+      "sha256": "81b57320783506303e42021a9fbcf3746ba457cf36ce59f07e769c3ef8409095"
+    },
+    "closed_sst2_k1_baseline_s0.json": {
+      "bytes": 10584,
+      "sha256": "dc4c64490c5067468b1cef9f138cea40e060dbbfb6fea9c8da8262ce739f4d5e"
+    },
+    "closed_sst2_wo_amcl_s0.json": {
+      "bytes": 10525,
+      "sha256": "4e9e2693a70344969f70c77dbce3f78c424568cd118018078130a9f27c8858bf"
+    },
+    "closed_sst2_wo_stop_grad_s0.json": {
+      "bytes": 10569,
+      "sha256": "e348e00d03f3c742f4676f5224c7d6e7138d6386f86f4c40d623edad0624a7ff"
+    },
+    "phrasetable_sst2_s0.json": {
+      "bytes": 102589,
+      "sha256": "f6d307334694f8ff2d1cdf0d7cdd65b3f34d3904ec7dd9e75e2d0a4bb964cbfe"
+    },
+    "stage0_firewall_summary.json": {
+      "bytes": 39274,
+      "sha256": "ff280f3c82e981a5a372f0ae05332c91e4e1b5b552c521471b08ff98cfca4a61"
+    }
+  },
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "gpu_vram_gb": 14.56,
+    "peak_vram_allocated_gb": 7.997,
+    "python": "3.13.16",
+    "torch_version": "2.14.1+cu130"
+  },
+  "metadata": {
+    "families": [
+      "sst2",
+      "arc_challenge",
+      "gsm8k"
+    ],
+    "per_file_provenance": {
+      "closed_arc_challenge_candid_firewall_s0.json": {
+        "gpu_name": "Tesla T4",
+        "gpu_vram_gb": 14.56,
+        "wall_seconds": 1169.58
+      },
+      "closed_arc_challenge_k1_baseline_s0.json": {
+        "gpu_name": "Tesla T4",
+        "gpu_vram_gb": 14.56,
+        "wall_seconds": 1040.78
+      },
+      "closed_sst2_candid_firewall_s0.json": {
+        "gpu_name": "Tesla T4",
+        "gpu_vram_gb": 14.56,
+        "wall_seconds": 571.9
+      },
+      "closed_sst2_k1_baseline_s0.json": {
+        "gpu_name": "Tesla T4",
+        "gpu_vram_gb": 14.56,
+        "wall_seconds": 459.66
+      },
+      "closed_sst2_wo_amcl_s0.json": {
+        "gpu_name": "Tesla T4",
+        "gpu_vram_gb": 14.56,
+        "wall_seconds": 570.48
+      },
+      "closed_sst2_wo_stop_grad_s0.json": {
+        "gpu_name": "Tesla T4",
+        "gpu_vram_gb": 14.56,
+        "wall_seconds": 571.28
+      },
+      "phrasetable_sst2_s0.json": {
+        "gpu_name": "Tesla T4",
+        "gpu_vram_gb": 14.56,
+        "wall_seconds": 240.46
+      }
+    },
+    "seeds": [
+      0
+    ],
+    "unconfounded_ver_mem_attn": true
+  },
+  "schema_version": "candid_phase2_manifest_v1",
+  "stage": "stage0_firewall",
+  "wall_seconds": 2712.78
+}

@@ -1,0 +1,82 @@
+{
+  "nli_results": {
+    "qwen25_vllm_arc_challenge_cal_s0.jsonl": {
+      "R@8_sem": 0.2742,
+      "R@8_sem_ci95": [
+        0.2245,
+        0.3286
+      ],
+      "audit_sample_n": 100,
+      "family": "arc_challenge",
+      "n": 299,
+      "n_target": 299,
+      "source_file": "qwen25_vllm_arc_challenge_cal_s0.jsonl",
+      "top1_conf_sem": 0.2174
+    },
+    "qwen25_vllm_arc_challenge_dev_s0.jsonl": {
+      "R@8_sem": 0.275,
+      "R@8_sem_ci95": [
+        0.2144,
+        0.3424
+      ],
+      "audit_sample_n": 100,
+      "family": "arc_challenge",
+      "n": 200,
+      "n_target": 200,
+      "source_file": "qwen25_vllm_arc_challenge_dev_s0.jsonl",
+      "top1_conf_sem": 0.2
+    },
+    "qwen25_vllm_arc_challenge_eval_s0.jsonl": {
+      "R@8_sem": 0.2732,
+      "R@8_sem_ci95": [
+        0.2478,
+        0.2998
+      ],
+      "audit_sample_n": 100,
+      "family": "arc_challenge",
+      "n": 1164,
+      "n_target": 1164,
+      "source_file": "qwen25_vllm_arc_challenge_eval_s0.jsonl",
+      "top1_conf_sem": 0.207
+    },
+    "qwen25_vllm_hellaswag_cal_s0.jsonl": {
+      "R@8_sem": 0.004,
+      "R@8_sem_ci95": [
+        0.0005,
+        0.0144
+      ],
+      "audit_sample_n": 100,
+      "family": "hellaswag",
+      "n": 500,
+      "n_target": 500,
+      "source_file": "qwen25_vllm_hellaswag_cal_s0.jsonl",
+      "top1_conf_sem": 0.0
+    },
+    "qwen25_vllm_hellaswag_dev_s0.jsonl": {
+      "R@8_sem": 0.006,
+      "R@8_sem_ci95": [
+        0.0012,
+        0.0174
+      ],
+      "audit_sample_n": 100,
+      "family": "hellaswag",
+      "n": 500,
+      "n_target": 500,
+      "source_file": "qwen25_vllm_hellaswag_dev_s0.jsonl",
+      "top1_conf_sem": 0.002
+    },
+    "qwen25_vllm_hellaswag_eval_s0.jsonl": {
+      "R@8_sem": 0.0413,
+      "R@8_sem_ci95": [
+        0.0318,
+        0.0527
+      ],
+      "audit_sample_n": 100,
+      "family": "hellaswag",
+      "n": 1500,
+      "n_target": 1500,
+      "source_file": "qwen25_vllm_hellaswag_eval_s0.jsonl",
+      "top1_conf_sem": 0.0153
+    }
+  }
+}

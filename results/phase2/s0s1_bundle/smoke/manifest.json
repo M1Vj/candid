@@ -1,0 +1,28 @@
+{
+  "compute_provenance": "dedicated Colab GPU compute",
+  "created_utc": "2026-12-05T06:53:03.255885+00:00",
+  "files": {
+    "mbpp_dedup_log.json": {
+      "bytes": 5454,
+      "sha256": "46b4cc0e359744ede7303eeeb2bc5feec94a0dbe1cea4911ebd7dc51a80c1993"
+    },
+    "stage0_smoke_report.json": {
+      "bytes": 5390,
+      "sha256": "f450fd63be3ae3dafe17a328fecf0b4be162210a21f0bff297d5b0d1196126cb"
+    }
+  },
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "gpu_vram_gb": 14.56,
+    "peak_vram_allocated_gb": 6.284,
+    "python": "3.13.16",
+    "torch_version": "2.14.1+cu130"
+  },
+  "metadata": {
+    "smoke_passed": true
+  },
+  "schema_version": "candid_phase2_manifest_v1",
+  "stage": "stage0_smoke",
+  "wall_seconds": 479.55
+}

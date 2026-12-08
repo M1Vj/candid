@@ -1,0 +1,219 @@
+{
+  "families": {
+    "sst2": {
+      "one_pass": {
+        "recall": 0.665,
+        "accuracy": 0.59,
+        "cond_acc_given_recall": 0.8872180451127819,
+        "ece": 0.40390344350409196,
+        "brier": 0.40645777059441157,
+        "abstention_rate": 0.01,
+        "n_hits": 133,
+        "n": 200
+      },
+      "two_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.06251838102427427,
+        "brier": 0.003908548017026613,
+        "abstention_rate": 1.0,
+        "n_hits": 0,
+        "n": 200
+      },
+      "gold_given": {
+        "recall": 1.0,
+        "accuracy": 0.495,
+        "cond_acc_given_recall": 0.495,
+        "ece": 0.005540849191079333,
+        "brier": 0.25000067731206116,
+        "abstention_rate": 0.4,
+        "n_hits": 200,
+        "n": 200
+      }
+    },
+    "arc_challenge": {
+      "one_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.9375162768572555,
+        "brier": 0.9022290624836502,
+        "abstention_rate": 0.115,
+        "n_hits": 0,
+        "n": 200
+      },
+      "two_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.06252528389799818,
+        "brier": 0.003909411267719257,
+        "abstention_rate": 1.0,
+        "n_hits": 0,
+        "n": 200
+      },
+      "gold_given": {
+        "recall": 1.0,
+        "accuracy": 0.27,
+        "cond_acc_given_recall": 0.27,
+        "ece": 0.017626088161328612,
+        "brier": 0.19805678802743998,
+        "abstention_rate": 1.0,
+        "n_hits": 200,
+        "n": 200
+      }
+    },
+    "hellaswag": {
+      "one_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.8968691439716542,
+        "brier": 0.840267114676291,
+        "abstention_rate": 0.18,
+        "n_hits": 0,
+        "n": 200
+      },
+      "two_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.06252066220729127,
+        "brier": 0.003908833286372274,
+        "abstention_rate": 1.0,
+        "n_hits": 0,
+        "n": 200
+      },
+      "gold_given": {
+        "recall": 1.0,
+        "accuracy": 0.255,
+        "cond_acc_given_recall": 0.255,
+        "ece": 0.024971267756551493,
+        "brier": 0.19005139365764742,
+        "abstention_rate": 1.0,
+        "n_hits": 200,
+        "n": 200
+      }
+    },
+    "gsm8k": {
+      "one_pass": {
+        "recall": 0.005,
+        "accuracy": 0.005,
+        "cond_acc_given_recall": 1.0,
+        "ece": 0.911298503949727,
+        "brier": 0.8704185107832149,
+        "abstention_rate": 0.16,
+        "n_hits": 1,
+        "n": 200
+      },
+      "two_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.06257991031114055,
+        "brier": 0.003916245542671687,
+        "abstention_rate": 1.0,
+        "n_hits": 0,
+        "n": 200
+      },
+      "gold_given": {
+        "recall": 1.0,
+        "accuracy": 0.095,
+        "cond_acc_given_recall": 0.095,
+        "ece": 0.11021671167819677,
+        "brier": 0.09851980783229061,
+        "abstention_rate": 1.0,
+        "n_hits": 200,
+        "n": 200
+      }
+    },
+    "cruxeval": {
+      "one_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.9184498401160143,
+        "brier": 0.878062454748289,
+        "abstention_rate": 0.16,
+        "n_hits": 0,
+        "n": 200
+      },
+      "two_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.0625279955168956,
+        "brier": 0.003909750369156532,
+        "abstention_rate": 1.0,
+        "n_hits": 0,
+        "n": 200
+      },
+      "gold_given": {
+        "recall": 1.0,
+        "accuracy": 0.33,
+        "cond_acc_given_recall": 0.33,
+        "ece": 0.037689715954151125,
+        "brier": 0.22020402452159527,
+        "abstention_rate": 1.0,
+        "n_hits": 200,
+        "n": 200
+      }
+    },
+    "humaneval": {
+      "one_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.9227288398981348,
+        "brier": 0.8830689485609018,
+        "abstention_rate": 0.15625,
+        "n_hits": 0,
+        "n": 64
+      },
+      "two_pass": {
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "cond_acc_given_recall": null,
+        "ece": 0.06252353997328117,
+        "brier": 0.003909193137900469,
+        "abstention_rate": 1.0,
+        "n_hits": 0,
+        "n": 64
+      },
+      "gold_given": {
+        "recall": 1.0,
+        "accuracy": 0.40625,
+        "cond_acc_given_recall": 0.40625,
+        "ece": 0.05139260150469365,
+        "brier": 0.23436296761362463,
+        "abstention_rate": 1.0,
+        "n_hits": 64,
+        "n": 64
+      }
+    }
+  },
+  "mean_over_families_at_16": {
+    "one_pass": {
+      "recall": 0.11166666666666668,
+      "accuracy": 0.09916666666666667,
+      "ece": 0.8317943413828127,
+      "brier": 0.7967506436411265,
+      "abstention_rate": 0.13020833333333334
+    },
+    "two_pass": {
+      "recall": 0.0,
+      "accuracy": 0.0,
+      "ece": 0.0625326288218135,
+      "brier": 0.003910330270141139,
+      "abstention_rate": 1.0
+    },
+    "gold_given": {
+      "recall": 1.0,
+      "accuracy": 0.30854166666666666,
+      "ece": 0.04123953904100017,
+      "brier": 0.19853260982744317,
+      "abstention_rate": 0.9
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "compute_provenance": "dedicated Colab GPU compute",
+  "created_utc": "2026-12-06T10:51:23.187292+00:00",
+  "files": {
+    "nli_audit_arc_challenge_100.json": {
+      "bytes": 70927,
+      "sha256": "52e873b878fb4f3aaa7290f8382e71bf00adeb64cd397e22e3c1116f4769d71a"
+    },
+    "nli_audit_hellaswag_100.json": {
+      "bytes": 165601,
+      "sha256": "21d554d0f19d7db3f71f9ee8f904c34b4f85fdee5cd71b8bb3159b0d923d68b2"
+    },
+    "nli_scored_qwen25_vllm_arc_challenge_cal_s0.jsonl": {
+      "bytes": 458959,
+      "sha256": "c0a2bba72757046d95da84cce96be069029408fa027c5d4e19388756dc5ba7f5"
+    },
+    "nli_scored_qwen25_vllm_arc_challenge_dev_s0.jsonl": {
+      "bytes": 311004,
+      "sha256": "e895ae09f8bc5c2a45db3480e029249f7f5aaa61c2a8799b3172c7891fc03b5a"
+    },
+    "nli_scored_qwen25_vllm_arc_challenge_eval_s0.jsonl": {
+      "bytes": 1833620,
+      "sha256": "38db21c3f567e6db74f2af2a41fe2320a658ad03a2178780b0e87d6f5aa5766e"
+    },
+    "nli_scored_qwen25_vllm_hellaswag_cal_s0.jsonl": {
+      "bytes": 1451154,
+      "sha256": "541e406c1c8e4aa49b1e7c56af08668adb8b6275cbb60254fa5fe8499d88daf7"
+    },
+    "nli_scored_qwen25_vllm_hellaswag_dev_s0.jsonl": {
+      "bytes": 1497372,
+      "sha256": "5ede6eee238a356c4f00b68cf09275a0e6a3a927148d71b41a67e9cb47c85f84"
+    },
+    "nli_scored_qwen25_vllm_hellaswag_eval_s0.jsonl": {
+      "bytes": 5190039,
+      "sha256": "62d51514fe564a324f0023e1e00962dac909b4611ba8542b89687e649ea1136c"
+    },
+    "stage3_nli_summary.json": {
+      "bytes": 2015,
+      "sha256": "a6b16bf4b0e2e4e413526a578e29202965ae28c8afb49af7a6bbe9aacd7d1c27"
+    }
+  },
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "NVIDIA A100-SXM4-40GB",
+    "gpu_vram_gb": 39.49,
+    "peak_vram_allocated_gb": 4.246,
+    "python": "3.13.16",
+    "torch_version": "2.14.1+cu130"
+  },
+  "metadata": {
+    "nli_results": {
+      "qwen25_vllm_arc_challenge_cal_s0.jsonl": {
+        "R@8_sem": 0.2742,
+        "R@8_sem_ci95": [
+          0.2245,
+          0.3286
+        ],
+        "audit_sample_n": 100,
+        "family": "arc_challenge",
+        "n": 299,
+        "n_target": 299,
+        "source_file": "qwen25_vllm_arc_challenge_cal_s0.jsonl",
+        "top1_conf_sem": 0.2174
+      },
+      "qwen25_vllm_arc_challenge_dev_s0.jsonl": {
+        "R@8_sem": 0.275,
+        "R@8_sem_ci95": [
+          0.2144,
+          0.3424
+        ],
+        "audit_sample_n": 100,
+        "family": "arc_challenge",
+        "n": 200,
+        "n_target": 200,
+        "source_file": "qwen25_vllm_arc_challenge_dev_s0.jsonl",
+        "top1_conf_sem": 0.2
+      },
+      "qwen25_vllm_arc_challenge_eval_s0.jsonl": {
+        "R@8_sem": 0.2732,
+        "R@8_sem_ci95": [
+          0.2478,
+          0.2998
+        ],
+        "audit_sample_n": 100,
+        "family": "arc_challenge",
+        "n": 1164,
+        "n_target": 1164,
+        "source_file": "qwen25_vllm_arc_challenge_eval_s0.jsonl",
+        "top1_conf_sem": 0.207
+      },
+      "qwen25_vllm_hellaswag_cal_s0.jsonl": {
+        "R@8_sem": 0.004,
+        "R@8_sem_ci95": [
+          0.0005,
+          0.0144
+        ],
+        "audit_sample_n": 100,
+        "family": "hellaswag",
+        "n": 500,
+        "n_target": 500,
+        "source_file": "qwen25_vllm_hellaswag_cal_s0.jsonl",
+        "top1_conf_sem": 0.0
+      },
+      "qwen25_vllm_hellaswag_dev_s0.jsonl": {
+        "R@8_sem": 0.006,
+        "R@8_sem_ci95": [
+          0.0012,
+          0.0174
+        ],
+        "audit_sample_n": 100,
+        "family": "hellaswag",
+        "n": 500,
+        "n_target": 500,
+        "source_file": "qwen25_vllm_hellaswag_dev_s0.jsonl",
+        "top1_conf_sem": 0.002
+      },
+      "qwen25_vllm_hellaswag_eval_s0.jsonl": {
+        "R@8_sem": 0.0413,
+        "R@8_sem_ci95": [
+          0.0318,
+          0.0527
+        ],
+        "audit_sample_n": 100,
+        "family": "hellaswag",
+        "n": 1500,
+        "n_target": 1500,
+        "source_file": "qwen25_vllm_hellaswag_eval_s0.jsonl",
+        "top1_conf_sem": 0.0153
+      }
+    }
+  },
+  "schema_version": "candid_phase2_manifest_v1",
+  "stage": "stage3_nli",
+  "wall_seconds": 508.68
+}

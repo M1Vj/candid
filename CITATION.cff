@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use CANDID (Phase 1 or Phase 2), please cite this repository."
+title: "CANDID: Gradient-Firewalled Option-Generating Decision Models with Dual-Certified Open-Set Risk Control"
+abstract: >-
+  CANDID is an open-source research codebase and pre-registered evaluation suite
+  for option-generating decision models. Phase 1 establishes the two-factor
+  recall-vs-ranking decomposition across six benchmark families (14,369 full-split
+  rows) and diagnoses the Recall-vs-Alignment Paradox and Open-Set Miss Collapse.
+  Phase 2 introduces CANDID-Firewall (decoupled option proposal with annealed
+  Multiple-Choice Learning, a strict stop-gradient firewall, and an explicitly
+  supervised Null-Slot), parameter-matched 7.62B few-step block diffusion
+  (Fast-dLLM prefix cache with incremental Cholesky D5P4 pruning) against
+  autoregressive Best-of-K, execution-verified reward-masked DQO with out-of-fold
+  GenRM verification, and dual-certified open-set risk control (OS-CRC and OS-LTT).
+type: software
+authors:
+  - family-names: "Mabansag"
+    given-names: "Vj Formaran"
+    alias: "M1Vj"
+    orcid: "https://orcid.org/0009-0003-3716-3129"
+    affiliation: "Visayas State University, Department of Computer Science and Technology"
+repository-code: "https://github.com/M1Vj/candid"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-07"
+keywords:
+  - decision models
+  - option generation
+  - gradient firewall
+  - diffusion language models
+  - conformal risk control
+  - learn then test
+  - abstention
+  - open-set calibration

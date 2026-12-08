@@ -1,0 +1,230 @@
+{
+  "compute_provenance": "local CPU replay over Colab GPU artifacts",
+  "created_utc": "2026-12-07T05:41:58.233363+00:00",
+  "files": {
+    "calibration_arc_challenge.json": {
+      "bytes": 19445,
+      "sha256": "f09cc416891d53e7f632478e30058bc25a15295471e3a157f8618abb73ae9ff2"
+    },
+    "calibration_arc_challenge_s0.json": {
+      "bytes": 19445,
+      "sha256": "f09cc416891d53e7f632478e30058bc25a15295471e3a157f8618abb73ae9ff2"
+    },
+    "calibration_cruxeval.json": {
+      "bytes": 17977,
+      "sha256": "110d91000cb2803b13c0254adc0886f43b3ab857b1a54886c766d5f4795701df"
+    },
+    "calibration_cruxeval_s0.json": {
+      "bytes": 17977,
+      "sha256": "110d91000cb2803b13c0254adc0886f43b3ab857b1a54886c766d5f4795701df"
+    },
+    "calibration_gsm8k.json": {
+      "bytes": 20070,
+      "sha256": "16fd54774de31306e1fa3ee68077f55dc2ca7093bafd8021225d216017f87527"
+    },
+    "calibration_gsm8k_s0.json": {
+      "bytes": 20070,
+      "sha256": "16fd54774de31306e1fa3ee68077f55dc2ca7093bafd8021225d216017f87527"
+    },
+    "calibration_hellaswag.json": {
+      "bytes": 18925,
+      "sha256": "551713a75115e2dcd311bcee48d40d7680bcbf13dcab3895076c00244e4db2b9"
+    },
+    "calibration_hellaswag_s0.json": {
+      "bytes": 18925,
+      "sha256": "551713a75115e2dcd311bcee48d40d7680bcbf13dcab3895076c00244e4db2b9"
+    },
+    "calibration_humaneval.json": {
+      "bytes": 19019,
+      "sha256": "aa74869ecba4719f918eefb54a0eff5962ba34fb00de9a4f775621331349353c"
+    },
+    "calibration_humaneval_s0.json": {
+      "bytes": 19019,
+      "sha256": "aa74869ecba4719f918eefb54a0eff5962ba34fb00de9a4f775621331349353c"
+    },
+    "calibration_sst2.json": {
+      "bytes": 19354,
+      "sha256": "2094321ca25831ac33fa1e230c07ca88b831265165c75250e4c31a565b2a75fe"
+    },
+    "calibration_sst2_s0.json": {
+      "bytes": 19354,
+      "sha256": "2094321ca25831ac33fa1e230c07ca88b831265165c75250e4c31a565b2a75fe"
+    },
+    "stage3_calibration_summary.json": {
+      "bytes": 130854,
+      "sha256": "7e7ef77ad0ad6472f39b911547b2d8d53550b0cd36a3b4c7cbb4637679b23831"
+    },
+    "stage3a_firewall/stage3a_arc_challenge_candid_firewall_s0.json": {
+      "bytes": 74223,
+      "sha256": "c1477fb4221e3ac4241a0514bdcd31c845bb807b338bbd0bcffd2f498ec1ef2c"
+    },
+    "stage3a_firewall/stage3a_arc_challenge_candid_firewall_s1.json": {
+      "bytes": 74277,
+      "sha256": "37bf85dfded1f55bf12bc12319fbd7cd9bcc0af328f9c02d5b26eeeeac2057e5"
+    },
+    "stage3a_firewall/stage3a_arc_challenge_candid_firewall_s2.json": {
+      "bytes": 76949,
+      "sha256": "0a4138c48b27a7c20f3dfa5aa2fe73169f52931191d44b524cccd754bddf558a"
+    },
+    "stage3a_firewall/stage3a_arc_challenge_wo_stop_grad_s0.json": {
+      "bytes": 74348,
+      "sha256": "5c097db84b3fb478f8117291b315e494de7714bd9f77d3e072f6910b37d7ced3"
+    },
+    "stage3a_firewall/stage3a_arc_challenge_wo_stop_grad_s1.json": {
+      "bytes": 74221,
+      "sha256": "2e4dc2260b46d6c61781770e6e90a1ca800e7d187440cf9f8ff0de13318c5160"
+    },
+    "stage3a_firewall/stage3a_arc_challenge_wo_stop_grad_s2.json": {
+      "bytes": 76973,
+      "sha256": "31ff2bffea189556a2063e94371ae9ff425596c6d3473b763de44762a6c7e144"
+    },
+    "stage3a_firewall/stage3a_cruxeval_candid_firewall_s0.json": {
+      "bytes": 39101,
+      "sha256": "509b106c5f3e1c08054e703e2e4f55a6a3a545b1314ccf71ac88ab19bea184ac"
+    },
+    "stage3a_firewall/stage3a_cruxeval_candid_firewall_s1.json": {
+      "bytes": 39070,
+      "sha256": "134278930bb7774486fb68491054996d724292bff00e5d2e64566dd2cf9ad4b7"
+    },
+    "stage3a_firewall/stage3a_cruxeval_candid_firewall_s2.json": {
+      "bytes": 41716,
+      "sha256": "cb208c2f3110e67b957d40a9e3cd17600bda7ce7141395ca1874ea4765c2f1e9"
+    },
+    "stage3a_firewall/stage3a_cruxeval_wo_stop_grad_s0.json": {
+      "bytes": 39221,
+      "sha256": "2c270faa2d5f24e4388ed429da9b2a15d2fe8cb065ab5711ae80bf5a9b3c562c"
+    },
+    "stage3a_firewall/stage3a_cruxeval_wo_stop_grad_s1.json": {
+      "bytes": 39030,
+      "sha256": "b424348a0f2b5584361d80dbb0e0561bc938fa8709e4dd438c5fd3d3b1041723"
+    },
+    "stage3a_firewall/stage3a_cruxeval_wo_stop_grad_s2.json": {
+      "bytes": 41644,
+      "sha256": "6e344baf05b93c378cb525f2cc826f196017518a9031df91181af1f6761cf0c2"
+    },
+    "stage3a_firewall/stage3a_gsm8k_candid_firewall_s0.json": {
+      "bytes": 84062,
+      "sha256": "9d85f173fc816fe83a2a4ce74809431542c4c11c334ee8542c9a40fd879df852"
+    },
+    "stage3a_firewall/stage3a_gsm8k_candid_firewall_s1.json": {
+      "bytes": 84066,
+      "sha256": "dc4c22955cbd2c7abe186db80314a697bc975a3bdea7f269163bbdf5ba30420a"
+    },
+    "stage3a_firewall/stage3a_gsm8k_candid_firewall_s2.json": {
+      "bytes": 84090,
+      "sha256": "2c8800c01e7dcb06e30d99504df3d86e23dd90b8720dc8ee8fffc38c9f4e980d"
+    },
+    "stage3a_firewall/stage3a_gsm8k_wo_stop_grad_s0.json": {
+      "bytes": 84078,
+      "sha256": "6d8fc9cb63750718a4e346d72973441a5090a5e493c734866bfa5680ae0e8bf2"
+    },
+    "stage3a_firewall/stage3a_gsm8k_wo_stop_grad_s1.json": {
+      "bytes": 84042,
+      "sha256": "cbfa1beecf0dd33dbefc11d9af1772ed05c06f91d296df88ad5b63f50e74f020"
+    },
+    "stage3a_firewall/stage3a_gsm8k_wo_stop_grad_s2.json": {
+      "bytes": 84056,
+      "sha256": "b321ab5d70b27d5f9ef4302fb1664ab88b861f141474b64ae23104d1073d37a5"
+    },
+    "stage3a_firewall/stage3a_hellaswag_candid_firewall_s0.json": {
+      "bytes": 474073,
+      "sha256": "86a5218c491bf7cbd4a329a54f1559a398c1943addcc299abfdf76af5242a61b"
+    },
+    "stage3a_firewall/stage3a_hellaswag_candid_firewall_s1.json": {
+      "bytes": 474102,
+      "sha256": "76c5413d4ea55c23bbdd253d9e81220f12f2ecd650bfcc5fa722ed4ac37067a4"
+    },
+    "stage3a_firewall/stage3a_hellaswag_candid_firewall_s2.json": {
+      "bytes": 474080,
+      "sha256": "665be2d4609a028459d43eba272c256d37f5af45f637cde48b25fb8c1ce9fd70"
+    },
+    "stage3a_firewall/stage3a_hellaswag_wo_stop_grad_s0.json": {
+      "bytes": 474098,
+      "sha256": "6d403034ad382317da0448ad5e62e195f4ed41961091737584d01eb3bc86f239"
+    },
+    "stage3a_firewall/stage3a_hellaswag_wo_stop_grad_s1.json": {
+      "bytes": 474076,
+      "sha256": "50a6bb601f0d3b68e47f03ac3376fcd1210d4b7316dac29d58282c72f02d373d"
+    },
+    "stage3a_firewall/stage3a_hellaswag_wo_stop_grad_s2.json": {
+      "bytes": 474101,
+      "sha256": "b4940ad770a2737854490c1c07d8588bd304a7f1fe5193b257f1fe33683eaeac"
+    },
+    "stage3a_firewall/stage3a_humaneval_candid_firewall_s0.json": {
+      "bytes": 25296,
+      "sha256": "eb029a81b1dcbc2168aef018cf9b9e5ffd36ec0e65fe818a75366464dabb8987"
+    },
+    "stage3a_firewall/stage3a_humaneval_candid_firewall_s1.json": {
+      "bytes": 25137,
+      "sha256": "48cac9d481eb09a695c88a846b1181b352db14e0f7ca105956dfc68d0b7937a7"
+    },
+    "stage3a_firewall/stage3a_humaneval_candid_firewall_s2.json": {
+      "bytes": 27548,
+      "sha256": "1f119f21be6b089d4e7b511ce57dd44a767aa94cf9533932727b1bd88d7db275"
+    },
+    "stage3a_firewall/stage3a_humaneval_wo_stop_grad_s0.json": {
+      "bytes": 25170,
+      "sha256": "1ea5093b398ec3c0fdaa73b37f4edc0ae938e2f3a876eef3d11b46494dd75e5e"
+    },
+    "stage3a_firewall/stage3a_humaneval_wo_stop_grad_s1.json": {
+      "bytes": 24808,
+      "sha256": "328e637257de955326ed748a09412cb6be33023195b080e2a79d546deb6fb8ae"
+    },
+    "stage3a_firewall/stage3a_humaneval_wo_stop_grad_s2.json": {
+      "bytes": 27505,
+      "sha256": "225dabc0684b9e7e56d33c1c73452e606f4304930c77b6a62f9042d100021a30"
+    },
+    "stage3a_firewall/stage3a_sst2_candid_firewall_s0.json": {
+      "bytes": 64060,
+      "sha256": "b13aa2c77fb0078c3eec0c75dab8d654a4a8dd78bbde3cba8acbd4f5cf847d24"
+    },
+    "stage3a_firewall/stage3a_sst2_candid_firewall_s1.json": {
+      "bytes": 63760,
+      "sha256": "41fa708b96d48cb53e258bf5b482e0739e0ed71d31f24ee9257ef2109be48224"
+    },
+    "stage3a_firewall/stage3a_sst2_candid_firewall_s2.json": {
+      "bytes": 64282,
+      "sha256": "8a45df1ec69af85d63f410cf1b95a0d9b407b80b87fdbaf2850728ee3ce32b88"
+    },
+    "stage3a_firewall/stage3a_sst2_wo_stop_grad_s0.json": {
+      "bytes": 63875,
+      "sha256": "3093d4fe6893d2c3dd3acb6e56b3b75d8a6a516f3bf2425e7fbd9e819dd5d5cc"
+    },
+    "stage3a_firewall/stage3a_sst2_wo_stop_grad_s1.json": {
+      "bytes": 64092,
+      "sha256": "61475b961092e10deeeae8dca4387e2e69637d5616aa2f63342b65a283ec2b81"
+    },
+    "stage3a_firewall/stage3a_sst2_wo_stop_grad_s2.json": {
+      "bytes": 63992,
+      "sha256": "a0ea708eaef97dffa9cb4b16a812f20578cba245052964d88a7fd7bd58d44e5d"
+    },
+    "stage3a_firewall/stage3a_summary.json": {
+      "bytes": 996595,
+      "sha256": "20b397d2a52702dce32dcfc01723ee8417fb5102a5bb45687383a23b2186186f"
+    }
+  },
+  "hardware": {
+    "cuda_available": false,
+    "gpu_name": "cpu",
+    "gpu_vram_gb": 0.0,
+    "python": "3.14.10",
+    "torch_version": "2.11.0"
+  },
+  "metadata": {
+    "nli_results": {},
+    "stage3b_calibration": {
+      "families_evaluated": [
+        "sst2",
+        "arc_challenge",
+        "hellaswag",
+        "gsm8k",
+        "cruxeval",
+        "humaneval"
+      ],
+      "families_missing": []
+    }
+  },
+  "schema_version": "candid_phase2_manifest_v1",
+  "stage": "stage3b_calibration",
+  "wall_seconds": 22.8
+}

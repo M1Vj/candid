@@ -1,0 +1,70 @@
+{
+  "eval_scores": {
+    "dream_base_cruxeval_eval_T8_d5p4_s0.jsonl": {
+      "delta_genrm_vs_conf": 0.0088,
+      "delta_genrm_vs_maj": 0.0175,
+      "genrm_overhead_pct_a100_bf16_cross_sku": null,
+      "genrm_overhead_pct_t4_nf4_matched": 30.29,
+      "k_candidates": 8,
+      "n": 114,
+      "n_target": 114,
+      "passes_15pct_overhead_gate_t4_nf4": false,
+      "ref_gen_ms": 7144.25,
+      "ref_gen_sku": "Tesla T4 (NF4)",
+      "top1_conf": 0.0351,
+      "top1_genrm": 0.0439,
+      "top1_maj": 0.0263
+    },
+    "dream_base_humaneval_eval_T8_d5p4_s0.jsonl": {
+      "cross_sku_overhead_note": "Cross-SKU same-precision (A100-SXM4-40GB BF16 GenRM 245.16 ms vs. RTX PRO 6000 G4 BF16 HumanEval T=8 1627.85 ms) reference ratio is 15.06%; not same-SKU matched.",
+      "delta_genrm_vs_conf": 0.0595,
+      "delta_genrm_vs_maj": 0.1071,
+      "genrm_overhead_pct_bf16_humaneval_T8": 15.06,
+      "k_candidates": 8,
+      "n": 84,
+      "n_target": 84,
+      "passes_15pct_overhead_gate_bf16": false,
+      "precision_class_matched_for_overhead": true,
+      "ref_gen_ms": 1627.85,
+      "ref_gen_sku": "NVIDIA RTX PRO 6000 G4 (BF16)",
+      "sku_matched_for_overhead": false,
+      "top1_conf": 0.2024,
+      "top1_genrm": 0.2619,
+      "top1_maj": 0.1548
+    },
+    "qwen25_vllm_gsm8k_eval_s0.jsonl": {
+      "delta_genrm_vs_conf": 0.07,
+      "delta_genrm_vs_maj": 0.005,
+      "genrm_overhead_pct": null,
+      "k_candidates": 8,
+      "n": 200,
+      "n_target": 200,
+      "passes_15pct_overhead_gate": null,
+      "ref_gen_ms": null,
+      "ref_gen_sku": "NVIDIA A100-SXM4-40GB (vLLM BF16)",
+      "top1_conf": 0.75,
+      "top1_genrm": 0.82,
+      "top1_maj": 0.815
+    }
+  },
+  "genrm_k8_batch_p50_ms": 2164.18,
+  "genrm_k8_batch_p50_ms_a100_bf16": 245.16,
+  "genrm_k8_batch_p50_ms_t4_nf4": 2164.18,
+  "genrm_lora_dir": "genrm_lora_s0",
+  "genrm_overhead_pct_a100_bf16": null,
+  "genrm_overhead_pct_bf16_humaneval_T8": 15.06,
+  "genrm_overhead_pct_t4_nf4_cruxeval_T8": 30.29,
+  "genrm_overhead_pct_t4_nf4_tok64_T8": 15.54,
+  "genrm_overhead_pct_t4_nf4_tok256_T8": 6.56,
+  "n_balanced_genrm_pairs": 344,
+  "n_oof_prompts": 129,
+  "natural_oof_miss_rate": 0.5349,
+  "oof_corpus_families": {
+    "cruxeval": 0,
+    "gsm8k": 129,
+    "mbpp": 0
+  },
+  "passes_15pct_overhead_gate_a100_bf16": false,
+  "passes_15pct_overhead_gate_t4_nf4_cruxeval_T8": false,
+  "seed": 0
+}

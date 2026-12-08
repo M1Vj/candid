@@ -1,0 +1,55 @@
+{
+  "compute_provenance": "dedicated Colab GPU compute",
+  "created_utc": "2026-12-05T10:03:49.686882+00:00",
+  "files": {
+    "lora_reward_masked_dqo_s0/README.md": {
+      "bytes": 5104,
+      "sha256": "4888895b56d1273647827474e3da5f8056bf7517f089499353bea35fef97d674"
+    },
+    "lora_reward_masked_dqo_s0/adapter_config.json": {
+      "bytes": 1027,
+      "sha256": "529e92d6a543cdc607559575af6af5967ed1d444e59e06c36e8a3384d0e31c6d"
+    },
+    "stage2_dqo_reward_masked_dqo_s0_summary.json": {
+      "bytes": 547,
+      "sha256": "0ef80e8907ecab6f44c8760b6e2219f974100034f1b3e03fbb7516144d206127"
+    },
+    "train_log_reward_masked_dqo_s0.jsonl": {
+      "bytes": 10308,
+      "sha256": "633bd291b92cb8d068cba1efbc875fd7626353aa3d17c5090efd60fc5e607fb4"
+    }
+  },
+  "hardware": {
+    "cuda_available": true,
+    "gpu_name": "NVIDIA L4",
+    "gpu_vram_gb": 22.03,
+    "peak_vram_allocated_gb": 16.626,
+    "python": "3.13.16",
+    "torch_version": "2.14.1+cu130"
+  },
+  "metadata": {
+    "entropy_collapsed": false,
+    "lora_dir": "lora_reward_masked_dqo_s0",
+    "mean_R@8_first20": 0.15,
+    "mean_R@8_last20": 0.2,
+    "mean_entropy_last20": 0.9108,
+    "mean_pass1_first20": 0.0437,
+    "mean_pass1_last20": 0.0563,
+    "peak_vram_gb": 16.63,
+    "pool_meta": {
+      "cruxeval_oof_ver_reserved": 80,
+      "cruxeval_train_fit_rl": 180,
+      "gsm8k_train_fit": 5973,
+      "humaneval_rl_rows": 0,
+      "mbpp_oof_ver": 200,
+      "mbpp_removed_dedup": 67,
+      "mbpp_rl": 707
+    },
+    "seed": 0,
+    "steps_completed": 60,
+    "variant": "reward_masked_dqo"
+  },
+  "schema_version": "candid_phase2_manifest_v1",
+  "stage": "stage2_reward_masked_dqo",
+  "wall_seconds": 379.37
+}

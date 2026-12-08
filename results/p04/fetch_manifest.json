@@ -1,0 +1,120 @@
+{
+  "pins": {
+    "stanfordnlp/sst2": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+    "allenai/ai2_arc": "210d026faf9955652af8916fad021475a3f00453",
+    "Rowan/hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+    "openai/gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+    "cruxeval-org/cruxeval": "b96af0450242eb4da433032b90998f25588a5d0f",
+    "openai/openai_humaneval": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544"
+  },
+  "families": {
+    "sst2": {
+      "repo": "stanfordnlp/sst2",
+      "filename": "data/validation-00000-of-00001.parquet",
+      "split": "validation",
+      "sources_md_pin": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+      "pin_git_resolvable": false,
+      "content_sha256": "fb00fe008f6828f86ba2beda8415a4cf5da0c884f21c5f238c87131b5aa19529",
+      "n_rows": 872,
+      "n_excluded": 0,
+      "excluded": [],
+      "K_values": [
+        2
+      ],
+      "fixture_gold_input_match_first8": true,
+      "fixture_optionset_match": true,
+      "build_wall_seconds": 0.7
+    },
+    "arc_challenge": {
+      "repo": "allenai/ai2_arc",
+      "filename": "ARC-Challenge/test-00000-of-00001.parquet",
+      "split": "test",
+      "sources_md_pin": "210d026faf9955652af8916fad021475a3f00453",
+      "pin_git_resolvable": false,
+      "content_sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+      "n_rows": 1172,
+      "n_excluded": 0,
+      "excluded": [],
+      "K_values": [
+        3,
+        4,
+        5
+      ],
+      "fixture_gold_input_match_first8": true,
+      "fixture_optionset_match": true,
+      "build_wall_seconds": 3.4
+    },
+    "hellaswag": {
+      "repo": "Rowan/hellaswag",
+      "filename": "data/validation-00000-of-00001.parquet",
+      "split": "validation",
+      "sources_md_pin": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "pin_git_resolvable": false,
+      "content_sha256": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd",
+      "n_rows": 10042,
+      "n_excluded": 0,
+      "excluded": [],
+      "K_values": [
+        4
+      ],
+      "fixture_gold_input_match_first8": true,
+      "fixture_optionset_match": true,
+      "build_wall_seconds": 2.8
+    },
+    "gsm8k": {
+      "repo": "openai/gsm8k",
+      "filename": "socratic/test-00000-of-00001.parquet",
+      "split": "test",
+      "sources_md_pin": "740312add88f781978c0658806c59bc2815b9866",
+      "pin_git_resolvable": false,
+      "content_sha256": "477dba7028204b465491b8f346ec774262ccd77147d942a0881e94cc6da7c99e",
+      "n_rows": 1319,
+      "n_excluded": 0,
+      "excluded": [],
+      "K_values": [
+        2,
+        4,
+        5
+      ],
+      "fixture_gold_input_match_first8": true,
+      "fixture_optionset_match": true,
+      "build_wall_seconds": 1.2
+    },
+    "cruxeval": {
+      "repo": "cruxeval-org/cruxeval",
+      "filename": "test.jsonl",
+      "split": "test",
+      "sources_md_pin": "b96af0450242eb4da433032b90998f25588a5d0f",
+      "pin_git_resolvable": false,
+      "content_sha256": "8368b81047dc5014e4caf5a2f97604eff7644e0ecd7415e3ceeb184bbc2e0c96",
+      "n_rows": 800,
+      "n_excluded": 0,
+      "excluded": [],
+      "K_values": [
+        3,
+        4
+      ],
+      "fixture_gold_input_match_first8": true,
+      "fixture_optionset_match": true,
+      "build_wall_seconds": 1.8
+    },
+    "humaneval": {
+      "repo": "openai/openai_humaneval",
+      "filename": "openai_humaneval/test-00000-of-00001.parquet",
+      "split": "test",
+      "sources_md_pin": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+      "pin_git_resolvable": false,
+      "content_sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6",
+      "n_rows": 164,
+      "n_excluded": 0,
+      "excluded": [],
+      "K_values": [
+        4
+      ],
+      "fixture_gold_input_match_first8": true,
+      "fixture_optionset_match": true,
+      "build_wall_seconds": 0.9
+    }
+  },
+  "fetch_wall_seconds": 10.8
+}
