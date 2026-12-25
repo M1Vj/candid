@@ -435,3 +435,65 @@ def test_verify_manifests_require_gpu_provenance_rejects_cpu_on_gpu_stage(tmp_pa
     ok_rec = json.loads(ok.stdout)
     assert ok_rec["status"] == "ok"
     assert ok_rec["manifest_errors_count"] == 0
+
+
+@pytest.mark.parametrize(
+    ('hardware', 'wall_seconds', 'reason'),
+    [
+        ({'cuda_available': 'false', 'gpu_name': 'Synthetic GPU'}, 1.0, 'invalid_gpu_provenance'),
+        ({'cuda_available': 1, 'gpu_name': 'Synthetic GPU'}, 1.0, 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 123}, 1.0, 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': '   '}, 1.0, 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': ' CPU '}, 1.0, 'gpu_provenance_overwritten_with_cpu'),
+        ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, True, 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, '42', 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, 'nan', 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, 'not-a-number', 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, float('nan'), 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, float('inf'), 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, 0, 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, -1.0, 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, None, 'invalid_gpu_provenance'),
+    ],
+)
+def test_verify_manifests_gpu_provenance_rejects_malformed_types(
+    tmp_path: Path, hardware: Dict[str, Any], wall_seconds: Any, reason: str
+) -> None:
+    # Synthetic data only; never read or modify archived experiment results.
+    stage = tmp_path / 'stage1'
+    stage.mkdir()
+    data = b'synthetic verifier fixture\n'
+    (stage / 'fixture.txt').write_bytes(data)
+    manifest = stage / 'manifest.json'
+    raw = json.dumps({
+        'schema_version': 'candid_phase2_manifest_v1', 'stage': 'stage1_bakeoff',
+        'hardware': hardware, 'wall_seconds': wall_seconds,
+        'files': {'fixture.txt': {'sha256': _sha256_bytes(data), 'bytes': len(data)}},
+    }).encode()
+    manifest.write_bytes(raw)
+    proc = _run_verifier('--results-dir', str(tmp_path), '--require-manifests', '--require-gpu-provenance')
+    # Malformed input must produce the usual machine-readable failure, not a crash.
+    receipt = json.loads(proc.stdout)
+    assert proc.returncode == 1, receipt
+    assert receipt['status'] == 'failed'
+    assert receipt['manifest_errors_count'] == 1
+    assert receipt['manifest_errors'][0]['reason'] == reason
+    assert manifest.read_bytes() == raw
+    assert (stage / 'fixture.txt').read_bytes() == data
+
+
+@pytest.mark.parametrize('wall_seconds', [1, 42.0, 10**400])
+def test_verify_manifests_gpu_provenance_accepts_positive_json_numbers(
+    tmp_path: Path, wall_seconds: Any
+) -> None:
+    stage = tmp_path / 'stage1'
+    stage.mkdir()
+    data = b'synthetic fixture\n'
+    (stage / 'fixture.txt').write_bytes(data)
+    (stage / 'manifest.json').write_text(json.dumps({
+        'stage': 'stage1_bakeoff', 'hardware': {'cuda_available': True, 'gpu_name': ' Synthetic GPU '},
+        'wall_seconds': wall_seconds, 'files': {'fixture.txt': _sha256_bytes(data)},
+    }), encoding='utf-8')
+    proc = _run_verifier('--results-dir', str(tmp_path), '--require-manifests', '--require-gpu-provenance')
+    assert proc.returncode == 0, proc.stderr
+    assert json.loads(proc.stdout)['status'] == 'ok'

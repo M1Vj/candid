@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import sys
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
@@ -226,15 +227,29 @@ def verify_manifest(
 
     if require_gpu_provenance and manifest_label in GPU_REQUIRED_MANIFESTS:
         hw = payload.get("hardware") if isinstance(payload.get("hardware"), dict) else {}
-        gpu_name = str(hw.get("gpu_name", "")).strip().lower()
-        cuda_ok = bool(hw.get("cuda_available"))
+        raw_gpu = hw.get("gpu_name")
+        gpu_name = raw_gpu.strip().lower() if isinstance(raw_gpu, str) else ""
+        raw_cuda = hw.get("cuda_available")
         wall = payload.get("wall_seconds")
-        if (not cuda_ok) or (not gpu_name) or gpu_name == "cpu" or wall is None or float(wall) <= 0.0:
+        # JSON booleans and strings are not numeric provenance. Positive ints
+        # need no float conversion (large JSON integers can overflow it).
+        wall_ok = (
+            (isinstance(wall, int) and not isinstance(wall, bool) and wall > 0)
+            or (isinstance(wall, float) and math.isfinite(wall) and wall > 0.0)
+        )
+        if raw_cuda is not True or not gpu_name or gpu_name == "cpu" or not wall_ok:
+            # Preserve the existing CPU receipt for genuinely declared CPU
+            # hardware, but distinguish malformed input from that condition.
+            reason = (
+                "gpu_provenance_overwritten_with_cpu"
+                if raw_cuda is False or gpu_name == "cpu"
+                else "invalid_gpu_provenance"
+            )
             manifest_errors.append(
                 {
                     "manifest": manifest_label,
-                    "reason": "gpu_provenance_overwritten_with_cpu",
-                    "detail": f"Expected GPU provenance (cuda_available=True, gpu_name!='cpu', wall_seconds>0), got cuda_available={cuda_ok}, gpu_name={hw.get('gpu_name')!r}, wall_seconds={wall}",
+                    "reason": reason,
+                    "detail": "Expected GPU provenance: cuda_available must be true, gpu_name must be a nonempty non-CPU string, and wall_seconds must be a finite positive number.",
                 }
             )
 
