@@ -66,9 +66,11 @@ def load_family(name: str, fixtures_dir: Path | str = FIXTURE_DIR) -> list:
     if name not in FAMILIES:
         raise ValueError(f"unknown family {name!r}; known: {sorted(FAMILIES)}")
     path = Path(fixtures_dir) / f"{name}.jsonl"
+    # Text mode normalizes CRLF; only LF frames JSONL records, not Unicode
+    # separators that can appear literally inside JSON strings.
     rows = [
         json.loads(line)
-        for line in path.read_text(encoding="utf-8").splitlines()
+        for line in path.read_text(encoding="utf-8").split("\n")
         if line.strip()
     ]
     if not rows:
