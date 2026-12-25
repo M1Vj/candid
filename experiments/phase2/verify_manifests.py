@@ -237,7 +237,7 @@ def verify_manifest(
             (isinstance(wall, int) and not isinstance(wall, bool) and wall > 0)
             or (isinstance(wall, float) and math.isfinite(wall) and wall > 0.0)
         )
-        if raw_cuda is not True or not gpu_name or gpu_name == "cpu" or not wall_ok:
+        if raw_cuda is not True or gpu_name in ("", "cpu", "none", "unknown") or not wall_ok:
             # Preserve the existing CPU receipt for genuinely declared CPU
             # hardware, but distinguish malformed input from that condition.
             reason = (
@@ -249,7 +249,7 @@ def verify_manifest(
                 {
                     "manifest": manifest_label,
                     "reason": reason,
-                    "detail": "Expected GPU provenance: cuda_available must be true, gpu_name must be a nonempty non-CPU string, and wall_seconds must be a finite positive number.",
+                    "detail": "Expected GPU provenance: cuda_available must be true, gpu_name must be a nonempty non-CPU, non-placeholder string, and wall_seconds must be a finite positive number.",
                 }
             )
 

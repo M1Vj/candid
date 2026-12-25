@@ -445,6 +445,8 @@ def test_verify_manifests_require_gpu_provenance_rejects_cpu_on_gpu_stage(tmp_pa
         ({'cuda_available': True, 'gpu_name': 123}, 1.0, 'invalid_gpu_provenance'),
         ({'cuda_available': True, 'gpu_name': '   '}, 1.0, 'invalid_gpu_provenance'),
         ({'cuda_available': True, 'gpu_name': ' CPU '}, 1.0, 'gpu_provenance_overwritten_with_cpu'),
+        ({'cuda_available': True, 'gpu_name': ' Unknown '}, 1.0, 'invalid_gpu_provenance'),
+        ({'cuda_available': True, 'gpu_name': 'NONE'}, 1.0, 'invalid_gpu_provenance'),
         ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, True, 'invalid_gpu_provenance'),
         ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, '42', 'invalid_gpu_provenance'),
         ({'cuda_available': True, 'gpu_name': 'Synthetic GPU'}, 'nan', 'invalid_gpu_provenance'),
